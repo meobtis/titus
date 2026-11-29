@@ -1,287 +1,111 @@
 ---
 title: "Ekādaśamukham"
-titus_id: ekadasa
-script: iast
-language: sa
+titus_id: "ekadasa"
+script: "iast"
+language: "sa"
 buddhist: true
-plain: true
-source_url: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/ekadasa/ekada.htm
-source_edition: "Nalinaksha Dutt, Gilgit Manuscripts, vol. 1, Delhi: Sri Satguru Publication 1984,"
-contributors: "electronically prepared by Almuth Degener, Mainz 2003; TITUS version by Jost Gippert,"
+source_url: "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/ekadasa/ekada.htm"
+source_edition: "Nalinaksha Dutt, Gilgit Manuscripts, vol. 1, Delhi: Sri Satguru Publication 1984, pp. 35-40"
+contributors: "electronically prepared by Almuth Degener, Mainz 2003; TITUS version by Jost Gippert, Frankfurt a/M, 1.5.2011"
 copyright: "TITUS Project, Johann Wolfgang Goethe-Universität Frankfurt am Main. Digitized text provided for scholarly research."
 ---
 
 # Ekādaśamukham
 
-## Page: 35
+oṃ namaḥ sarvabuddhabodhisattvebhya evaṃ mayā śru[tam eka]samaye bhagavāñ chrāvastyāṃ viharati sma karī[rama]ṇḍale ca[^1] | atha khalv āryāvalokiteśvaro bodhisa[ttvaḥ] mahāsattvo 'nekavidyādharakoṭīniyutaśatasaha[sreṇa] parivṛto[^2] yena bhagavān tenopasamakrāmat | upasaṃkramya bhagavataḥ pādau śirasā vanditvā bhagavantaṃ pradakṣiṇīkṛtya[^3] [e]kānte nyasīda[^4]bhagavantam etad avocat | idaṃ mama bhagavan ekādaśamukhaṃ nāma hṛdayam[^5] ekādaśabhiḥ [kalpako]ṭībhir bhāṣitam[^6] | ahaṃ cet tarhi bhāṣiṣyāmi sarva[sattvānā]m arthāya hitāya sukhāya[^7] sarvavyādhipraśa[ma]nāya sarvapāpālakṣmīduḥsvapnapratinivāraṇāya sarvākālamṛtyupratinivāraṇāyāprasādānāṃ prasādanāya sarvavighnavināyakānāṃ[^8] praśamanāya |
 
-**Line of ed.: 1** oṃ namaḥ sarvabuddhabodhisattvebhya
+nā[ham] bhagavan samanupaśyāmi sadevake loke samārake sabrahmake saśramaṇabrāhmaṇikāyāḥ prajāyā yad anena hṛdayena rakṣe kṛte[^9] paritre[^10] parigra[he śā]ntisvastyayane[^11] daṇḍaparihare śastraparihare viṣa[prahā]ṇe[^12] kṛte yaḥ kaścid atikrame[t] na praśame[t] nedam [sthā]naṃ vidyate[^13] sthāpya paurāṇāṃ[^14] karma vipacyate |[^15] tad asya ca kalpayato 'bhiśraddadhataḥ sarveṇa sarvaṃ na bhaviṣyati[^15] |[^16] sarvabuddhastutaḥ samanvāhṛto 'yaṃ hṛdayaṃ sarvatathāgatānumodito 'yaṃ hṛdayam[^16] | smarāmy ahaṃ bhagavan gaṅgānadīvālukāsamānāṃ kalpānāṃ pareṇa[^17] śatapadmanayanacūḍapratihataraṅgavelakiraṇa[rājasya] nāma tathāgatasya |
 
-**Line of ed.: 2** evaṃ mayā śru[tam eka]samaye bhagavāñ chrāvastyāṃ viharati sma
+mayā tathāgatasyānti[ke] śrutam ayaṃ hṛdayam udgṛhītam [ca] | saha[^18] pratilaṃbhe[na] daśasu dikṣu sarvatathāgatāḥ sumukhībhūtā anutpattikadharmakṣāntipratilabdhāḥ | evaṃ bahukaro 'yaṃ hṛdayaṃ tasmāt tarhi śrāddhena kulaputreṇa vā kuladuhitrā vā satkṛtyāyaṃ hṛdayaṃ sādhayitavyam | ananyamanasā nityaṃ sādhayitavyam | kalyam utthāya aṣṭottaravāraśataṃ pravartayitavyam | dṛṣṭadharmikā guṇā daśa parigrahī[tavyāḥ] | katame daśa | yad uta nirvyādhir bhaviṣyati | sarvatathāgataiḥ parigṛhītaś ca bhaviṣyati | dhanadhānyahiraṇyā[bhara]ṇam asya akṣayaṃ bhaviṣyati | sarvaśatravo vaśyā avamarditā bhaviṣyanti |
 
-**Line of ed.: 3** karī[rama]ṇḍale ca^^*1 \ atha khalv āryāvalokiteśvaro bodhisa[ttvaḥ]
+rājasabhāyāṃ prathamam ālapitavyaṃ maṃsyati | na viṣaṃ na garaṃ na jvaraṃ na śastraṃ kāye kramiṣyati | nodakena kālaṃ kariṣyati | nāgninā kālaṃ kariṣyati | nākālamṛtyunā kālaṃ ca kariṣyati | apare catvāro guṇānuśaṃsā udgrahīṣyati | maraṇakāle tathā[gatada]rśanaṃ bhaviṣyati | na cāpāyeṣūpapatsyate | na [viṣamā]parihāreṇa kālaṃ kariṣyati | itaś cyutaḥ sukhāvatyāṃ lokadhātāv upapatsyate | smarāmy ahaṃ bhagavan iti daśānāṃ gaṅgānadīvālukāsamānāṃ kalpānāṃ tataḥ pareṇa paratareṇa mandāravagandho nāma tathāgato 'bhūt | tatra mayā[^19] gṛhaparibhūtenāyam udgṛhītam | catvāriṃśat kalpasahasrāṇi saṃsārāḥ paścān mukhīkṛtāḥ[^20] |
 
-**Line of ed.: 4** mahāsattvo ՚nekavidyādharakoṭīniyutaśatasaha[sreṇa] parivr̥to^^*2 yena
+eṣa ca mayā hṛdayaṃ pravartitvā sa[rvasmi]n[^21] karuṇāyanajñānagarbhabodhisattvavimokṣam pra[tila]bdham | ye bandhanabaddhā ye badhyaprāptā ye udakāgnivividhaduḥkhābhyāhatās tad anenāhaṃ sarvasattvānāṃ layanaṃ trāṇaṃ śaraṇaṃ parāyaṇaṃ bhavāmi | yat[^22] sarvaduṣṭayakṣarākṣasānām anena[^23] hṛdayena karṣitvā maitracittā[n][^24] dayācittān kṛtvānuttarāyāṃ samyaksaṃbodhau pratiṣṭhāpayāmi | evaṃ mahārdhiko[^25] 'yaṃ mama bhagavan [hṛdayam] ekavelāṃ prakāśitvā[^26] catvāro mūlāpattayaḥ kṣa[yam] gacchanti pañcānantaryāṇi karmāṇi niravayavaṃ tanvīkariṣyanti | kaḥ punarvādo[^27] yathābhāṣitaṃ pratipatsyanti |
 
-**Line of ed.: 5** bhagavān tenopasamakrāmat \ upasaṃkramya bhagavataḥ pādau śirasā vanditvā
+anekabuddhaśatasahasrāvaropitakuśalamūlaṃ bhaviṣyati ye śroṣyanti prāg eva japasādhanādibhiḥ | sarvamanorathaṃ paripūrayiṣyāmi yaś ca[^28] caturdaśīpaṃcadaśī[^29] mām uddiśya[^30] upavasati | catvāriṃśat kalpasahasrāṇi saṃsārān[^31] paścān mukhīkariṣyanti | tena nā[madhe]yam api grahaṇena bhagavan saha so 'yaṃ buddhakoṭīniyuta[śatasa]hasrātirekasamam | mama nāmadheyagrahaṇena [sa]rvasattvā avaivartikatvaṃ prasavanti | sarvavyādhibhiḥ [pa]rimucyate | sarvāvaraṇebhyaḥ sarvabhayebhyaḥ sarvakāyavāgmanoduścaritebhyaḥ parimokṣyante | teṣām eva karatalagatāḥ buddhabodhir bhaviṣyati | bhagavān āha | sādhu sādhu kulaputra yat sarvasattvānām antike evaṃrūpā mahākaruṇā |
 
-**Line of ed.: 6** bhagavantaṃ pradakṣiṇīkr̥tya^^*3 [e]kānte nyasīda^^*4bhagavantam etad avocat \
+śakṣyasi tvaṃ kulaputra[^32] anenopāyena sarvasattvānā[m anuttarā]yāṃ samyaksaṃbodhau pratiṣṭhāpayitum | udgṛhītaṃ ca [mayā] hṛdayam anumoditam | bhāṣadhvaṃ kulaputra | tataḥ khalv āryāvalokiteśvaro bodhisattva utthāyāsanād ekāṃsam uttarāsaṅgaṃ kṛtvā bhagavataś caraṇayoḥ praṇipatya idaṃ hṛdayam āvartayati sma | namo ratnatrayāya | namo vairocanāya[^33] tathāgatāya[^34] | nama āryāvalokiteśvarāya bodhisattvāya mahāsattvāya mahākāruṇikāya[^35] | namaḥ atītānāgatapratyutpa[nnebhyaḥ] sarvatathāgatebhyo 'rhadbhyaḥ samyaksaṃbuddhebhyaḥ | oṃ [dhara dhara | dhiri dhiri][^36] | dhuru dhuru | iṭṭe viṭṭe | cale cale |
 
-**Line of ed.: 7** idaṃ mama bhagavan ekādaśamukhaṃ nāma hr̥dayam^^*5 ekādaśabhiḥ [kalpako]ṭībhir
+pracale pracale | [kusume][^37] kusumavare | ili mili viṭi[^38] svāhā | evaṃ mūlamantraḥ[^39] || namo ratnatrayāya | nama āryāvalokiteśvarāya bodhisattvāya mahāsattvāya | tadyathā hā [hā hā] hā | ime tile cile bhile khile svāhā | snānopasparśanavastrābhyukṣipaṇamantraḥ saptajāpena | namo ratnatrayāya | nama āryāvalokiteśvarāya bodhisattvā[ya]
 
-**Line of ed.: 8** bhāṣitam^^*6 \ ahaṃ cet tarhi bhāṣiṣyāmi sarva[sattvānā]m arthāya
+ma]hāsattvāya | tadyathā ṭuru ṭuru hā hā hā hā svāhā | dhū[padīpanivedanamantraḥ | namo ratnatrayāya | nama āryāvalokiteśvarāya bodhisattvāya mahāsattvāya | tadyathā thiri thiri dhiri dhiri svāhā | gandhapuṣpopanivedanamantraḥ | namo ratnatrayāya | nama āryāvalokiteśvarāya bodhisattvāya mahāsattvāya mahākāruṇikāya | tadyathā sāde sāde sidi sidi sudu sudu svāhā | balinivedanamantra ekaviṃśatijāpena | namo ratnatrayāya | nama āryāvalokiteśvarāya [bodhisattvāya] mahāsattvāya | mahākāruṇikāya | tadyathā yasi ddhasi cari hurv icuruḥ surur muruḥ svāhā | homamantraḥ | anena mantreṇa jñātīnāṣṭaiḥ (?) agniṃ prajvālya dadhimadhughṛtābhyaktānām ahorātroṣitenaikena triṃśatā homaḥ kāryaḥ |
 
-**Line of ed.: 9** hitāya sukhāya^^*7 sarvavyādhipraśa[ma]nāya sarvapāpālakṣmīduḥsvapnapratinivāraṇāya
+tataḥ karma samārabhet | namo ratnatrayāya nama āryāvalokiteśvarāya bodhisattvāya mahāsattvāya mahākāruṇikāya | tadyathā ili mili tili tili hili svāhā | dīpābaddha udakena [+ +][rvā] bhasmanā vā saptajāpena | namo ratnatrayāya | nama āryāvalokiteśvarāya bodhisattvāya mahāsattvāya mahākāruṇikāya | tadyathā piṭi piṭi tiṭi tiṭi viṭi viṭi gaccha gaccha bhagavān āryāvalokiteśvara svabhavanaṃ svabhavanaṃ svāhā | udake saptavārān parijapya caturdiśaṃ kṣipet | āryāvalokiteśvara gaccha svabhavanam ||
 
-**Line of ed.: 10** sarvākālamr̥tyupratinivāraṇāyāprasādānāṃ prasādanāya
+[^1]: Tib. (rgyud XIV, folios 410-1413, see Annales du Musee Guimet, V., pp. 434-7) has no corresponding passage. Cf. Dīgha Nikāya, II, p. 1: ekaṃ samyaṃ Bhagavā Sāvatthiyaṃ viharati Jetavane Kareri-Kūṭikāyaṃ... Kareri-maṇḍala-māḷe.
 
-**Line of ed.: 11** sarvavighnavināyakānāṃ^^*8 praśamanāya \ nā[ham] bhagavan samanupaśyāmi
+[^2]: rig sṅags 'caṅ (read: 'chaṅ?) du mas yoṅs su bskor te.
 
-## Page: 36
-**Line of ed.: 1** sadevake loke samārake sabrahmake saśramaṇabrāhmaṇikāyāḥ prajāyā
+[^3]: bcom ldan 'das kyi zhabs ma la lan sum etc. = bhagavataḥ pādau triḥ pradakṣiṇī-kṛtya.
 
-**Line of ed.: 2** yad anena hr̥dayena rakṣe kr̥te^^*9 paritre^^*10 parigra[he śā]ntisvastyayane^^*11
+[^4]: 'dug ste = niṣadya.
 
-**Line of ed.: 3** daṇḍaparihare śastraparihare viṣa[prahā]ṇe^^*12 kr̥te yaḥ kaścid atikrame[t]
+[^5]: sñiṅ po gdod cu gcig pa zhes bgyi ba.
 
-**Line of ed.: 4** na praśame[t] nedam [sthā]naṃ vidyate^^*13 sthāpya paurāṇāṃ^^*14
+[^6]: bya ba phrag cu gcig gis gsuṅs pa lags te.
 
-**Line of ed.: 5** karma vipacyate \ ^^*15tad asya ca kalpayato ՚bhiśraddadhataḥ sarveṇa sarvaṃ na
+[^7]: sman pa. Tib. omits hitāya sukhāya.
 
-**Line of ed.: 6** bhaviṣyati^^*15 \ ^^*16sarvabuddhastutaḥ samanvāhr̥to ՚yaṃ hr̥dayaṃ sarvatathāgatānumodito
+[^8]: bgegs daṅ log 'dren rnams. cf. S. Das, Tib. Dict. p. 1223
 
-**Line of ed.: 7** ՚yaṃ hr̥dayam^^*16 \ smarāmy ahaṃ bhagavan gaṅgānadīvālukāsamānāṃ
+[^9]: sruṅ bar bgyi ba.
 
-**Line of ed.: 8** kalpānāṃ pareṇa ^^*17śatapadmanayanacūḍapratihataraṅgavelakiraṇa[rājasya]
+[^10]: yoṅs su bskyab pa = paritrāṇe
 
-**Line of ed.: 9** nāma tathāgatasya \ mayā tathāgatasyānti[ke] śrutam ayaṃ
+[^11]: zhi ba daṅ bde legs 'gyur bar bgyis pa
 
-**Line of ed.: 10** hr̥dayam udgr̥hītam [ca] \ saha^^*18 pratilaṃbhe[na] daśasu dikṣu sarvatathāgatāḥ
+[^12]: dag gzhil ba bgyis pa
 
-## Page: 37
-**Line of ed.: 1** sumukhībhūtā anutpattikadharmakṣāntipratilabdhāḥ \ evaṃ bahukaro
+[^13]: yaḥ na ... vidyate = gaṅ la la zhig 'gal bar bgyid pa de ma mchis te.
 
-**Line of ed.: 2** ՚yaṃ hr̥dayaṃ tasmāt tarhi śrāddhena kulaputreṇa vā kuladuhitrā vā
+[^14]: sṅon gyi las kyi rnam par smin pa = pūrva-karmaṇāṃ vipākaḥ.
 
-**Line of ed.: 3** satkr̥tyāyaṃ hr̥dayaṃ sādhayitavyam \ ananyamanasā nityaṃ sādhayitavyam \
+[^15]: It is not in Tib.
 
-**Line of ed.: 4** kalyam utthāya +aṣṭottaravāraśataṃ pravartayitavyam \ dr̥ṣṭadharmikā
+[^16]: sñiṅ po 'di ni saṅs rgyas bcom ldan 'das thams cad kyis bstod ciṅ dgoṅs pa lags so.
 
-**Line of ed.: 5** guṇā daśa parigrahī[tavyāḥ] \ katame daśa \ yad uta
+[^17]: smyan gcug gis (read smyon?)
 
-**Line of ed.: 6** nirvyādhir bhaviṣyati \ sarvatathāgataiḥ parigr̥hītaś ca bhaviṣyati \
+[^18]: gces bdag gi sñiṅ po 'di de bzhin gśegs pa thams cad kyis rjes su thugs raṅ bar mdzad pa lags so.
 
-**Line of ed.: 7** dhanadhānyahiraṇyā[bhara]ṇam asya +akṣayaṃ bhaviṣyati \ sarvaśatravo vaśyā
+[^19]: khyim par gyur pas.
 
-**Line of ed.: 8** avamarditā bhaviṣyanti \ rājasabhāyāṃ prathamam ālapitavyaṃ maṃsyati \
+[^20]: Ms. kṛtāni.
 
-**Line of ed.: 9** na viṣaṃ na garaṃ na jvaraṃ na śastraṃ kāye kramiṣyati \ nodakena
+[^21]: thams cad kyi sñi rje 'jag (read sñiṅ rje 'jug? )= karuṇāyanam.
 
-**Line of ed.: 10** kālaṃ kariṣyati \ nāgninā kālaṃ kariṣyati \ nākālamr̥tyunā
+[^22]: Ms. yaḥ.
 
-**Line of ed.: 11** kālaṃ ca kariṣyati \ apare catvāro guṇānuśaṃsā udgrahīṣyati \
+[^23]: Ms. anayā.
 
-**Line of ed.: 12** maraṇakāle tathā[gatada]rśanaṃ bhaviṣyati \ na cāpāyeṣūpapatsyate \ na
+[^24]: Ms. cittā.
 
-**Line of ed.: 13** [viṣamā]parihāreṇa kālaṃ kariṣyati \ itaś cyutaḥ sukhāvatyāṃ lokadhātāv
+[^25]: Ed. mahardhiko 'yaṃ. Tib. rdzu 'phrul che ba.
 
-**Line of ed.: 14** upapatsyate \
+[^26]: lan cig brjod pas.
 
-**Line of ed.: 15** smarāmy ahaṃ bhagavan iti daśānāṃ gaṅgānadīvālukāsamānāṃ
+[^27]: The meaning becomes clear if the words teṣāṃ ye are inserted after punarvādo.
 
-**Line of ed.: 16** kalpānāṃ tataḥ pareṇa paratareṇa mandāravagandho nāma tathāgato
+[^28]: It would have been better if yaś ca could be replaced by teṣāṃ ye ca.
 
-**Line of ed.: 17** ՚bhūt \ tatra mayā^^*19 gr̥haparibhūtenāyam udgr̥hītam \ catvāriṃśat
+[^29]: In Sanskrit it should be caturdaśyāṃ pañcadaśyāṃ.
 
-**Line of ed.: 18** kalpasahasrāṇi saṃsārāḥ paścān mukhīkr̥tāḥ^^*20 \ eṣa ca mayā
+[^30]: bdag gi slad du.
 
-**Line of ed.: 19** hr̥dayaṃ pravartitvā sa[rvasmi]n^^*21 karuṇāyanajñānagarbhabodhisattvavimokṣam
+[^31]: Ms. saṃsārā
 
-## Page: 38
-**Line of ed.: 1** pra[tila]bdham \ ye bandhanabaddhā ye badhyaprāptā ye +udakāgnivividhaduḥkhābhyāhatās
+[^32]: Ed. kulaputraḥ anenopāyena
 
-**Line of ed.: 2** tad anenāhaṃ sarvasattvānāṃ layanaṃ trāṇaṃ śaraṇaṃ
+[^33]: Tib. nama ārya-jñāna-sāgara-vairocana-buddha-rājāya.
 
-**Line of ed.: 3** parāyaṇaṃ bhavāmi \ yat^^*22 sarvaduṣṭayakṣarākṣasānām anena^^*23 hr̥dayena
+[^34]: Tib. adds arhate samyakṣaṃbuddhāya - namaḥ sarva-tathāgatebhyaḥ arhadbhyaḥ samyakṣaṃbuddhebhyaḥ.
 
-**Line of ed.: 4** karṣitvā maitracittā[n]^^*24 dayācittān kr̥tvānuttarāyāṃ samyaksaṃbodhau
+[^35]: Tib. adds tadyathā oṃ.
 
-**Line of ed.: 5** pratiṣṭhāpayāmi \ evaṃ mahārdhiko^^*25 ՚yaṃ mama bhagavan [hr̥dayam] ekavelāṃ
+[^36]: Supplied from Tibetan.
 
-**Line of ed.: 6** prakāśitvā^^*26 catvāro mūlāpattayaḥ kṣa[yam] gacchanti pañcānantaryāṇi
+[^37]: Supplied from Tibetan.
 
-**Line of ed.: 7** karmāṇi niravayavaṃ tanvīkariṣyanti \ kaḥ punarvādo^^*27 yathābhāṣitaṃ
+[^38]: Tib. citijvalamavanaya.
 
-**Line of ed.: 8** pratipatsyanti \ anekabuddhaśatasahasrāvaropitakuśalamūlaṃ bhaviṣyati
-
-**Line of ed.: 9** ye śroṣyanti prāg eva japasādhanādibhiḥ \ sarvamanorathaṃ paripūrayiṣyāmi
-
-**Line of ed.: 10** yaś ca^^*28 caturdaśīpaṃcadaśī^^*29 mām uddiśya^^*30 +upavasati \ catvāriṃśat
-
-**Line of ed.: 11** kalpasahasrāṇi saṃsārān^^*31 paścān mukhīkariṣyanti \ tena nā[madhe]yam
-
-**Line of ed.: 12** api grahaṇena bhagavan saha so ՚yaṃ buddhakoṭīniyuta[śatasa]hasrātirekasamam \
-
-**Line of ed.: 13** mama nāmadheyagrahaṇena [sa]rvasattvā avaivartikatvaṃ
-
-**Line of ed.: 14** prasavanti \ sarvavyādhibhiḥ [pa]rimucyate \ sarvāvaraṇebhyaḥ sarvabhayebhyaḥ
-
-**Line of ed.: 15** sarvakāyavāgmanoduścaritebhyaḥ parimokṣyante \ teṣām eva karatalagatāḥ
-
-## Page: 39
-**Line of ed.: 1** buddhabodhir bhaviṣyati \ bhagavān āha \ sādhu sādhu kulaputra yat sarvasattvānām
-
-**Line of ed.: 2** antike +evaṃrūpā mahākaruṇā \ śakṣyasi tvaṃ kulaputra^^*32 +anenopāyena
-
-**Line of ed.: 3** sarvasattvānā[m anuttarā]yāṃ samyaksaṃbodhau pratiṣṭhāpayitum \
-
-**Line of ed.: 4** udgr̥hītaṃ ca [mayā] hr̥dayam anumoditam \ bhāṣadhvaṃ kulaputra \ tataḥ
-
-**Line of ed.: 5** khalv āryāvalokiteśvaro bodhisattva utthāyāsanād ekāṃsam uttarāsaṅgaṃ
-
-**Line of ed.: 6** kr̥tvā bhagavataś caraṇayoḥ praṇipatya +idaṃ hr̥dayam āvartayati sma \
-
-**Line of ed.: 7** namo ratnatrayāya \ namo vairocanāya^^*33 tathāgatāya^^*34 \ nama āryāvalokiteśvarāya
-
-**Line of ed.: 8** bodhisattvāya mahāsattvāya mahākāruṇikāya^^*35 \
-
-**Line of ed.: 9** namaḥ +atītānāgatapratyutpa[nnebhyaḥ] sarvatathāgatebhyo ՚rhadbhyaḥ
-
-**Line of ed.: 10** samyaksaṃbuddhebhyaḥ \
-
-**Line of ed.: 11** oṃ [dhara dhara \ dhiri dhiri]^^*36 \ dhuru dhuru \ iṭṭe viṭṭe \ cale
-
-**Line of ed.: 12** cale \ pracale pracale \ [kusume]^^*37 kusumavare \ ili mili viṭi^^*38
-
-**Line of ed.: 13** svāhā \ evaṃ mūlamantraḥ^^*39 \\
-
-**Line of ed.: 14** namo ratnatrayāya \ nama āryāvalokiteśvarāya bodhisattvāya mahāsattvāya \
-
-**Line of ed.: 15** tadyathā hā [hā hā] hā \ ime tile cile bhile khile
-
-**Line of ed.: 16** svāhā \ snānopasparśanavastrābhyukṣipaṇamantraḥ saptajāpena \
-
-## Page: 40
-**Line of ed.: 1** namo ratnatrayāya \ nama āryāvalokiteśvarāya bodhisattvā[ya]
-
-**Line of ed.: 2** ma]hāsattvāya \ tadyathā ṭuru ṭuru hā hā hā hā svāhā \
-
-**Line of ed.: 3** dhū[padīpanivedanamantraḥ \
-
-**Line of ed.: 4** namo ratnatrayāya \ nama āryāvalokiteśvarāya bodhisattvāya
-
-**Line of ed.: 5** mahāsattvāya \ tadyathā thiri thiri dhiri dhiri svāhā \
-
-**Line of ed.: 6** gandhapuṣpopanivedanamantraḥ \
-
-**Line of ed.: 7** namo ratnatrayāya \ nama āryāvalokiteśvarāya bodhisattvāya
-
-**Line of ed.: 8** mahāsattvāya mahākāruṇikāya \ tadyathā sāde sāde sidi sidi
-
-**Line of ed.: 9** sudu sudu svāhā \ balinivedanamantra ekaviṃśatijāpena \
-
-**Line of ed.: 10** namo ratnatrayāya \ nama āryāvalokiteśvarāya [bodhisattvāya]
-
-**Line of ed.: 11** mahāsattvāya \ mahākāruṇikāya \ tadyathā yasi ddhasi cari hurv
-
-**Line of ed.: 12** icuruḥ surur muruḥ svāhā \ homamantraḥ \ anena mantreṇa jñātīnāṣṭaiḥ (?)
-
-**Line of ed.: 13** agniṃ prajvālya dadhimadhughr̥tābhyaktānām ahorātroṣitenaikena triṃśatā
-
-**Line of ed.: 14** homaḥ kāryaḥ \ tataḥ karma samārabhet \
-
-**Line of ed.: 15** namo ratnatrayāya nama āryāvalokiteśvarāya bodhisattvāya mahāsattvāya
-
-**Line of ed.: 16** mahākāruṇikāya \ tadyathā +ili mili tili tili hili
-
-**Line of ed.: 17** svāhā \ dīpābaddha udakena [+ +][rvā] bhasmanā vā saptajāpena \
-
-**Line of ed.: 18** namo ratnatrayāya \ nama āryāvalokiteśvarāya bodhisattvāya
-
-**Line of ed.: 19** mahāsattvāya mahākāruṇikāya \ tadyathā piṭi piṭi tiṭi tiṭi
-
-**Line of ed.: 20** viṭi viṭi gaccha gaccha bhagavān āryāvalokiteśvara svabhavanaṃ svabhavanaṃ
-
-**Line of ed.: 21** svāhā \ udake saptavārān parijapya caturdiśaṃ kṣipet \ āryāvalokiteśvara
-
-**Line of ed.: 22** gaccha svabhavanam \\
-
-## Page: Notes
-
-**Line of ed.: 1** Tib. (rgyud XIV, folios 410-1413, see Annales du Musee Guimet, V., pp. 434-7) has no corresponding passage. Cf. Dīgha Nikāya, II, p. 1: ekaṃ samyaṃ Bhagavā Sāvatthiyaṃ viharati Jetavane Kareri-Kūṭikāyaṃ... Kareri-maṇḍala-māḷe.^^
-
-**Line of ed.: 2** rig sṅags 'caṅ (read: 'chaṅ?) du mas yoṅs su bskor te.^^
-
-**Line of ed.: 3** bcom ldan 'das kyi zhabs ma la lan sum etc. = bhagavataḥ pādau triḥ pradakṣiṇī-kr̥tya.^^
-
-**Line of ed.: 4** 'dug ste = niṣadya.^^
-
-**Line of ed.: 5** sñiṅ po gdod cu gcig pa zhes bgyi ba.^^
-
-**Line of ed.: 6** bya ba phrag cu gcig gis gsuṅs pa lags te.^^
-
-**Line of ed.: 7** sman pa. Tib. omits hitāya sukhāya.^^
-
-**Line of ed.: 8** bgegs daṅ log 'dren rnams. cf. S. Das, Tib. Dict. p. 1223^^
-
-**Line of ed.: 9** sruṅ bar bgyi ba.^^
-
-**Line of ed.: 10** yoṅs su bskyab pa = paritrāṇe^^
-
-**Line of ed.: 11** zhi ba daṅ bde legs 'gyur bar bgyis pa^^
-
-**Line of ed.: 12** dag gzhil ba bgyis pa^^
-
-**Line of ed.: 13** yaḥ na ... vidyate = gaṅ la la zhig 'gal bar bgyid pa de ma mchis te.^^
-
-**Line of ed.: 14** sṅon gyi las kyi rnam par smin pa = pūrva-karmaṇāṃ vipākaḥ.^^
-
-**Line of ed.: 15** It is not in Tib.^^
-
-**Line of ed.: 16** sñiṅ po 'di ni saṅs rgyas bcom ldan 'das thams cad kyis bstod ciṅ dgoṅs pa lags so.^^
-
-**Line of ed.: 17** smyan gcug gis (read smyon?)^^
-
-**Line of ed.: 18** gces bdag gi sñiṅ po 'di de bzhin gśegs pa thams cad kyis rjes su thugs raṅ bar mdzad pa lags so.^^
-
-**Line of ed.: 19** khyim par gyur pas.^^
-
-**Line of ed.: 20** Ms. kr̥tāni.^^
-
-**Line of ed.: 21** thams cad kyi sñi rje 'jag (read sñiṅ rje 'jug? )= karuṇāyanam.^^
-
-**Line of ed.: 22** Ms. yaḥ.^^
-
-**Line of ed.: 23** Ms. anayā.^^
-
-**Line of ed.: 24** Ms. cittā.^^
-
-**Line of ed.: 25** Ed. mahardhiko 'yaṃ. Tib. rdzu 'phrul che ba.^^
-
-**Line of ed.: 26** lan cig brjod pas.^^
-
-**Line of ed.: 27** The meaning becomes clear if the words teṣāṃ ye are inserted after punarvādo.^^
-
-**Line of ed.: 28** It would have been better if yaś ca could be replaced by teṣāṃ ye ca.^^
-
-**Line of ed.: 29** In Sanskrit it should be caturdaśyāṃ pañcadaśyāṃ.^^
-
-**Line of ed.: 30** bdag gi slad du.^^
-
-**Line of ed.: 31** Ms. saṃsārā^^
-
-**Line of ed.: 32** Ed. kulaputraḥ anenopāyena^^
-
-**Line of ed.: 33** Tib. nama ārya-jñāna-sāgara-vairocana-buddha-rājāya.^^
-
-**Line of ed.: 34** Tib. adds arhate samyakṣaṃbuddhāya - namaḥ sarva-tathāgatebhyaḥ arhadbhyaḥ samyakṣaṃbuddhebhyaḥ.^^
-
-**Line of ed.: 35** Tib. adds tadyathā oṃ.^^
-
-**Line of ed.: 36** Supplied from Tibetan.^^
-
-**Line of ed.: 37** Supplied from Tibetan.^^
-
-**Line of ed.: 38** Tib. citijvalamavanaya.^^
-
-**Line of ed.: 39** Tibetan rendering finishes up the text here by a few concluding remarks about the merits of the mantra, mentioning the title at the end.^^
+[^39]: Tibetan rendering finishes up the text here by a few concluding remarks about the merits of the mantra, mentioning the title at the end.

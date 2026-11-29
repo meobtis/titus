@@ -1,1300 +1,1310 @@
 ---
 title: "Catuṣpariṣatsūtra"
-titus_id: cps
-script: iast
-language: sa
+titus_id: "cps"
+script: "iast"
+language: "sa"
 buddhist: true
-plain: true
-source_url: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/cps/cps.htm
-source_edition: "Ernst Waldschmidt, Das Catuṣpariṣatsūtra. Eine kanonische Lehrschrift über die Begründung der buddhistischen Gemeinde. Text in Sanskrit und Tibetisch, verglichen mit dem Pāli nebst einer Übersetzung der chinesischen Entsprechung im Vinaya der Mūlasarvāstivādins auf Grund von Turfan-Handschriften herausgegeben. Teil I-III, Berlin 1962 (Abhandlungen der Deutschen Akademie der Wissenschaften zu Berlin, Klasse für Sprachen, Literatur und Kunst, 1960/1),"
-contributors: "Sanskrit text electronically prepared by J. Gippert and K. Kupfer, Frankfurt a/M, 1996-1998; TITUS version by Jost Gippert,"
+source_url: "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/cps/cps.htm"
+source_edition: "Ernst Waldschmidt, Das Catuṣpariṣatsūtra. Eine kanonische Lehrschrift über die Begründung der buddhistischen Gemeinde. Text in Sanskrit und Tibetisch, verglichen mit dem Pāli nebst einer Übersetzung der chinesischen Entsprechung im Vinaya der Mūlasarvāstivādins auf Grund von Turfan-Handschriften herausgegeben. Teil I-III, Berlin 1962 (Abhandlungen der Deutschen Akademie der Wissenschaften zu Berlin, Klasse für Sprachen, Literatur und Kunst, 1960/1), pp. 432-457 (revidierter Text)"
+contributors: "electronically prepared by J. Gippert and K. Kupfer, Frankfurt a/M, 1996-1998; TITUS version by Jost Gippert, Frankfurt a/M, 11.1.1999 / 17.3.2000 / 1.6.2000 / 3.12.2008"
 copyright: "TITUS Project, Johann Wolfgang Goethe-Universität Frankfurt am Main. Digitized text provided for scholarly research."
 ---
 
 # Catuṣpariṣatsūtra
 
-## Varga: E
+## Section E
 
-**Division: 1**
+### E.1
 
-**Sentence: 1** (201.3)^2 bodhisa(ttvo^3 bhagavān u)(182.1)rubilvāyāṃ vihar(aṃ nadyā nairaṃjanāyās tīre bodhimūle sātatyakārī nipako)^4 (201.4) bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyu(kto vi)ha(182.2)rati (/)
+bodhisa(ttvo bhagavān u)rubilvāyāṃ vihar(aṃ nadyā nairaṃjanāyās tīre bodhimūle sātatyakārī nipako) bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyu(kto vi)harati (|)
 
-**Division: 2**
+### E.2
 
-**Sentence: 1** sa rātryāḥ prathame (yāme r̥ddhiviṣayajñānasākṣīkriyāyā abhijñāyāṃ) (201.5) cittaṃ abhinirnāmayaty anekavidham r̥ddhivi(182.3)ṣayaṃ pratyanubhavati (/)
+sa rātryāḥ prathame (yāme ṛddhiviṣayajñānasākṣīkriyāyā abhijñāyāṃ) cittaṃ abhinirnāmayaty anekavidham ṛddhiviṣayaṃ pratyanubhavati (|)
 
-**Division: 3**
+### E.3
 
-**Sentence: 1** tadyathā eko bhūt(vā bahudhā bhavati /
+tadyathā eko bhūt(vā bahudhā bhavati | bahudhā bhūtvā eko bhavati | āvir bhavati tir)o(bhā)vaṃ jñānadarśanena pratyanubhavati (|) tiraskuḍy(aṃ) tiraḥśailaṃ tiraḥprākāram asajyamānaḥ kāy(ena gacchati tadyathā ākāśe | pṛthivyām unmajjananimajjanaṃ ka)roti tadyathā udake (|) udake asajyam(ānaḥ) kāyena gacchati tadyathā (pṛ)thi(vyām |) (ā)kāśe paryaṃgen(a vikramate tadyathā pakṣī śakuniḥ ) | (imāv api candrasūryau e)va(ṃ)mahardhikau (evaṃmahānubhāvau pāṇinā āmārjati parimārjayati yāvad brahmalokād api kāyena vaśe vartaya)t(i |)
 
-**Sentence: 2** bahudhā bhūtvā eko bhavati /
+### E.4
 
-**Sentence: 3** āvir bhavati tir)(201.6)o(bhā)vaṃ jñānadarśanena pra(182.4)tyanubhavati (/) tiraskuḍy(aṃ)^5 tiraḥśailaṃ^6 tiraḥprākāram asajyamānaḥ kāy(ena gacchati tadyathā^7 ākāśe /
+(iti) bodhisatvo bhaga(vān urubilvāyāṃ vi)haraṃ na(dyā nairaṃjanāyās tīre bodhimūle sātatyakārī nipako bodhipakṣikeṣu) dharmeṣu bhāvanāyogam anu(yukto viharaṃ) rātryā(ḥ) pra(thame yāme anekavidham ṛddhiviṣayaṃ pratyanubhavati |)
 
-**Sentence: 4** pr̥thivyām unmajjananimajjanaṃ ka)(182.5)roti tadyathā uda(201.7)ke (/) udake asajyam(ānaḥ) kāyena gacchati tadyathā (pr̥)thi(vyām /)
+### E.5
 
-**Sentence: 5** (ā)kāśe paryaṃgen(a^8 vikramate tadyathā pakṣī śakuniḥ )/
+(atha bodhisa)tvo bhagavān urubilvāyāṃ viha(raṃ pūrvavad yāvad anuyukto vihara)ti (|)
 
-**Sentence: 6** (imāv api candrasūryau e)(183.1)va(ṃ)mahardhikau (evaṃmahānubhāvau pāṇinā āmārjati parimārjayati yāvad brahmalokād api kāyena vaśe vartaya)(185.1)t(i /)
+### E.6
 
-**Division: 4**
+sa rātryāḥ pra(thame yāme pūrvenivāsānusṃrtijñānasākṣīkriyāyā abhijñāyāṃ cittam abhinirnāma)yati so 'neka(vidhaṃ pūrvenivā)saṃ samanu(s)m(arati |)
 
-**Sentence: 1** (iti) bodhisatvo bhaga(vān urubilvāyāṃ vi)(183.2)haraṃ na(dyā nairaṃjanāyās tīre bodhimūle sātatyakārī^9 nipako bodhipakṣikeṣu) (185.2) dharmeṣu bhāvanāyogam anu(yukto viharaṃ) (183.3) rātryā(ḥ) pra(thame yāme anekavidham r̥ddhiviṣayaṃ pratyanubhavati /)
+### E.7
 
-**Division: 5**
+(tadyathaikāṃ jātiṃ dve tisraś catasraḥ yāvad anekān api saṃvartakalpān samanusmarati |)
 
-**Sentence: 1** (atha bodhisa)(191.2)tvo (185.3) bhagavān urubilvāyāṃ viha(raṃ pūrvavad^10 yāvad anuyukto vihara)(183.4)ti (/)
+### E.8
 
-**Division: 6**
+(iti bodhi)satvo bhagav(ā)ṃ (urubilvāyāṃ viharaṃ nadyā nairaṃjanāyās tīre bodhimūle sātatyakārī nipako bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṃ rātryāḥ prathame) yāme pūrvenivā(saṃ samanusmarati |)
 
-**Sentence: 1** sa rātryāḥ pra(thame yāme pūrvenivāsānusṃrtijñānasākṣīkriyāyā abhijñāyāṃ cittam abhinirnāma)(185.4)yati so^1 'neka(vidhaṃ pūrvenivā)(191.3)saṃ samanu(s)m(arati /)
+### E.9
 
-**Division: 7**
+(atha bodhisattvo bhagavān urubilvāyāṃ viharaṃ pūrvavad yāvad anuyukto viharati |)
 
-**Sentence: 1** (tadyathaikāṃ jātiṃ dve tisraś catasraḥ yāvad^2 anekān api saṃvartakalpān samanusmarati /)
+### E.10
 
-**Division: 8**
+(sa rātryā ma)dhyame yā(me divyaśrotrajñānasākṣīkriyāyā abhijñāyāṃ cittam abhinirnāmayati divyena) śrotreṇa viśuddhenātikrāṃta(mānuṣeṇa ubha)yām śabdāṃ (śṛṇoti mānuṣāṃś cāmānuṣāṃś ca ye vā dūre ye vāntike |)
 
-**Sentence: 1** (iti bodhi)(191.7)satvo bhagav(ā)ṃ (urubilvāyāṃ viharaṃ nadyā nairaṃjanāyās tīre bodhimūle sātatyakārī nipako bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṃ rātryāḥ prathame) (184.2) yāme pūrvenivā(saṃ samanusmarati /)
+### E.11
 
-**Division: 9**
+(iti bodhi)satvo bhagavān urubilvāyāṃ viharaṃ na(dyā nairaṃjanāyās tīre) bodhimūle (sātatyakārī nipako bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṃ rātryā madh)y(a)me yāme divyaśrotrajñān(aṃ pratyanubhavati |)
 
-**Sentence: 1** (atha bodhisattvo bhagavān urubilvāyāṃ viharaṃ pūrvavad^3 yāvad anuyukto viharati /)
+### E.12
 
-**Division: 10**
+(atha bodhisattvo bhagavān urubilvāyāṃ viharaṃ pūrvavad yāvad anuyukto viharati |)
 
-**Sentence: 1** (sa rātryā ma)(184.3)dhyame yā(me divyaśrotrajñānasākṣīkriyāyā abhijñāyāṃ cittam abhinirnāmayati divyena) (186.3) śrotreṇa viśuddhenātikrāṃta(mānuṣeṇa ubha)(184.4)yām śabdāṃ (śr̥ṇoti mānuṣāṃś cāmānuṣāṃś ca ye vā dūre ye vāntike /)
+### E.13
 
-**Division: 11**
+(sa rātryā madhyame yāme divyacakṣurjñānasākṣīkriyāyā) vidyāyāṃ cittam abh(inirnāmayati |)
 
-**Sentence: 1** (iti bodhi)(192.2)satvo bhagav(186.4)ān urubilvāyāṃ viharaṃ na(dyā nairaṃjanāyās tīre) (184.5) bodhimūle (sātatyakārī nipako bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṃ rātryā madh)(186.5)y(a)me yāme (192.3) divyaśrotrajñān(aṃ pratyanubhavati /)
+### E.14
 
-**Division: 12**
+(divyena cakṣuṣā viśuddhenātikrāntamānuṣeṇa sattvān paśyati cyavamānān apy upapadyamānān api suvarṇān api durvarṇān api hī)nān api praṇīt(ān api sugatim api gacchato durgatim api yathākarmopagān sattvān yathābhūtaṃ prajānāti |)
 
-**Sentence: 1** (atha bodhisattvo bhagavān urubilvāyāṃ viharaṃ pūrvavad^3 yāvad anuyukto viharati /)
+### E.15
 
-**Division: 13**
+(itīme bhavantaḥ sattvāḥ kāyaduścaritena samanvāgatā vāṅmanoduśca)ritena sa(manvāgatā āryāṇām apavādakā mithyādṛṣṭayo mithyāḍṛṣṭikarmadharmasamādānahetos taddhetos tatpratyayaṃ kāyasya bhedāt paraṃ maraṇād apāyadurgativini)pātam narakeṣū(papadyante |)
 
-**Sentence: 1** (sa rātryā madhyame yāme divyacakṣurjñānasākṣīkriyāyā) (192.4) vidyāyāṃ cittam abh(inirnāmayati /)
+### E.16
 
-**Division: 14**
+(ime vā punar bhavantaḥ sattvāḥ kāyasucaritena samanvāgatā vāṅmanaḥsucaritena samanvāgatā āryāṇām anapavādakāḥ samyagḍṛṣṭayaḥ) samyagd(ṛ)ṣṭikarm(adharmasamādānahetos taddhetos tatpratyayaṃ kāyasya bhedāt sugatau svargaloke deveṣūpapadyante |)
 
-**Sentence: 1** (divyena^4 cakṣuṣā viśuddhenātikrāntamānuṣeṇa sattvān paśyati cyavamānān apy upapadyamānān api suvarṇān api durvarṇān api hī)(192.5)nān api praṇīt(ān api sugatim api gacchato durgatim api yathākarmopagān sattvān yathābhūtaṃ prajānāti /)
+### E.17
 
-**Division: 15**
+(iti bodhisattvo bhagavān urubilvāyāṃ viharaṃ nadyā nairaṃjanāyās tīre bodhimūle sātatyakārī nipako bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṃ rātryā madhyame yāme divyacakṣurjñānaṃ pratyanubhavati |)
 
-**Sentence: 1** (itīme bhavantaḥ sattvāḥ kāyaduścaritena samanvāgatā vāṅmanoduśca)(192.6)ritena sa(manvāgatā āryāṇām apavādakā mithyādr̥ṣṭayo mithyāḍr̥ṣṭikarmadharmasamādānahetos taddhetos tatpratyayaṃ kāyasya bhedāt paraṃ maraṇād apāyadurgativini)(192.7)pātam narakeṣū(papadyante /)
+### E.18
 
-**Division: 16**
+(atha bodhisattvo bhagavān urubilvāyāṃ viharaṃ pūrvavad yāvad anuyukto viharati |)
 
-**Sentence: 1** (ime vā punar bhavantaḥ sattvāḥ kāyasucaritena samanvāgatā vāṅmanaḥsucaritena samanvāgatā āryāṇām anapavādakāḥ samyagḍr̥ṣṭayaḥ) (192.8)^5 samyagd(r̥)ṣṭikarm(adharmasamādānahetos taddhetos tatpratyayaṃ kāyasya bhedāt sugatau svargaloke deveṣūpapadyante /)
+### E.19
 
-**Division: 17**
+(sa rātryāḥ paścime yāme cetaḥparyāyajñānasākṣīkriyāyā abhijñāyām cittam abhinirnāmayati |)
 
-**Sentence: 1** (iti bodhisattvo bhagavān urubilvāyāṃ viharaṃ nadyā nairaṃjanāyās tīre bodhimūle sātatyakārī nipako bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṃ rātryā madhyame yāme divyacakṣurjñānaṃ pratyanubhavati /)
+### E.20
 
-**Division: 18**
+(parasattvānāṃ parapudgalānāṃ vitarkitaṃ vicaritaṃ manasā mānasaṃ yathābhūtaṃ prajānāti |) (sarāgacittaṃ sarāgaṃ cittam iti yathābhūtaṃ prajānāti |) (vigatarāgaṃ vigatarāgam iti yathābhūtaṃ prajānāti |) (sadveṣaṃ vigatadveṣaṃ samohaṃ vigatamohaṃ vikṣiptaṃ saṃkṣiptaṃ līnaṃ pragṛhītam uddhatam anuddhataṃ avyupaśāntaṃ vyupaśāntaṃ samāhitam asamāhitam abhāvitaṃ bhāvitaṃ avimuktaṃ cittam avimuktaṃ cittam iti yathābhūtaṃ prajānāti |) (vimuktaṇn cittaṃ vimuktaṃ cittam iti yathābhūtaṃ prajānāti |)
 
-**Sentence: 1** (atha bodhisattvo bhagavān urubilvāyāṃ viharaṃ pūrvavad^3 yāvad anuyukto viharati /)
+### E.21
 
-**Division: 19**
+(iti bodhisattvo bhagavān urubilvāyāṃ viharaṃ nadyā nairaṃjanāyās tīre bodhimūle sātatyakārī nipako bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṃ rātryāḥ paścime yāme cetaḥparyāyajñānaṃ pratyanubhavati |)
 
-**Sentence: 1** (sa rātryāḥ paścime yāme cetaḥparyāyajñānasākṣīkriyāyā abhijñāyām cittam abhinirnāmayati /)
+### E.22
 
-**Division: 20**
+(atha bodhisattvo bhagavān urubilvāyāṃ viharaṃ pūrvavad yāvad anuyukto viharati |)
 
-**Sentence: 1** (parasattvānāṃ^5 parapudgalānāṃ vitarkitaṃ vicaritaṃ manasā mānasaṃ yathābhūtaṃ prajānāti /)
+### E.23
 
-**Sentence: 2** (sarāgacittaṃ sarāgaṃ cittam iti yathābhūtaṃ prajānāti /)
+(sa rātryāḥ paścime yāme āsravakṣayajñānasākṣīkriyāyā abhijñāyāṃ cittam abhinirnāmayati |)
 
-**Sentence: 3** (vigatarāgaṃ vigatarāgam iti yathābhūtaṃ prajānāti /)
+### E.24
 
-**Sentence: 4** (sadveṣaṃ vigatadveṣaṃ samohaṃ vigatamohaṃ vikṣiptaṃ saṃkṣiptaṃ līnaṃ pragr̥hītam uddhatam anuddhataṃ avyupaśāntaṃ vyupaśāntaṃ samāhitam asamāhitam abhāvitaṃ bhāvitaṃ avimuktaṃ cittam avimuktaṃ cittam iti yathābhūtaṃ prajānāti /)
+(idaṃ duḥkham āryasatyam iti yathābhūtaṃ prajānāti | ayaṃ duḥkhasamudayaḥ | ayaṃ duḥkhanirodhaḥ | iyaṃ duḥkhanirodhagāminī pratipad āryasatyam iti yathābhūtaṃ prajānāti | tasyaivaṃ jānata evaṃ paśyataḥ kāmāsravāc cittaṃ vimucyate | bhavāsravād avidyāsravāc cittaṃ vimucyate | vimuktasya vimukto 'smīti jñānadarśanaṃ bhavati | kṣīṇā me jātir uṣitaṃ brahmacaryaṃ kṛtaṃ karaṇīyaṃ nāparam asmād bhavaṃ prajānāmīti |)
 
-**Sentence: 5** (vimuktaṇn cittaṃ vimuktaṃ cittam iti yathābhūtaṃ prajānāti /)
+### E.25
 
-**Division: 21**
+(iti bhagavān urubilvāyāṃ viharaṃ nadyā nairaṃjanāyās tīre bodhimūle kṛtakṛtyaḥ kṛtakaraṇīyaḥ saṃbuddhabodhis tejodhātuṃ samāpannaḥ |)
 
-**Sentence: 1** (iti bodhisattvo bhagavān urubilvāyāṃ viharaṃ nadyā nairaṃjanāyās tīre bodhimūle sātatyakārī nipako bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṃ rātryāḥ paścime yāme cetaḥparyāyajñānaṃ pratyanubhavati /)
+## Section 1
 
-**Division: 22**
+### 1.1
 
-**Sentence: 1** (atha bodhisattvo bhagavān urubilvāyāṃ viharaṃ pūrvavad^1 yāvad anuyukto viharati /)
+(atha dvayor brahmakāyikayor devatayor etad abhavat |)
 
-**Division: 23**
+### 1.2
 
-**Sentence: 1** (sa rātryāḥ paścime yāme āsravakṣayajñānasākṣīkriyāyā abhijñāyāṃ cittam abhinirnāmayati /)
+(ayaṃ buddho bhagavān urubilvāyāṃ viharati nadyā nairaṃjanāyās tīre bodhimūle acirābhisaṃbuddhabodhis tejodhātusamāpannaḥ saptāham ekaparyaṃkenātināmayati | na cainaṃ kaścit piṇḍakena pratipādayati | yannu mayam enaṃ gatvā pratyekapratyekaṃ gāthābhir abhiṣtuyāma iti |)
 
-**Division: 24**
+### 1.3
 
-**Sentence: 1** (idaṃ^2 duḥkham āryasatyam iti yathābhūtaṃ prajānāti /
+(atha dve brahmakāyike devate tadyathā balavān puruṣaḥ sammiṃjitaṃ vā bāhuṃ prasārayet prasāri)taṃ v(ā) sa(ṃ)m(i)ñjaye(d e)vam (e)va dv(e) brahma(kāyike devate brahmaloke 'ntarhi)te bhagavataḥ purataḥ pratyasth(ā)tām ||
 
-**Sentence: 2** ayaṃ duḥkhasamudayaḥ /
+### 1.4
 
-**Sentence: 3** ayaṃ duḥkhanirodhaḥ /
+athaik(ā) brahmak(ā)y(ikā devatā gāthāṃ babhāṣe |)
 
-**Sentence: 4** iyaṃ duḥkhanirodhagāminī pratipad āryasatyam iti yathābhūtaṃ prajānāti /
+### 1.5
 
-**Sentence: 5** tasyaivaṃ jānata evaṃ paśyataḥ kāmāsravāc cittaṃ vimucyate /
+(u)tt(i)ṣṭha vijitasa(ṃ)gr(āma)  
+(sārtha)vāhānigha vicara loke |  
+deśaya (sugata varadharmaṃ)  
+(bhaviṣyaṃti dhar)m(a)ratnasyājñātāraḥ || (1 |)
 
-**Sentence: 6** bhavāsravād avidyāsravāc cittaṃ vimucyate /
+### 1.6
 
-**Sentence: 7** vimuktasya vimukto 'smīti jñānadarśanaṃ bhavati /
+dvitīyā brahma(kāyi)k(ā) devatā tasyāṃ (velāyāṃ gāthāṃ babhāṣe |)
 
-**Sentence: 8** kṣīṇā me jātir^3 uṣitaṃ brahmacaryaṃ kr̥taṃ karaṇīyaṃ nāparam asmād bhavaṃ prajānāmīti /)
+### 1.7
 
-**Division: 25**
+(uttiṣṭha vijitasaṃgrāma)  
+(pū)rṇalopānigha vicara loke |  
+cittaṃ (hi te suviśuddham)  
+(paṃcadaśyāṃ) va candraḥ paripūṛṇaḥ || 2 ||
 
-**Sentence: 1** (iti^4 bhagavān urubilvāyāṃ viharaṃ nadyā nairaṃjanāyās tīre bodhimūle kr̥takr̥tyaḥ kr̥takaraṇīyaḥ saṃbuddhabodhis tejodhātuṃ samāpannaḥ /)5
+### 1.8
 
-## Varga: 1
+ity uktvā dve (brahmakāyike devate tatraivāntarhite )
 
-**Division: 1**
+### 1.9
 
-**Sentence: 1** (atha dvayor brahmakāyikayor devatayor^1 etad abhavat /)2
+(atha bhagavāṃs ta)syātyayāt tasmāt samādher vyutthāya tas(y)āṃ ve(lāyā)m (gā)thā babhāṣe |
 
-**Division: 2**
+### 1.10
 
-**Sentence: 1** (ayaṃ buddho bhagavān urubilvāyāṃ viharati nadyā nairaṃjanāyās tīre bodhimūle acirābhisaṃbuddhabodhis^3 tejodhātusamāpannaḥ saptāham ekaparyaṃkenātināmayati /
+yac ca kāmasukhaṃ loke  
+yac c(āpi divijaṃ sukham) |  
+(ṭṛṣnākṣayasukhasyaitat)  
+(kalāṃ nārghati ṣoḍaśīm || 1 ||)
 
-**Sentence: 2** na cainaṃ kaścit piṇḍakena pratipādayati /
+### 1.11
 
-**Sentence: 3** yannu mayam^1 enaṃ gatvā pratyekapratyekaṃ gāthābhir abhiṣtuyāma^5 iti^6 /)
+nikṣipya hi guruṃ bhāraṃ  
+nādadyād apa(raṃ punaḥ |)  
+(bhā)rasya duḥkham ādānaṃ  
+bhāranikṣepaṇaṃ sukham || 2 |
 
-**Division: 3**
+### 1.12
 
-**Sentence: 1** (atha dve brahmakāyike^7 devate tadyathā balavān puruṣaḥ sammiṃjitaṃ vā bāhuṃ prasārayet^3 prasāri)taṃ v(ā) sa(ṃ)m(i)ñjaye(d^9 e)vam (e)va dv(e) brahma(kāyike devate brahmaloke^10 'ntarhi)te bhagavataḥ purataḥ pratyasth(ā)tām //^11
+(sarvaṭṛṣṇā viprahāya)  
+(sarvasaṃskārasaṃkṣayāt)  
+sarvopadhiparijñā)nān  
+nāgacchanti punarbhavam || 3 ||
 
-**Division: 4**
+## Section 2
 
-**Sentence: 1** athaik(ā)^12 brahmak(ā)y(ikā devatā gāthāṃ babhāṣe /)
+### 2.1
 
-**Division: 6**
+vimuktiprītisukhapra(tisaṃvedī) buddho bhagavān saptāham ekaparyaṃkeṇātināma(yati sa na kenāpi piṇḍakena pratipāditaḥ )
 
-**Sentence: 1** dvitīyā^14 brahma(kāyi)k(ā) devatā tasyāṃ (velāyāṃ gāthāṃ babhāṣe /)
+### 2.2
 
-**Division: 8**
+(tena khalu samayena) tripusabhallikau vaṇijau paṃcamātraiḥ śaka(ṭaśataiḥ sār)dh(aṃ) tasminn eva mārge adhvapratipannau babhūvatuḥ |
 
-**Sentence: 1** ity^1 uktvā dve (brahmakāyike devate tatraivāntarhite )
+### 2.3
 
-**Division: 9**
+a(tha tripusabhallikayor vaṇijor anyatamāyāḥ purāṇamitrāmātyajñātisālo)hi(tāyā) devatāyā etad abhavat |
 
-**Sentence: 1** (atha bhagavāṃs ta)syātyayāt tasmāt samādher vyutthāya tas(y)āṃ ve(lāyā)m (gā)thā^2 babhāṣe /
+### 2.4
 
-## Varga: 2
+ayaṃ (buddho bhaga)vāṃ urubilvāyāṃ viharati (na)dyā nairaṃjanāyās (t)ī(re bodhimūle acirābhisaṃbuddho vimuktiprītisukhapratisaṃvedī |) (bu)ddho bhagavāṃ sapt(ā)ha(m e)k(apar)yaṃk(e)ṇ(ā)tin(āmaya)t(i) sa na k(e)nac(i)t piṇḍakena pratip(ā)d(i)t(a)ḥ | t(aṃ t)r(ipusabhallikau vaṇijau tatprathamataḥ piṇḍakena pratipādayetāṃ tat syāt tri)pusabhallikayor vaṇijor dī(r)gharātram arthāya hitāya sukhāya | yanv ahaṃ svayam evautsukyam āpadyeyaṃ piṇḍapātaprati(pādanahetor iti |)
 
-**Division: 1**
+### 2.5
 
-**Sentence: 1** vimuktiprītisukhapra(tisaṃvedī)^8 buddho bhagavān saptāham ekaparyaṃkeṇātināma(yati^9 sa^10 na kenāpi piṇḍakena pratipāditaḥ )
+(atha sā devatā sarvaṃ) śakaṭasārthaṃ u(dāre)ṇāvabhāsena spharitvā tripusabhallikau vaṇijāv idam avoc(at |)
 
-**Division: 2**
+### 2.6
 
-**Sentence: 1** (tena khalu samayena) tripusabhallikau^11 vaṇijau paṃcamātraiḥ śaka(ṭaśataiḥ sār)dh(aṃ)^12 tasminn eva mārge adhvapratipannau babhūvatuḥ^13 /
+(vaṇi)jau vaṇijāv ayaṃ buddho bhagavāṃ urubilvāyāṃ vi(harati nadyā nairaṃjanā)yās tīre bodhimūle (acirābhisaṃbuddho vi)muktiprītisukhapratisaṃvedī | buddho bha(gavāṃ saptā)ham ekaparyaṃkenātināmayati sa na kenacit (p)i(ṇḍakena pratipāditaḥ |) (taṃ yuvāṃ tatprathama)taḥ piṇḍak(ena pratipādayataṃ tad yu)ṣmākaṃ bhaviṣyati dīrgharātram arthā(ya hitāya su)khāya |
 
-**Division: 3**
+### 2.7
 
-**Sentence: 1** a(tha tripusabhallikayor^14 vaṇijor anyatamāyāḥ purāṇamitrāmātyajñātisālo)hi(tāyā)^15 (189.1) devatāyā^16 etad abhavat /
+atha tripusabhallikayor vaṇijo(r etad abhavan na batāvaro buddho bhavi)(ṣ)y(a)t(i) nāvaraṃ dharm(ākhyānam |) (yatredānīm de)vatā apy autsukyam āpadyante tasya (tathāgatasyārhata)ḥ samyaksaṃbuddhasya piṇḍapātapratipā(danahe)tor=
 
-**Division: 4**
+### 2.8
 
-**Sentence: 1** ayaṃ (buddho bhaga)vāṃ urubilvāyāṃ viharati (na)dyā nairaṃjanāyās (t)ī(re bodhimūle acirābhisaṃbuddho vimuktiprītisukhapratisaṃvedī /)
+iti viditvā pr(abhūtaṃ madhu ca manthāś cādāya yena bha)gavāṃs tenopajagmatur=
 
-**Sentence: 2** (bu)ddho^17 (189.2) bhagavāṃ sapt(ā)ha(m e)k(apar)yaṃk(e)ṇ(ā)tin(āmaya)t(i)^18 sa na k(e)nac(i)t piṇḍakena pratip(ā)d(i)t(a)ḥ /
+### 2.9
 
-**Sentence: 3** t(aṃ t)r(ipusabhallikau^11 vaṇijau tatprathamataḥ piṇḍakena pratipādayetāṃ tat syāt tri)(189.3)pusabhallikayor^14 vaṇijor dī(r)gharātram arthāya hitāya sukhāya /
+upetya bhaga(vatpādau śirasā vandi)tvaikānte 'sthātām | ekāntasthitau tripusabhallikau (vaṇijāv idam avocatām |)
 
-**Sentence: 4** yanv ahaṃ svayam evautsukyam āpadyeyaṃ^19 piṇḍapātaprati(pādanahetor iti /)
+### 2.10
 
-**Division: 5**
+(ihāvābhyāṃ bhadanta) bhaga(va)ntam u(d)di(śya) piṇḍapāta ānīta(ḥ) prabhūtaṃ madhu (ca manthā)ḥ | taṃ bhagavāṃ p(r)atigṛhṇātv anukaṃpām (upadāyety=)
 
-**Sentence: 1** (atha sā devatā sarvaṃ) (189.4) śakaṭasārthaṃ^20 u(dāre)ṇāvabhāsena spharitvā tripusabhallikau^21 vaṇijāv idam avoc(at /)
+### 2.11
 
-**Division: 6**
+(atha bhagavata etad abhavan na mama pratirūpaṃ syād yad ahaṃ pāṇinā piṇḍa)pātaṃ pratigrahīṣy(āmi tadyathāṃyatīrthikaḥ |) (yanv ahaṃ samanvāhareyaṃ kutra) pūrvakaiḥ samyaksaṃbuddhaiḥ piṇḍa(pātaḥ pratigṛhīto) hitāya prāṇinām |
 
-**Sentence: 1** (vaṇi)jau vaṇijāv ayaṃ buddho bhagavāṃ urubilvāyāṃ vi(harati nadyā nairaṃjanā)(189.5)yās tīre bodhimūle (acirābhisaṃbuddho vi)muktiprītisukhapratisaṃvedī /
+### 2.12
 
-**Sentence: 2** buddho22 bha(gavāṃ saptā)ham^23 ekaparyaṃkenātināmayati sa^24 na kenacit (p)i(ṇḍakena pratipāditaḥ /)
+(deva)tā bhagavata ārocay(anti |) (pātre bhadanta pūrvakaiḥ samyaksaṃ)buddhaiḥ piṇḍapātaḥ pratigṛhīto hitāya prāṇinām | bhagavato 'pi (samanvāḥrtya jñānadarśa)naṃ pravartate pā(tre pūrvakai)ḥ samyaksaṃbuddhaiḥ piṇḍapā(taḥ pratigṛhīto hitāya prāṇi)nām iti |
 
-**Sentence: 3** (taṃ yuvāṃ tatprathama)(190.1)taḥ piṇḍak(ena pratipādayataṃ^25 tad yu)ṣmākaṃ^26 bhaviṣyati dīrgharātram arthā(ya hitāya su)khāya^27 /
+### 2.13
 
-**Division: 7**
+tatra bhagavataḥ pātreṇa pātrakāryam utpannam |
 
-**Sentence: 1** atha tripusabhallikayor^28 vaṇijo(r etad abhavan na batāvaro buddho bhavi)(190.2)(ṣ)y(a)t(i) nāvaraṃ dharm(ākhyānam /)
+## Section 3
 
-**Sentence: 2** (yatredānīm de)vatā apy^29 autsukyam āpadyante tasya (tathāgatasyārhata)ḥ samyaksaṃbuddhasya piṇḍapātapratipā(danahe)(190.3)tor=
+### 3.1
 
-**Division: 8**
+atha catvāro mahārājāno bhagavataḥ pātreṇa utpannaṃ pātrakāryaṃ viditvā anyatarasmāt pāṣāṇamayāt parvatāc catvāri śailamayāni pātrāṇy amanuṣyakṛtāny amanuṣyaniṣṭhitāni svacchāni śucīni niṣpratigandhāny ādāya yena bhagavāṃs tenopajagmur=
 
-**Sentence: 1** iti viditvā pr(abhūtaṃ madhu ca manthāś cādāya yena bha)gavāṃs tenopajagmatur=^30
+### 3.2
 
-**Division: 9**
+upetya bhagavatpādau śirasā vanditvā ekānte tasthur=
 
-**Sentence: 1** upetya^31 bhaga(vatpādau śirasā vandi)tvaikānte 'sthātām /
+### 3.3
 
-**Sentence: 2** ekāntasthitau^32 tripu(190.4)sabhallikau (vaṇijāv idam avocatām /)
+ekāntasthitāś catvāro mahārājāno bhagavaṃtam idam a(vocan |)
 
-**Division: 10**
+### 3.4
 
-**Sentence: 1** (ihāvābhyāṃ^33 bhadanta) bhaga(va)ntam u(d)di(śya)^1 piṇḍapāta ānīta(ḥ) prabhūtaṃ madhu (ca manthā)ḥ /
+ihāsmābhir bhadanta bhagavataḥ pātreṇotpannaṃ pātrakāryaṃ vi(di)tvā anyatarasmāt pāṣāṇamayāt parvatāc catvāri śailamayāni pātrāṇy amanuṣyakṛtāny amanuṣyaniṣṭhitāni acchāni śucīni niṣpratigandhāny ānītāni | atra bhagavāṃs tripusabhallikayor vaṇijoḥ piṇḍapātaṃ pratigṛhṇātu hitāya prāṇinām |
 
-**Sentence: 2** taṃ bhagavāṃ p(r)a(190.5)tigr̥hṇātv anukaṃpām^2 (upadāyety=)
+### 3.5
 
-**Division: 11**
+atha bhagavata etad abhavat | saced ekasya mahārājñaḥ pātraṃ pratigṛhīṣyāmi trayāṇāṃ bhaviṣyaty anyathātvam | saced dvayos trayāṇāṃ pratigṛhīṣyāmi dvayor ekasya bhaviṣyaty anyathātvam | yanv ahaṃ ca(tu)rṇāṃ mahārājñāṃ pātrāṇi pratigṛhya ekaṃ pātram adhimucyeyam |
 
-**Sentence: 1** (atha bhagavata etad abhavan na mama pratirūpaṃ syād yad ahaṃ pāṇinā^3 piṇḍa)pātaṃ pratigrahīṣy(āmi^4 tadyathāṃyatīrthikaḥ /)
+### 3.6
 
-**Sentence: 2** (yanv ahaṃ samanvāhareyaṃ kutra) pūrvakaiḥ samyaksaṃbuddhaiḥ piṇḍa(pātaḥ^5 pratigr̥hīto) hitāya prāṇinām^6 /
+atha bhagavāṃś caturṇāṃ mahārājñāṃ pātrāṇi pratigṛhya ekaṃ pātram adhimuktavāṃ |
 
-**Division: 12**
+### 3.7
 
-**Sentence: 1** (deva)tā bhagavata ārocay(anti /)
+tatra bhagavatā tripusabhallikayor vaṇijoḥ piṇḍapātaḥ pratigṛhīto hitāya prāṇinām (|)
 
-**Sentence: 2** (pātre bhadanta pūrvakaiḥ samyaksaṃ)buddhaiḥ piṇḍapātaḥ^5 pratigr̥hīto hitāya^7 prāṇinām^6 /
+### 3.8
 
-**Sentence: 3** bhagavato 'pi (samanvāḥrtya jñānadarśa)naṃ pravartate pā(tre pūrvakai)ḥ samyaksaṃbuddhaiḥ^8 piṇḍapā(taḥ pratigr̥hīto hitāya prāṇi)nām iti /
+tatra bhagavāṃs tripusabhallikau vaṇijāv āmaṃtrayati | eta yuvāṃ vaṇijau buddha(ṃ) śaraṇaṃ gacchatāṃ dharmaṃ śaraṇaṃ gacchatāṃ yo 'sau bhaviṣyaty anāgate 'dhvani saṃgho nāma tam api yuvāṃ śaraṇaṃ gacchatāṃ(|)
 
-**Division: 13**
+### 3.9
 
-**Sentence: 1** tatra bhagavataḥ pātreṇa pātrakāryam utpannam /
+etāv āvāṃ bhadanta buddhaṃ śaraṇaṃ gacchāva dharmaṃ śaraṇam gacchāva yo 'sau bhaviṣyaty anāgate 'dhvani saṃgho nāma tam apy āvām śaraṇaṃ gacchāvaḥ (|)
 
-## Varga: 3
+### 3.10
 
-**Division: 1**
+atha bhagavāṃs tripusabhallikayor vaṇijos tad dānam anayā abhyanumodananayā abhyanumodate |
 
-**Sentence: 1** atha catvāro mahārājāno^9 bhagavataḥ pātreṇa^10 utpannaṃ pātrakāryaṃ viditvā anyatarasmāt^11 pāṣāṇamayāt parvatāc catvāri śailamayāni pātrāṇy amanuṣyakr̥tāny amanuṣyaniṣṭhitāni^12 svacchāni śucīni niṣpratigandhāny^13 ādāya yena bhagavāṃs tenopajagmur=^14
+### 3.11
 
-**Division: 2**
+sukho vipākah puṇyānām  
+abhiprāyaḥ saṃrdhyate |  
+kṣipraṃ ca paramāṃ śāntiṃ  
+nirvṛtiṃ so 'dhigacchati |
 
-**Sentence: 1** upetya bhagavatpādau śirasā vanditvā ekānte tasthur=^15
+### 3.12
 
-**Division: 3**
+parato ye upasargā  
+devatā mārakāyikāḥ (|)  
+na śaknuvanty antarāyaṃ  
+kṛtapuṇyasya kartu vai || 2 ||
 
-**Sentence: 1** ekāntasthitāś catvāro mahārājāno^9 bhagavaṃtam idam a(vocan /)
+### 3.13
 
-**Division: 4**
+saced dhi sa vyāyatate  
+āryaprajñ(āya) tyāgavāṃ |  
+duḥkhasyāntakriyāyaiva  
+(phā)ṣaṃ bhavati vipaśyataḥ || 3 ||
 
-**Sentence: 1** ihāsmābhir bhadanta bhagavataḥ pātreṇotpannaṃ^16 pātrakāryaṃ vi(di)tvā anyatarasmāt pāṣāṇamayāt parvatāc catvāri śailamayāni pātrāṇy amanuṣyakr̥tāny amanuṣyaniṣṭhitāni^17 acchāni śucīni niṣpratigandhāny^18 ānītāni /
+### 3.14
 
-**Sentence: 2** atra^19 bhagavāṃs^20 tripusabhallikayor vaṇijoḥ piṇḍapātaṃ pratigr̥hṇātu^21 hitāya prāṇinām /
+atha tripusabhallikau vaṇijau bhagavato bhāṣitam abhinandyā(numodya) bhagavatpādau śirasā vanditvā bhagavato 'ntikāt prakrāntau |
 
-**Division: 5**
+## Section 4
 
-**Sentence: 1** atha bhagavata etad abhavat/
+### 4.1
 
-**Sentence: 2** saced^22 ekasya mahārājñaḥ^23 pātraṃ pratigr̥hīṣyāmi^24 trayāṇāṃ bhaviṣyaty^25 anyathātvam /
+atha bhagavāṃ tripusabhallikayor vaṇijor antikāt piṇḍapātam ādāyānyatarasmiṃ pra(deśe) bhaktakṛtyam akārṣīt
 
-**Sentence: 3** saced dvayos^26 trayāṇāṃ pratigr̥hīṣyāmi^24 dvayor ekasya bhaviṣyaty^25 anyathātvam /
+### 4.2
 
-**Sentence: 4** yanv ahaṃ ca(tu)rṇāṃ mahārājñāṃ^27 pātrāṇi pratigr̥hya^28 ekaṃ pātram adhimucyeyam /
+tatra madh(v a)pi (vātikaṃ manthā api vātikās tena bhagavato vātābādhikaṃ glānyam utpannam | 26)
 
-**Division: 6**
+### 4.3
 
-**Sentence: 1** atha bhagavāṃś caturṇāṃ mahārājñāṃ^27 pātrāṇi pratigr̥hya ekaṃ pātram adhimuktavāṃ^29 /
+(atha māraḥ pāpīyāṃ bhagavato) vātābādhikaṃ glānyaṃ viditv(ā yena bhagavāṃs tenopajagāma | upetya bhagavaṃtam idam avocat | 26)
 
-**Division: 7**
+### 4.4
 
-**Sentence: 1** tatra bhagavatā tripusabhallikayor^30 vaṇijoḥ piṇḍapātaḥ pratigr̥hīto hitāya prāṇinām (/)
+(parinirvāhi bhagavaṃ parinirvāṇasamayaḥ sugata)sya |
 
-**Division: 8**
+### 4.5
 
-**Sentence: 1** tatra bhagavāṃs^31 tripusabhallikau vaṇijāv āmaṃtrayati^32 /
+*[Nur in den Parallelen]*
 
-**Sentence: 2** eta^33 yuvāṃ vaṇijau buddha(ṃ) śaraṇaṃ gacchatāṃ^34 dharmaṃ śaraṇaṃ gacchatāṃ35 yo 'sau36 bhaviṣyaty anāgate 'dhvani saṃgho nāma tam api yuvāṃ37 śaraṇaṃ gacchatāṃ^38(/)
+### 4.6
 
-**Division: 9**
+na tāvat pāpīyaṃ parinirv(āsyāmi yāvan na me śrāvakāḥ paṇḍitā bhaviṣyanti vyaktā me)dhāvinaḥ a(lam utpannotpannānāṃ para)pravādinā(ṃ saha dha)rmeṇa ni(grahī)tāraḥ alaṃ svasya vādasya parya(vadātāro bhikṣavo bhikṣuṇya upāsakā upāsikā vaistārikaṃ ca) me (bra)hmacaryaṃ bh(aviṣyati bāhujanyaṃ p)ṛth(u)bhūtaṃ yāvad devama)nuṣyebhyaḥ samya(ks)upr(a)kāśi(tam |)
 
-**Sentence: 1** etāv āvāṃ bhadanta buddhaṃ śaraṇaṃ gacchāva^39 dharmaṃ śaraṇam gacchāva^1 yo 'sau^2 bhaviṣyaty anāgate 'dhvani saṃgho nāma tam apy^3 āvām śaraṇaṃ gacchāvaḥ^4 (/)
+### 4.7
 
-**Division: 10**
+(atha mārasya pāpīyasa etad abhavat parinirvāsyate śramaṇo gautama iti vi)di(tvā d)uḥkhī durmanā v(ip)r(atisārī tatraivāṃt(ar)h(i)taḥ |
 
-**Sentence: 1** atha bhagavāṃs tripusabhallikayor^5 vaṇijos tad dānam anayā^6 abhyanumodananayā abhyanumodate^7 /
+## Section 5
 
-**Division: 14**
+### 5.1
 
-**Sentence: 1** atha tripusabhallikau^20 vaṇijau bhagavato bhāṣitam abhinandyā(numodya) bhagavatpādau^21 śirasā vanditvā bhagavato 'ntikāt prakrāntau^22 /
+ath(a) ś(a)kro devendro bhaga(vato vātābādhikaṃ glānyam utpannaṃ viditvā yasyā jaṃbvā nāmnā jaṃbudvīpaś ca prajñāyate) tasyā nātidūre mahad (dha)r(īta)kīv(anaṃ) tato harītakī(r) varṇagandharasopetā ād(āya yena bhagavāṃs tenopajagāma |)
 
-## Varga: 4
+(upetya bhagavatpādau śirasā vanditv)aikānte asthād=
 
-**Division: 1**
+### 5.2
 
-**Sentence: 1** atha bhagavāṃ^23 tripusabhallikayor^24 vaṇijor antikāt piṇḍapātam ādāyānyatarasmiṃ^25 pra(deśe) bhaktakr̥tyam akārṣīt
+e(kā)ntasthitaḥ śakro (deve)ndro bhagavantam idam avocat | i(h)āhaṃ bh(ada)ṃ(ta bhagavato vātābādhikaṃ glānyam utpannaṃ viditvā yasyā jambvā nāmnā jambudvīpaḥ prajñā)yate tasyā nātidūre mahad dharītakīvanaṃ tato mayā harīta)kyo varṇa(gandharasopetā ānītās tā bhagavān) pari(bhuṅktāṃ tā bhagavatā paribhuktā vātaṃ cānulomayiṣya)nti vātābādhikaṃ ca glānyaṃ praśamayiṣyanti (|)
 
-**Division: 2**
+### 5.3
 
-**Sentence: 1** tatra madh(v a)pi (vātikaṃ manthā api vātikās tena bhagavato vātābādhikaṃ glānyam utpannam /26)
+tā bhaga(vān paribhuktavāṃ bhagavatā paribhuktā vātaṃ cānulomaya)nti vātābādhi(kaṃ ca glānyaṃ praśamayanti tena) bh(a)gavataḥ kṣamaṇīyataraṃ cābhūd yāpan(ī)y(a)tar(aṃ) ca |
 
-**Division: 3**
+## Section 6
 
-**Sentence: 1** (atha māraḥ pāpīyāṃ bhagavato) vātābādhikaṃ glānyaṃ^27 viditv(ā yena bhagavāṃs tenopajagāma^28 /
+### 6.1
 
-**Sentence: 2** upetya bhagavaṃtam idam avocat /26)
+a(tha bhagavān yathābhiramyaṃ bodhimūle vihṛtya yena muca)lindasya nā(garājasya bhavanaṃ tenopajagāma |)
 
-**Division: 4**
+(u)pety(ānyatamaṃ vṛkṣa)m(ū)laṃ niḥśritya niṣaṇṇaḥ paryaṃgaṃ ābhujya ṛjuṃ k(āyaṃ praṇidhā)ya prati(mukhāṃ sṃrtim upasthāpya |)
 
-**Sentence: 1** (parinirvāhi^29 bhagavaṃ parinirvāṇasamayaḥ sugata)sya /
+### 6.2
 
-**Division: 5**
+(tena khalu samayena mucalindasya nagarājasya bhavane saptāhika akā)l(a)m(e)ghaḥ samu(p)āga(ta)ḥ (|)
 
-**Sentence: 1** (Nur in den Parallelen)^30
+### 6.3
 
-**Division: 6**
+atha (muca)lindo nāgarā(jā saptāhikam ak(ā)l(ameghaṃ samupāgataṃ viditvā bhavanād abhyudgamya saptakṛtvaḥ kāyena kāyaṃ veṣṭayitvā upari mahāntalṇ pha)ṇaṃ kṛtvāsth(ā)t (|) mā bhagavata idaṃ s(aptā)haṃ śītaṃ bhaviṣyati mā uṣṇaṃ mā (daṃśamaśakavātātapasarīṣrpasaṃsparśāḥ kāyaṃ paritāpayiṣyaṃti |)
 
-**Sentence: 1** na tāvat^31 pāpīyaṃ parinirv(āsyāmi yāvan na me śrāvakāḥ paṇḍitā bhaviṣyanti vyaktā me)dhāvinaḥ^32 a(lam utpannotpannānāṃ para)pravādinā(ṃ^33 saha dha)rmeṇa ni(grahī)tāraḥ^34 alaṃ svasya vādasya parya(vadātāro^34 bhikṣavo bhikṣuṇya^35 upāsakā upāsikā vaistārikaṃ ca) me (bra)hmacaryaṃ bh(aviṣyati bāhujanyaṃ^36 p)r̥th(u)bhūtaṃ yāvad devama)nuṣyebhyaḥ samya(ks)upr(a)kāśi(tam^1 /)
+### 6.4
 
-**Division: 7**
+(atha mucali)n(d)o (nā)garājā taṃ sap(t)ā(h)i(ka)m akālam(e)gh(aṃ) vigataṃ vi(d)itvā bhaga(va)taḥ (kāyena kāyam udveṣṭya aṅgadakuṇḍalavicitramālyābharaṇānulepano bhūtvā) ye(na) bhagavāṃs te(nāṃjaliṃ praṇamya bhagavantam idam avocat |)
 
-**Sentence: 1** (atha^2 mārasya pāpīyasa etad abhavat parinirvāsyate^3 śramaṇo gautama iti vi)di(tvā d)uḥkhī durmanā v(ip)r(atisārī tatraivāṃt(ar)h(i)taḥ^4 /
+### 6.5
 
-## Varga: 5
+mā bhaga(vata) idaṃ (saptāhaṃ śītam abhūd mā uṣṇaṃ mā daṃśamaśakavātātapasarīṣrpasaṃsparśāḥ kāyaṃ paritā)pitavantaḥ |
 
-**Division: 1**
+### 6.6
 
-**Sentence: 1** ath(a) ś(a)kro devendro bhaga(vato vātābādhikaṃ glānyam utpannaṃ^5 viditvā yasyā jaṃbvā nāmnā jaṃbudvīpaś ca prajñāyate) tasyā^6 nātidūre mahad (dha)r(īta)kīv(anaṃ) tato harītakī(r)^7 varṇagandharasopetā ād(āya yena bhagavāṃs tenopajagāma^8 /)
+(atha bhagavāṃs tasyāṃ velā)yā(ṃ) gāth(ā ba)bhā(ṣe |)
 
-**Sentence: 2** (upetya bhagavatpādau śirasā vanditv)aikānte^9 asthād=
+### 6.7
 
-**Division: 2**
+sukho vi(v)e(kas tuṣṭa)sya  
+śrut(adharmasya paśyataḥ |)  
+(avyāvadhya sukhaṃ loke)  
+(prāṇabhūteṣu saṃyamaḥ || 1 ||)
 
-**Sentence: 1** e(kā)ntasthitaḥ śakro (deve)ndro bhagavantam idam avocat /
+### 6.8
 
-**Sentence: 2** i(h)āhaṃ^10 bh(ada)ṃ(ta^11 bhagavato vātābādhikaṃ glānyam utpannaṃ^12 viditvā yasyā^13 jambvā nāmnā jambudvīpaḥ prajñā)yate tasyā^14 nātidūre mahad dharītakīvanaṃ tato mayā harīta)kyo varṇa(gandharasopetā^15 ānītās tā bhagavān) pari(bhuṅktāṃ tā bhagavatā paribhuktā vātaṃ cānulomayiṣya)nti vātābādhikaṃ ca^16 glānyaṃ praśamayiṣyanti^17 (/)
+(sukhaṃ viragatā loke)  
+(kāmānāṃ samatikramaḥ | 7)  
+asmimā)nasya yo (v)inaya  
+etad (v)ai par(a)maṃ sukham || 2 ||)
 
-**Division: 3**
+## Section 7
 
-**Sentence: 1** tā bhaga(vān paribhuktavāṃ bhagavatā paribhuktā vātaṃ cānulomaya)nti^18 vātābādhi(kaṃ ca glānyaṃ praśamayanti tena) bh(a)gavataḥ kṣamaṇīyataraṃ^19 cābhūd yāpan(ī)y(a)tar(aṃ)^20 ca /
+### 7.1
 
-## Varga: 6
+(atha bhagavān yathābhiramyaṃ mucalindasya nāgarājasya bhavane viḥrtya yena bodhimūlaṃ tenopajagāma |)
 
-**Division: 1**
+### 7.2
 
-**Sentence: 1** a(tha bhagavān yathābhiramyaṃ bodhimūle vihṛtya yena muca)lindasya^21 nā(garājasya bhavanaṃ^22 tenopajagāma^23 /)
+(upetya prajñapta eva tṛṇasaṃstarake niṣaṇṇaḥ paryaṃkam ābhujya ṛjuṃ kāyaṃ praṇidhāya pratimukho smṛtim upasthāpya saptāham ekaparyaṃkenātināmayati idam evaṃ dvādaśāṅgaṃ pratītyasamutpādam anulomaṃ pratilomaṃ vyavalokayan=)
 
-**Sentence: 2** (u)pety(ānyatamaṃ vr̥kṣa)m(ū)laṃ niḥśritya^24 niṣaṇṇaḥ^25 paryaṃgaṃ^26 ābhujya r̥juṃ^27 k(āyaṃ praṇidhā)ya prati(mukhāṃ^28 sṃrtim upasthāpya /^29)
+### 7.3
 
-**Division: 2**
+(yad utāsmin satīdaṃ bhavaty asyotpādād idam utpadyate yad utāvidyāpratyayāḥ saṃskārāḥ saṃskārapratyayaṃ vijñānaṃ vijñānapratyayaṃ nāmarūpam nāmarūpapratyayaṃ ṣaḍāyatanaṃ ṣaḍāyatanapratyayaḥ sparśaḥ sparśapratyayā vedanā vedanāpratyayā tṛṣṇā tṛṣṇāpratyayam upadānam upādānapratyayo bhavo bhavapratyayā jātir jātipratyayā jarāmaraṇaśokaparidevaduḥkhadaurmanasyopāyāsāḥ saṃbhavaṃty evam asya kevalasya mahato duḥkhaskandhasya samudayo bhavati |)
 
-**Sentence: 1** (tena khalu samayena mucalindasya^30 nagarājasya bhavane saptāhika^31 akā)l(a)m(e)ghaḥ^32 samu(p)āga(ta)ḥ (/)
+### 7.4
 
-**Division: 3**
+(yad utāsminn asatīdaṃ na bhavaty asya nirodhād idaṃ nirudhyate yad utāvidyānirodhāt saṃskāranirodhaḥ saṃskāranirodhād vijñānanirodho vijñānanirodhān nāmarūpanirodho nāmarūpanirodhāt ṣaḍāyatananirodhaḥ ṣaḍāyatananirodhāt sparśanirodhaḥ sparśanirodhād vedanānirodho vedanānirodhāt tṛṣṇānirodhas tṛṣṇānirodhād upādānanirodha upādānanirodhād bhavanirodho bhavaniro)dhāj jāt(i)n(i)r(o)dh(o jātinirodhāj jarā)maraṇa(śokaparideva)duḥkhad(aur)manas(yopāyāsā nirudhyante evam asya kevalasya mahato duḥ)khaskandhasya nirodho bha(va)t(i) |
 
-**Sentence: 1** atha (muca)lindo^33 nāgarā(jā saptāhikam ak(ā)l(ameghaṃ samupāgataṃ viditvā bhavanād abhyudgamya saptakr̥tvaḥ^34 kāyena^35 kāyaṃ veṣṭayitvā upari mahāntalṇ pha)ṇaṃ kr̥tvāsth(ā)t (/)
+### 7.5
 
-**Sentence: 2** mā bhagavata idaṃ s(aptā)haṃ śītaṃ^36 bhaviṣyati mā uṣṇaṃ mā (daṃśamaśakavātātapasarīṣrpasaṃsparśāḥ kāyaṃ^37 paritāpayiṣyaṃti^38/)
+atha bha(gavāṃs tasyaiva) saptāhasyātyayāt t(asmāt sa)mādher vyutthāya tasyāṃ (velāyāṃ gāthā babhāṣe |)
 
-**Division: 4**
+### 7.6
 
-**Sentence: 1** (atha^39 mucali)n(d)o^40 (nā)garājā taṃ^41 sap(t)ā(h)i(ka)m akālam(e)gh(aṃ) vigataṃ vi(d)itvā bhaga(va)taḥ (kāyena kāyam udveṣṭya aṅgadakuṇḍalavicitramālyābharaṇānulepano bhūtvā) ye(na) bhagavāṃs te(nāṃjaliṃ^42 praṇamya^43 bhagavantam idam avocat/)
+(yadā ime prādur bhavanti dha)rmā  
+ātāpino dhyāyato brāhmaṇasya (|)  
+(athāsya) kāṃkṣā vyapayānti sarvā  
+(ya)dā prajānāti sahetudh(armam || 1 ||)
 
-**Division: 5**
+### 7.7
 
-**Sentence: 1** mā bhaga(vata) idaṃ (saptāhaṃ śītam abhūd^44 mā uṣṇaṃ mā daṃśamaśakavātātapasarīṣrpasaṃsparśāḥ^1 kāyaṃ paritā)pitavantaḥ /
+(yadā ime prādur bhavanti dharmā)  
+(ātāpino dhāya)to brāhmanasya |  
+athāsya kāṃkṣ(ā) vyapayānti sarvā  
+y(adā pra)jānāti sahetuduḥkham (|| 2 ||)
 
-**Division: 6**
+### 7.8
 
-**Sentence: 1** (atha^2 bhagavāṃs tasyāṃ velā)yā(ṃ) gāth(ā ba)bhā(ṣe /)^3
+(yadā ime prādur bhavanti dharmā)  
+(ātāpino dhyā)yato brāhmaṇasya |  
+athāsya kāṃkṣā vyapayānti sa(rvā)  
+(yadā kṣayaṃ) vedanānām avaiti (|| 3 ||)
 
-## Varga: 7
+### 7.9
 
-**Division: 1**
+(yada ime pradur bhavanti dharmā)  
+(ātāpino dhyāya)to brāhmaṇasya |  
+athāsya kāṃkṣā (vyapayā)n(t)i sarvā  
+yadā kṣayaṃ praty(ayānām avaiti ||) 4 ||
 
-**Sentence: 1** (atha bhagavān yathābhiramyaṃ mucalindasya^10 nāgarājasya bhavane viḥrtya yena bodhimūlaṃ tenopajagāma^11 /)
+### 7.10
 
-**Division: 2**
+yadā ime (prādur bhavanti dharmā)  
+(ātāpino dhyāyato brāhmaṇasya |)  
+athāsya kāṃkṣā vyapayānti sarvā  
+y(adā kṣayaṃ āsravā)ṇām avaiti || 5 ||
 
-**Sentence: 1** (upetya^12 prajñapta eva tr̥ṇasaṃstarake^13 niṣaṇṇaḥ paryaṃkam ābhujya r̥juṃ kāyaṃ^14 praṇidhāya pratimukho^15 smr̥tim upasthāpya saptāham ekaparyaṃkenātināmayati idam evaṃ dvādaśāṅgaṃ pratītyasamutpādam anulomaṃ^16 pratilomaṃ vyavalokayan=)
+### 7.11
 
-**Division: 3**
+yadā ime (prādur bhavanti dha)r(m)ā  
+ā(tāpino dhyāyato brāhmaṇasya |)  
+(avabhāsayaṃs tiṣṭhati) (sa)rvalok(aṃ)  
+(sūryo yathaivābhyudito 'ntarikṣe || 67 ||)
 
-**Sentence: 1** (yad utāsmin satīdaṃ bhavaty asyotpādād idam utpadyate yad utāvidyāpratyayāḥ^17 saṃskārāḥ saṃskārapratyayaṃ vijñānaṃ vijñānapratyayaṃ nāmarūpam nāmarūpapratyayaṃ^18 ṣaḍāyatanaṃ^19 ṣaḍāyatanapratyayaḥ^20 sparśaḥ sparśapratyayā vedanā vedanāpratyayā tr̥ṣṇā tṛṣṇāpratyayam upadānam upādānapratyayo bhavo bhavapratyayā jātir^21 jātipratyayā jarāmaraṇaśokaparidevaduḥkhadaurmanasyopāyāsāḥ^22 saṃbhavaṃty^23 evam asya kevalasya mahato duḥkhaskandhasya samudayo^24 bhavati /)
+### 7.12
 
-**Division: 4**
+(yadā ime prādur bhavanti dharmā  
+ātāpino dhyāyato brāhmaṇasya |)  
+(vidhūpayaṃs tiṣṭhati mārasainyaṃ  
+buddho hi saṃyojanavipramuktaḥ || 77 ||)
 
-**Sentence: 1** (yad utāsminn^25 asatīdaṃ na bhavaty asya nirodhād idaṃ nirudhyate yad utāvidyānirodhāt saṃskāranirodhaḥ saṃskāranirodhād^26 vijñānanirodho vijñānanirodhān nāmarūpanirodho nāmarūpanirodhāt ṣaḍāyatananirodhaḥ ṣaḍāyatananirodhāt sparśanirodhaḥ sparśanirodhād vedanānirodho vedanānirodhāt tr̥ṣṇānirodhas^27 tr̥ṣṇānirodhād upādānanirodha^27 upādānanirodhād bhavanirodho bhavaniro)(202.1)dhāj jāt(i)n(i)r(o)dh(o jātinirodhāj jarā)maraṇa(śokaparideva)duḥkhad(aur)manas(yopāyāsā nirudhyante^23 evam asya kevalasya mahato duḥ)(202.2)khaskandhasya nirodho bha(va)t(i) /
+## Section 8
 
-**Division: 5**
+### 8.1
 
-**Sentence: 1** atha bha(gavāṃs tasyaiva) saptāhasyātyayāt^29 t(asmāt sa)mādher vyutthāya tasyāṃ (velāyāṃ gāthā babhāṣe^30 /)
+atha bhagavata etad abhavad=)
 
-## Varga: 8
+### 8.2
 
-**Division: 1**
+(adhigato me dharmo gambhīro gambhīrāvabhāso durdṛśo duranubodhaḥ atarkyo 'tarkyāvacara sūkṣmo nipuṇa paṇḍi)tavijñavedan(ī)yaḥ (|)
 
-**Sentence: 1** atha bhagavata^11 etad abhavad=)
+### 8.3
 
-**Division: 2**
+taṃ cāhaṃ pareṣā(m ārocayeyaṃ) t(aṃ) ca pare na vij(ānīyus sa mama syād vighātaḥ syāt klamathaḥ syāc cetaso 'nudaya eva | yanv aham ekākī) araṇye pravaṇe dṛṣṭadharmasukhavi(hārayo)gaṃ anuyukto viharey(am iti |)
 
-**Sentence: 1** (adhigato me dharmo gambhīro gambhīrāvabhāso durdr̥śo^12 duranubodhaḥ^13 atarkyo 'tarkyāvacara^14 sūkṣmo nipuṇa^15 paṇḍi)(203.2)tavijñavedan(ī)yaḥ (/)
+### 8.4
 
-**Division: 3**
+(iti tatra bhagavata alpotsukavihāratāyāṃ cittaṃ krāmati na dharmadeśanāyām=)
 
-**Sentence: 1** taṃ cāhaṃ pareṣā(m ārocayeyaṃ)^16 t(aṃ) ca pare na vij(ānīyus^17 sa mama syād vighātaḥ syāt klamathaḥ^13 syāc cetaso 'nudaya^19 eva /
+### 8.5
 
-**Sentence: 2** yanv aham ekākī) (203.3) araṇye pravaṇe^20 dr̥ṣṭadharmasukhavi(hārayo)gaṃ^21 anuyukto viharey(am iti^22 /)
+(atha brahma)ṇaḥ sabhāpate(r etad abhavat |)
 
-**Division: 4**
+### 8.6
 
-**Sentence: 1** (iti^23 tatra bhagavata alpotsukavihāratāyāṃ cittaṃ krāmati na dharmadeśanāyām=)
+(vinaśyati batāyaṃ lokaḥ praṇaśyati batā)yaṃ lokaḥ yatredānīṃ kadācit karhicit tathāgatā a(rhantaḥ samyaksaṃ)buddhā loke utpady(ante tadyathā udumbarapuṣpam | tasya cādya bhagavata) alpotsukavihāratāyāṃ cittaṃ kr(ā)mati na dharmadeśa(nāyām |) yanv ahaṃ gatvā adhyeṣeyaṃ (|)
 
-**Division: 5**
+### 8.7
 
-**Sentence: 1** (atha brahma)ṇaḥ^24 sabhāpate(r^25 etad abhavat /)
+(a)tha bra(hmā sa)bhāpatis tadyathā bala(vān puruṣaḥ) sa(ṃ)mi(ṃ)jitaṃ vā bāhuṃ prasārayet prasāritaṃ vā s(aṃ)mi(ṃ)jayed evam eva br(ahmā) sabhāpatir brahmaloke ('ntarhito bhagavataḥ pu)rataḥ pratyasthād=
 
-**Division: 6**
+### 8.8
 
-**Sentence: 1** (vinaśyati^23 batāyaṃ lokaḥ praṇaśyati batā)(203.4)yaṃ lokaḥ yatredānīṃ kadācit karhicit^27 tathāgatā a(rhantaḥ^28 samyaksaṃ)buddhā loke^29 utpady(ante tadyathā udumbarapuṣpam /
+atha brah(m)ā sabhāpatis tasyām velāyāṃ (gā)thāṃ babhāṣe (|)
 
-**Sentence: 2** tasya cādya bhagavata^30) (203.6) alpotsukavihāratāyāṃ cittaṃ kr(ā)mati na dharmadeśa(nāyām /)
+### 8.9
 
-**Sentence: 3** yanv^1 ahaṃ^2 gatvā^3 adhyeṣeyaṃ (/)
+(prādur) babhūva magadheṣu pūrvaṃ  
+dh(armo hy a)śuddhaḥ samalānubuddhaḥ |  
+avavṛṇīṣva amṛtasya dvāraṃ  
+vadasva dharmaṃ virajānubuddham ||
 
-**Division: 7**
+### 8.10
 
-**Sentence: 1** (a)tha bra(hmā sa)bhāpatis^4 tadyathā bala(vān puruṣaḥ)(203.6) sa(ṃ)mi(ṃ)jitaṃ^5 vā bāhuṃ prasārayet prasāritaṃ vā s(aṃ)mi(ṃ)jayed^6 evam eva br(ahmā) sabhāpatir^7 brahmaloke ('ntarhito bhagavataḥ^8 pu)rataḥ pratyasthād=^9
+atha bhagavāṃs tasyāṃ velāyāṃ g(ā)thāṃ babhāṣe |
 
-**Division: 8**
+### 8.11
 
-**Sentence: 1** atha brah(m)ā sabhā(203.7)patis^10 tasyām velāyāṃ (gā)thāṃ babhāṣe^11 (/)
+kṛcchreṇa me adhigataḥ  
+khilā brahmaṃ pradālitāḥ (|)  
+bhavarāgaparītair hi  
+nāyaṃ dharmaḥ susaṃbuddhaḥ ||
 
-**Division: 10**
+### 8.12
 
-**Sentence: 1** a(203.8)tha^13 bhagavāṃs tasyāṃ velāyāṃ g(ā)thāṃ babhāṣe /
+pratisrotogāminam mārgam  
+gaṃbhīram anudurdṛśam |  
+na drakṣyanti rāgāraktās  
+tamaḥskandhena nivṛtāḥ || 24
 
-**Division: 13**
+### 8.13
 
-**Sentence: 1** saṃti^25 bhadanta satvāḥ^23 loke jātā loke vr̥ddhās tīkṣṇendriyā api madhyendriyā api mr̥dvindriyā api svākārāḥ suvineyā^27 alparajasaḥ^28 alparajaskajātīyāh ye aśravaṇād^29 dharmasya parihīyaṃte (/^30)
+saṃti bhadanta satvāḥ loke jātā loke vṛddhās tīkṣṇendriyā api madhyendriyā api mṛdvindriyā api svākārāḥ suvineyā alparajasaḥ alparajaskajātīyāh ye aśravaṇād dharmasya parihīyaṃte (|) deśayatu bhagavāṃ dharmaṃ deśayatu sugato dharmaṃ bhavisyaṃti dharmaratnasyājñātāraḥ (|)
 
-**Sentence: 2** deśayatu bhagavāṃ^31 dharmaṃ deśayatu sugato dharmaṃ bhavisyaṃti^32 dharmaratnasyājñātāraḥ (/)
+### 8.14
 
-**Division: 14**
+atha bhagavata etad abhavad yanv aham svayam eva buddhacakṣuṣā lokaṃ vyavalokayeyaṃ
 
-**Sentence: 1** atha bhagavata etad abhavad^33 yanv aham svayam eva buddhacakṣuṣā lokaṃ vyavalokayeyaṃ^34
+### 8.15
 
-**Division: 15**
+adrākṣīd bhagavāṃ svayam eva buddhacakṣuṣā lokaṃ vyavalokayaṃ saṃti satvā loke jātāḥ loke vṛddhās tīkṣṇendriyā api madhyendriyā api ṃrdvindriyā api | svākārāḥ suvineyāḥ alparajasaḥ alparajaskajātīyāḥ ye aśravaṇād dharmasya parihīyaṃte | dṛṣṭvā ca punar asya mahākaruṇā satveṣv avakrāṃtā |
 
-**Sentence: 1** adrākṣīd^35 bhagavāṃ svayam eva buddhacakṣuṣā lokaṃ vyavalokayaṃ^36 saṃti satvā loke jātāḥ loke vr̥ddhās tīkṣṇendriyā api madhyendriyā api ṃrdvindriyā api /^37
+### 8.16
 
-**Sentence: 2** svākārāḥ suvineyāḥ alparajasaḥ^38 alparajaskajātīyāḥ ye aśravaṇād^39 dharmasya parihīyaṃte /^37
+atha bhagavāṃs tasyāṃ velāyāṃ g(ā)thāṃ babhāṣe |
 
-**Sentence: 3** dr̥ṣṭvā ca punar asya mahākaruṇā^40 satveṣv avakrāṃtā /^37
+### 8.17
 
-**Division: 16**
+avāvariṣye aṃrtasya dvāraṃ  
+ye śrotukāmāḥ pramodantu śrāddhāḥ (|)  
+viheṭhaprekṣī pracuraṃ na bhāṣe  
+dharmaṃ praṇītaṃ manujeṣu brahman ||
 
-**Sentence: 1** atha bhagavāṃs tasyāṃ^41 velāyāṃ g(ā)thāṃ babhāṣe^42 /
+### 8.18
 
-**Division: 18**
+atha brahmaṇaḥ sabhāṃpater etad abha(vat |) (deśayiṣyati bhagavān dharmaṃ deśa)yiṣyati sugato dharmam iti viditvā hṛ(ṣṭas tuṣṭa pramudita udagra prītisaumanasyajāto bhagavatpādau śirasā vanditvā bhagavantaṃ triḥpradakṣiṇīkṛtya tatraivāntarhitaḥ |)
 
-**Sentence: 1** atha brahmaṇaḥ^3 sabhāṃpater^4 etad abha(vat /)
+## Section 9
 
-**Sentence: 2** (deśayiṣyati^5 bhagavān dharmaṃ deśa)yiṣyati^5 sugato dharmam iti viditvā hr̥(ṣṭas^3 tuṣṭa^7 pramudita udagra prītisaumanasyajāto^8 bhagavatpādau^9 śirasā vanditvā^10 bhagavantaṃ triḥpradakṣiṇīkr̥tya^11 tatraivāntarhitaḥ /)
+### 9.1
 
-## Varga: 9
+(a)tha bhaga(vata e)tad abhavat |
 
-**Division: 1**
+kasya nv ahaṃ pratha(mato dharmaṃ deśayeyam |)
 
-**Sentence: 1** (a)tha bhaga(vata e)tad abhavat /^12
+### 9.2
 
-**Sentence: 2** kasya nv ahaṃ pratha(mato^13 dharmaṃ deśayeyam^14 /)
+(atha bhagavata etad abhavad yanv aham ārāḍakālāmasya prathamato) dh(a)rmaṃ deśayey(aṃ yo) me pūrvācārya eva sa(mānaḥ) paramayā mānanayā mānitavān paramayā pūjanayā pūjitavān parameṣu ca pratyayeṣu āptamanāś cābhūd abhirāddhaś ca (|)
 
-**Division: 2**
+### 9.3
 
-**Sentence: 1** (atha bhagavata etad abhavad yanv aham ārāḍakālāmasya^12 prathamato^13) dh(a)rmaṃ deśayey(aṃ yo) me^16 pūrvācārya^17 eva sa(mānaḥ)^18 paramayā mānanayā mānitavān paramayā pūjanayā pūjitavān^19 parameṣu ca pratyayeṣu āptamanāś^20 cābhūd abhirāddhaś ca (/^12)
+(devatā bhagavata) āro(cayanti) saptāhakālagata ār(ā)ḍakālāmaḥ (|)
 
-**Division: 3**
+### 9.4
 
-**Sentence: 1** (devatā bhagavata) āro(cayanti) saptāhakālagata^21 ār(ā)ḍakālāmaḥ (/)
+(bhagavato) 'pi sam(anvāḥrtya jñānadarśanaṃ pravartate | saptāhakālagata ārāḍakālāmaḥ |)
 
-**Division: 4**
+### 9.5
 
-**Sentence: 1** (bhagavato) 'pi sam(anvāḥrtya jñānadarśanaṃ pravartate^22 /
+(atha bhagavata etad abhavad mahatī ba)teyaṃ jyānir ārāḍasya kālakriyāyai ya imaṃ dharmavinayaṃ nāśrau(ṣīt |) (sacet sa imaṃ dharmavinayam aśroṣyad ajñāsyat sa imaṃ dharmavinayam ity=)
 
-**Sentence: 2** saptāhakālagata^23 ārāḍakālāmaḥ /)
+### 9.6
 
-**Division: 5**
+(atha bhagavata etad abhavat | kasya nv ahaṃ prathamato dharmaṃ deśayeyam | atha bhagavata etad abhavat | yanv aham udrakasya rāma)putrasya pr(atha)mato dharmaṃ deśayeya(ṃ) yo me pūrvācārya eva samā(naḥ paramayā mānanayā mānitavān paramayā pūjanayā pujitavān parameṣu ca pratyayeṣv āptamanāś cābhūd abhirāddhaś ca |)
 
-**Sentence: 1** (atha bhagavata etad abhavad mahatī ba)teyaṃ jyānir ārāḍasya^24 kālakriyāyai^25 ya imaṃ dharmavinayaṃ nāśrau(ṣīt /)
+### 9.7
 
-**Sentence: 2** (sacet^26 sa imaṃ dharmavinayam aśroṣyad ajñāsyat sa imaṃ dharmavinayam ity=)
+(deva)tā (bhagavata) ā(roca)yanti abhidoṣakālagato māriṣa udrako rāmaputr(aḥ |)
 
-**Division: 6**
+### 9.8
 
-**Sentence: 1** (atha bhagavata etad abhavat /
+(bhagavato 'pi samanvāḥrtya jñānadarśanaṃ pravartate | abhidoṣakālagato udrako rāmaputrah | atha bhagavata etad abhavat | mahatī bateyaṃ jyānir udrakasya rāmaputrasya kālakriyāyai ya imaṃ dharmavinayaṃ) nāśrauṣīt sacet sa (imaṃ dharmavinayam aśroṣyad) (a)jñ(ā)sy(at sa) im(aṃ) dha(r)mavi(nayam ity=)
 
-**Sentence: 2** kasya nv ahaṃ prathamato^13 dharmaṃ^27 deśayeyam /
+### 9.9
 
-**Sentence: 3** atha bhagavata etad abhavat /
+(atha bhagavata e)tad abhavat (|) kasya nv ah(aṃ pratha)mat(o) dha(r)m(aṃ) d(e)śay(e)y(aṃ) (|) atha (bhagavata) etad abhavat (|) yanv ahaṃ paṃcakānāṃ bhikṣūṇāṃ prathamato dharmaṃ deśayeyaṃ ye māṃ pū(r)v(aṃ duḥkha)prahāṇayogam anu(yuktaṃ viharantaṃ) satkṛty(opa)tasthu(ḥ) pre(ṃnā ca gauraveṇa ca |)
 
-**Sentence: 4** yanv aham udrakasya rāma)putrasya pr(atha)mato^13 dharmaṃ deśayeya(ṃ) yo me pūrvācārya eva samā(naḥ^18 paramayā mānanayā mānitavān paramayā pūjanayā pujitavān parameṣu ca pratyayeṣv āptamanāś^28 cābhūd abhirāddhaś^29 ca /)
+### 9.10
 
-**Division: 7**
+atha bha(ga)vata etad abhavat (|) kutra nu paṃcakā bhikṣava etarhi viharaṃti | adr(ākṣīd bha)ga(vān) divyena cakṣuṣā (viśuddhenātikrāntamānuṣeṇa paṃcakā bhikṣa)vo bārāṇasyāṃ viharanti ṛṣivadane ṃr(gadāpe |)
 
-**Sentence: 1** (deva)tā (bhagavata) ā(roca)yanti abhidoṣakālagato māriṣa^30 udrako rāmaputr(aḥ /)^31
+### 9.11
 
-**Division: 8**
+(ḍṛṣṭvā ca punar) yathābhiramyaṃ bodhimūle vihṛtya yena bār(ā)ṇ(asī kāśīnāṃ nigamas tena caryāṃ prakrāntaḥ)
 
-**Sentence: 1** (bhagavato 'pi samanvāḥrtya jñānadarśanaṃ pravartate^32 /
+## Section 10
 
-**Sentence: 2** abhidoṣakālagato udrako rāmaputrah /^33
+### 10.1
 
-**Sentence: 3** atha bhagavata etad abhavat /
+(tena khalu sama)yena upaga ājīvikas ta(sminn eva mārge 'dhvapratipanno) 'bhūt (|)
 
-**Sentence: 4** mahatī bateyaṃ jyānir^34 udrakasya rāmaputrasya kālakriyāyai^35 ya^36 imaṃ dharmavinayaṃ^37) nāśrauṣīt sacet^38 sa (imaṃ dharmavinayam aśroṣyad) (204.1) (a)jñ(ā)sy(at sa) im(aṃ) dha(r)mavi(nayam ity=)
+a(d)rā(kṣīd u)paga ājīvako (bhagavantaṃ) d(ū)rata eva | ḍṛṣṭvā ca punar evam āh(a |)
 
-**Division: 9**
+### 10.2
 
-**Sentence: 1** (atha bhagavata e)tad abhavat (/)
+(viprasannāni te āyu)ṣm(an) gautama i(ndri)yāṇi pari(śuddho mukhavaṛṇa paryavadātaś chavivarṇaḥ kas te āyu)ṣm(an) gautama śā(stā) k(aṃ) vāsy uddi(ś)ya (pravrajit)aḥ kasya v(ā) dharmaṃ r(o)c(a)yasi (|)
 
-**Sentence: 2** kasya nv ah(aṃ pratha)mat(o)^39 dha(r)m(aṃ) d(e)śay(e)y(aṃ)^1 (/)
+### 10.3
 
-**Sentence: 3** atha (bhagavata) etad abhavat (/)
+(atha bhagavāṃ)s tasy(āṃ) velāy(āṃ gā)thā babhāṣe (|)
 
-**Sentence: 4** yanv ahaṃ paṃcakānāṃ bhikṣūṇāṃ pratha(204.2)mato^2 dharmaṃ deśayeyaṃ^3 ye māṃ pū(r)v(aṃ duḥkha)prahāṇayogam anu(yuktaṃ viharantaṃ) satkr̥ty(opa)tasthu(ḥ)^4 pre(ṃnā ca gauraveṇa ca /^5)
+### 10.4
 
-**Division: 10**
+(na me 'sti kaścid ācārya  
+saḍrśo me na vidyate |  
+eko 'smi loke saṃbuddhaḥ  
+prāptaḥ saṃbodhim uttamām ||)
 
-**Sentence: 1** atha bha(ga)vata etad abhavat (/)
+### 10.5
 
-**Sentence: 2** kutra nu paṃ(204.3)cakā^6 bhikṣava etarhi viharaṃti /
+(sarvābhibhū sarvavid asmi loke)  
+(sarvaiś ca dha)rmair api nopaliptaḥ (|)  
+sarvaṃja(ho vītatṛṣṇo vimuktaḥ)  
+(svayaṃ hy abhijñāya kam uddiśeyam ||)
 
-**Sentence: 3** adr(ākṣīd bha)ga(vān) divyena cakṣuṣā (viśuddhenātikrāntamānuṣeṇa paṃcakā^7 bhikṣa)vo bārāṇasyāṃ viharanti r̥ṣivadane^8 ṃr(gadāpe^9 /)
+### 10.6
 
-**Division: 11**
+(kam uddiśeyam asamo hy atulya)  
+(svayaṃ pravaktā adhigamya bodhim |)  
+(ta)thāgato devamanuṣyaśāstā  
+sarvajña(ḥ) sarva(jñabalair upetaḥ ||)
 
-**Sentence: 1** (ḍr̥ṣṭvā ca punar) yathābhiramyaṃ bodhimūle^10 vihr̥tya yena bār(ā)ṇ(asī kāśīnāṃ nigamas tena caryāṃ^11 prakrāntaḥ^12)
+### 10.7
 
-## Varga: 10
+(aham asmy arhaṃ lokeṣu)  
+(ahaṃ lokeṣv anuttaraḥ)  
+(sadevakeṣu lokeṣu)  
+(ahaṃ mārābhibhūr jinaḥ ||)
 
-**Division: 1**
+### 10.8
 
-**Sentence: 1** (tena khalu sama)yena upaga^13 ājīvikas ta(sminn eva mārge 'dhvapratipanno) 'bhūt (/)
+(jina ity āyuṣman gautama vadasi |)
 
-**Sentence: 2** a(d)rā(kṣīd u)paga^13 ājīvako (bhagavantaṃ) d(ū)rata^14 eva /
+(jinā hi madṛśā jñeyā)  
+(ye prāptā āsravakṣayam |)  
+(jitā me pāpakā dharmās)  
+(tatopaga jino hy ahaṃ |)
 
-**Sentence: 3** ḍr̥ṣṭvā ca punar evam āh(a /)
+### 10.9
 
-**Division: 2**
+(kutra tvam āyuṣmaṃ gautama gamiṣyasi |)
 
-**Sentence: 1** (viprasannāni te āyu)ṣm(an) gautama i(ndri)yāṇi pari(śuddho mukhavar̥ṇa^15 paryavadātaś chavivarṇaḥ kas te āyu)ṣm(an) gautama śā(stā) k(aṃ) vāsy uddi(ś)ya (pravrajit)aḥ kasya v(ā)^16 dharmaṃ r(o)c(a)yasi (/)^17
+(bārāṇasīṃ gamiṣyāmi)  
+(āhantuṃ dharmadundubhiṃ ) |  
+(dharmacakraṃ pravartayitum)  
+(yad lokeṣv apravartitam ||)
 
-**Division: 3**
+### 10.10
 
-**Sentence: 1** (atha bhagavāṃ)s tasy(āṃ) velāy(āṃ gā)thā^18 babhāṣe (/)
+(na hi santaḥ prakāśante)  
+(vidi)t(vā) l(o)kaparyay(aṃ ) |  
+(śāntā hi nityato buddhās)  
+(tīṛnā lokaviṣaktikāṃ |)
 
-**Division: 8**
+### 10.11
 
-**Sentence: 1** (jina ity āyuṣman gautama vadasi /^24)
+(jina āyu)ṣ(m)aṃ gautama vadasī(ty uktvā upaga ājīva)ko mārgam apa(krāntaḥ |)
 
-**Division: 9**
+## Section 11
 
-**Sentence: 1** (kutra tvam^26 āyuṣmaṃ gautama gamiṣyasi /)
+### 11.1
 
-**Division: 11**
+(atha) bhaga(vāṃ kāśiṣu ja)napadeṣu caryāṃ car(an) bārāṇasīṃ ga(taḥ |)
 
-**Sentence: 1** (jina^32 āyu)ṣ(m)aṃ gautama vadasī(ty uktvā upaga ājīva)(205.5)ko mārgam apa(krāntaḥ /)
+### 11.2
 
-## Varga: 11
+(tena khalu samayena paṃcakā bhikṣavo bārāṇa)syāṃ viharaṃti ṛṣivadan(e) mṛgad(āpe |)
 
-**Division: 1**
+### 11.3
 
-**Sentence: 1** (atha) bhaga(vāṃ kāśiṣu ja)napadeṣu^1 caryāṃ car(an) bārāṇasīṃ^2 ga(taḥ /)
+(adrākṣuḥ) paṃcakā bhikṣavo bhagavantaṃ dūrata eva d(ṛ)ṣṭ(vā ca p)unar a(nyonyaṃ saṃpratasthur kriyākāraṃś cākāṛsuḥ |)
 
-**Division: 2**
+### 11.4
 
-**Sentence: 1** (tena khalu samayena paṃcakā^3 bhikṣavo bārāṇa)(205.6)syāṃ viharaṃti^4 r̥ṣivadan(e) mr̥gad(āpe^5 /)
+(ayaṃ sa bhavanta śramaṇo) gautama āgacchati śaithiliko bāhu(li)k(o bah)ulājīvaḥ prahāṇavibhrā(ntaḥ) sa etarhi audārik(aṃ) cāhāram āh(ā)rayati odanakunm(āsaṃ sarpistaile)n(a gātrāṇi) m(ra)kṣayati sukhodakena ca kāyaṃ pariṣiṃcati (|)
 
-**Division: 3**
+### 11.5
 
-**Sentence: 1** (adrākṣuḥ) paṃcakā bhikṣavo bhagavantaṃ dūrata eva d(r̥)ṣṭ(vā ca p)unar a(nyonyaṃ^6 saṃpratasthur kriyākāraṃś^7 cākār̥suḥ /^8)
+so 'smābhir upasaṃkrāṃto nābhivādayitavyo na vanditavyaḥ notthāyāsanenopanimaṃtrayitavyaḥ anyatra prāg (e)vā(sanāni) prajñapya evaṃ syād vacanīyah (|) saṃvidyante āyuṣmaṃ gautama āsanāni saced (ākāṃ)kṣasi niṣīdasva (|)
 
-**Division: 4**
+### 11.6
 
-**Sentence: 1** (ayaṃ sa bhavanta^7 śramaṇo) (205.7) gautama āgacchati śaithiliko^9 bāhu(li)k(o bah)ulājīvaḥ prahāṇavibhrā(ntaḥ) sa etarhi^10 audārik(aṃ)^11 cāhāram āh(ā)rayati odanakunm(āsaṃ^12 sarpistaile)n(a^13 gātrāṇi) (205.8) m(ra)kṣayati sukhodakena ca kāyaṃ pariṣiṃcati^14 (/)
+yathā yathā bhagavāṃ paṃcakāṃ bhikṣūṃ darśanāyopasaṃkrāmati tathā tathā pañcakā bhikṣavo bhaga(vataḥ) śriyaṃ ca tejaś ca gauravaṃ cāsahamānā utth(ā)yāsanād ekatyā bhagavato 'rthāyāsanaṃ prajñapayaṃti ekatyāḥ pādodakaṃ pādādhiṣṭhānam ek(ānte u)panikṣipaṃti ekatyāś cīvarak(ā)ṇi prat(i)gṛhṇaṃti evaṃ cāhur niṣīdatāṃ bhavāṃ gautamaḥ prajñapta evāsane (|)
 
-**Division: 5**
+### 11.7
 
-**Sentence: 1** so 'smābhir upasaṃkrāṃto^15 nābhivādayitavyo^16 na vanditavyaḥ^17 notthāyāsanenopanimaṃtrayitavyaḥ^18 anyatra prāg^19 (e)vā(sanāni) prajñapya evaṃ^20 syād vacanīyah ( /)
+atha bhagavata etad abhavac cyutā bateme mo(hapuruṣāḥ svasmāt kriyākārād it)i vidi(tvā) prajñapta evāsane nyaṣīdat (|)
 
-**Sentence: 2** saṃvidyante āyuṣmaṃ^21 gautama āsanāni saced (ākāṃ)kṣasi niṣīdasva^22 (/)
+### 11.8
 
-**Division: 6**
+tatredānī(ṃ) paṃcakā bhikṣavo bhagavaṃtam atyarthaṃ nāmavādena gotravādenāyuṣmadvādena samudāc(ara)ṃti (|)
 
-**Sentence: 1** yathā yathā bhagavāṃ^23 paṃcakāṃ^24 bhikṣūṃ darśanāyopasaṃkrāmati tathā tathā pañcakā^25 bhikṣavo bhaga(vataḥ)^26 śriyaṃ ca tejaś ca gauravaṃ cāsahamānā utth(ā)yāsanād ekatyā^27 bhagavato 'rthāyāsanaṃ^28 prajñapayaṃti^29 ekatyāḥ^30 pādodakaṃ pādādhiṣṭhānam ek(ānte^31 u)panikṣipaṃti ekatyāś^32 cīvarak(ā)ṇi prat(i)gr̥hṇaṃti^33 evaṃ cāhur^34 niṣīdatāṃ^35 bhavāṃ gautamaḥ prajñapta evāsane (/)
+### 11.9
 
-**Division: 7**
+tatra bhaga(vā)ṃ (paṃca)k(āṃ) bh(i)kṣūn āmaṃtrayate sma mā yūyaṃ bhikṣavas tathāgata(ṃ) nāmavādena gotravādenāyuṣ(ma)dvādena samudācarata (|)
 
-**Sentence: 1** atha bhagavata etad abhavac^36 cyutā bateme mo(hapuruṣāḥ svasmāt kriyākārād it)i vidi(tvā) prajñapta evāsane nyaṣīdat^37 (/)
+### 11.10
 
-**Division: 8**
+tat kasmād dhetor yaḥ kaści(d bhikṣavaḥ tathāgatam atyarthaṃ nāmavāde)na go(t)r(avā)denāy(u)ṣmadvādena sam(u)dācarati t(at tasya bhavati mohapuru)ṣ(a)s(ya) dīrgharā(tram ana)rthā(y)āhitāya (du)ḥkhāya |
 
-**Sentence: 1** tatredānī(ṃ)^38 paṃcakā bhikṣavo bhagavaṃtam^39 atyarthaṃ nāmavādena gotravādenāyuṣmadvādena samudāc(ara)ṃti^40 (/)
+### 11.11
 
-**Division: 9**
+ta evam āh(us tayā tāvat tvam āyuṣmaṃ gautama pūrvikayā īryayā caryayā) duṣkaracaryay(ā na) k(iṃ)c(i)d (adhigatavān uttaraṃ manuṣyadharmam alamāryaviśeṣādhigamaṃ jñānaṃ vā darśanaṃ vā sparśavihāratāṃ ca |) (kutaḥ punar yas tvam etarhi śaithili)ko (bā)h(u)liko bahulājīvaḥ prahāṇav(i)bhrāṃtaḥ sa tvam etarhy audārikam cāhāram āhārayasi odanakunmāsaṃ sarpistailena gātrāṇi mr(akṣayasi) sukhodak(ena ca kā)ya(ṃ pa)r(i)ṣiñca(si |)
 
-**Sentence: 1** tatra bhaga(vā)ṃ^41 (paṃca)k(āṃ) bh(i)kṣūn āmaṃtrayate sma^42 mā yūyaṃ bhikṣavas tathāgata(ṃ)^43 nāmavādena gotravādenāyuṣ(ma)dvādena samudācarata^44 (/)
+### 11.12
 
-**Division: 10**
+atha bhagavāṃ paṃcakām bhikṣūn idam avocat (|) nanu yūyaṃ bhikṣavaḥ paśyatha tathāgatasya pūrveṇāparaṃ mukhasya vā viprasannatvam (i)ndriy(ā)ṇā(ṃ) vā n(ānā)karaham=
 
-**Sentence: 1** tat kasmād^45 dhetor yaḥ^46 kaści(d bhikṣavaḥ^47 tathāgatam atyarthaṃ nāmavāde)na go(t)r(avā)denāy(u)ṣmadvādena sam(u)dācarati^48 t(at tasya bhavati^47 mohapuru)ṣ(a)s(ya) dīrgharā(tram ana)rthā(y)āhitāya (du)ḥkhāya /
+### 11.13
 
-**Division: 11**
+(ā)ma bho gautama |
 
-**Sentence: 1** ta^49 evam āh(us tayā tāvat tvam āyuṣmaṃ gautama pūrvikayā^50 īryayā caryayā) duṣkaracaryay(ā na^51) k(iṃ)c(i)d (adhigatavān uttaraṃ manuṣyadharmam alamāryaviśeṣādhigamaṃ^52 jñānaṃ vā darśanaṃ vā sparśavihāratāṃ ca /^53)
+### 11.14
 
-**Sentence: 2** (kutaḥ punar yas tvam etarhi śaithili)ko (bā)h(u)liko^1 bahulājīvaḥ^2 prahāṇav(i)bhrāṃtaḥ^3 sa tvam etarhy audārikam cāhāram āhārayasi^4 odanakunmāsaṃ^5 sarpistailena^6 gātrāṇi mr(akṣayasi) sukhodak(ena ca kā)ya(ṃ pa)r(i)ṣiñca(si^7 /)
+dvāv imau bhikṣavaḥ antau pravrajitena na sevitavyau na bhajitavyau na paryupāsitavyau yaś ca kāmeṣu k(ā)masukhalik(ānuyogo) hī(no) gr(ā)myaḥ prākṛ(ta)ḥ pārthagjanikaḥ (|) yaś cātmaklamathānuyogaḥ duḥkhaḥ anāryaḥ anarthopasaṃhitaḥ ity=
 
-**Division: 12**
+### 11.15
 
-**Sentence: 1** atha^8 bhagavāṃ paṃcakām bhikṣūn idam avocat (/)
+etāv ubhāv antāv anupagamya asti madhyamā pra(tipac ca)kṣuṣk(a)raṇī (j)ñ(āna)karaṇī upaśama(kara)ṇi upaśama(saṃvarttan)ī abhijñāyai saṃbodhaye nirvāṇāya saṃvartate (|)
 
-**Sentence: 2** nanu yūyaṃ bhikṣavaḥ paśyatha^9 tathāgatasya pūrveṇāparaṃ mukhasya vā viprasannatvam (i)ndriy(ā)ṇā(ṃ) vā n(ānā)karaham=^10
+### 11.16
 
-**Division: 13**
+madhyamā pratipat katamā(|) āryāṣṭāṅgo mārgas tadyathā samyagdṛṣṭjiḥ samyaksaṃkalpaḥ samyagv(ā)k samyakkarmāntaḥ samya(gājīva)ḥ samyagvyāyāmaḥ samyaksṃrtiḥ samyaksamādhir evāṣṭamaḥ (|)
 
-**Sentence: 1** (ā)ma bho gautama /
+### 11.17
 
-**Division: 14**
+aśakad bhagavāṃ paṃcakāṃ bhikṣūn anayā saṃjñapa(ka)yā saṃjñapayitu(ṃ) dv(au) c(a) bh(agavāṃ paṃcakā)nāṃ bhik(ṣū)ṇāṃ pūrvabhakte avavadati trayo grāmaṃ piṇḍāya praviśaṃti yat trivargo 'bhinirharati tena ṣaḍvargo yāpayati (|)
 
-**Sentence: 1** dvāv imau bhikṣavaḥ^11 antau pravrajitena na sevitavyau na bhajitavyau^12 na paryupāsitavyau^13 yaś ca kāmeṣu k(ā)masukhalik(ānuyogo)^14 hī(no) gr(ā)myaḥ prākr̥(ta)ḥ pārthagjanikaḥ (/)
+### 11.18
 
-**Sentence: 2** yaś cātmaklamathānuyogaḥ duḥkhaḥ^15 anāryaḥ anarthopasaṃhitaḥ ity=
+trīṃś ca bhagavāṃ paṃca(kā)nāṃ bhikṣūṇāṃ (paścādbhakte avavadati dvau grā)maṃ piṇḍāya praviśataḥ yad dvivargo ('bhinirha)r(a)t(i) ten(a pa)ñcavargo yāpa(ya)ti (tathāgata pratiyaty' eva kāla)bhojī |
 
-**Division: 15**
+## Section 12
 
-**Sentence: 1** etāv ubhāv antāv anupagamya asti madhyamā pra(tipac ca)kṣuṣk(a)raṇī (j)ñ(āna)karaṇī upaśama(kara)ṇi^15 upaśama(saṃvarttan)ī^17 abhijñāyai saṃbodhaye nirvāṇāya saṃvartate^15 (/)
+### 12.1
 
-**Division: 16**
+tatra bh(agavān paṃcakān bhikṣūn āma)ntrayat(e |)
 
-**Sentence: 1** madhyamā pratipat katamā^19(/)
+### 12.2
 
-**Sentence: 2** āryāṣṭāṅgo^20 mārgas tadyathā samyagdr̥ṣṭjiḥ samyaksaṃkalpaḥ samyagv(ā)k samyakkarmāntaḥ samya(gājīva)ḥ samyagvyāyāmaḥ samyaksṃrtiḥ samyaksamādhir evāṣṭamaḥ^21 ( /)
+idaṃ duḥkham āryasatyam iti me bhikṣavaḥ pūrvam ananuśru(teṣu dharme)ṣu yoni(śo manasi kurvataś ca)kṣur udapādi jñ(ānaṃ vidyā buddhir udapādi |)
 
-**Division: 17**
+### 12.3
 
-**Sentence: 1** aśakad^22 bhagavāṃ^23 paṃcakāṃ bhikṣūn anayā saṃjñapa(ka)yā^24 saṃjñapayitu(ṃ) dv(au)^25 c(a) bh(agavāṃ^26 paṃcakā)nāṃ^27 bhik(ṣū)ṇāṃ pūrvabhakte avavadati trayo grāmaṃ piṇḍāya praviśaṃti^25 yat trivargo 'bhinirharati tena ṣaḍvargo yāpayati (/)
+(ayaṃ duḥkhasa)mudaya ayaṃ duḥkhanirodha iyaṃ duḥkhanirodhagāminī p(r)atipad (ārya)satyam iti me (bhikṣavaḥ pūrvam a)nanuśruteṣu (dharmeṣu yoniśo manasi kurvataś cakṣur u)dapādi jñānaṃ vidyā buddhir udapādi (|)
 
-**Division: 18**
+### 12.4
 
-**Sentence: 1** trīṃś ca bhagavāṃ^29 paṃca(kā)nāṃ bhikṣūṇāṃ^30 (paścādbhakte avavadati dvau grā)maṃ piṇḍāya praviśataḥ yad^31 dvivargo ('bhinirha)r(a)t(i)^32 ten(a pa)ñcavargo^33 yāpa(ya)ti (tathāgata^34 pratiyaty' eva^35 kāla)bhojī /^36
+tat khalu duḥkhaṃ āryasatyam abhijñāya parijñātavyam iti me (bhikṣavaḥ) pū(rva)m ananuśruteṣu dharmeṣu yoni(śo manasi kurvataś) cakṣur udapādi jñānaṃ vidyā buddhir uda(pādi |)
 
-## Varga: 12
+### 12.5
 
-**Division: 1**
+tat khal(u) duḥkhasamudayam āryasatyam abhijñāya prahātavyam iti me bhikṣavaḥ pūrvam ananuśrut(e)ṣ(u) dharmeṣu yo(niśo) m(anasi) kurvataś cakṣur udapādi jñānaṃ vidyā bu(d)dhi(r uda)pādi (|)
 
-**Sentence: 1** tatra^37 bh(agavān paṃcakān bhikṣūn^35 āma)ntrayat(e^39 /)
+### 12.6
 
-**Division: 2**
+tat khalu duḥkhanirodham āryasatyam abhijñayā (sākṣātkarta)vyam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvat(aś cakṣur udapādi) jñānam vidyā buddhir udapādi (|)
 
-**Sentence: 1** idaṃ duḥkham āryasatyam iti me^40 bhikṣavaḥ pūrvam ananuśru(teṣu dharme)ṣu yoni(śo manasi kurvataś ca)kṣur udapādi jñ(ānaṃ vidyā buddhir udapādi /)
+### 12.7
 
-**Division: 3**
+tat khalu duḥkhanirodhagāminī pratipad āryasa(tyam abhij)ñayā bhāvayitavyam iti me bhikṣavaḥ pūrvam an(anuśruteṣu dha)r(m)eṣu yoniśo manasi (kurva)taś cakṣur udapādi jñānaṃ vidyā buddhir udapādi |
 
-**Sentence: 1** (ayaṃ duḥkhasa)mudaya^41 ayaṃ duḥkhanirodha^42 iyaṃ duḥkhanirodhagāminī^43 p(r)atipad (ārya)satyam iti me^44 (bhikṣavaḥ^45 pūrvam a)nanuśruteṣu (dharmeṣu yoniśo manasi kurvataś cakṣur u)dapādi jñānaṃ vidyā buddhir udapādi (/)^1
+### 12.8
 
-**Division: 4**
+tat khalu duḥkham āryasatyam abhijñayā (parijñātam i)ti me bhikṣavaḥ pūrvam ananuśruteṣu dha(r)m(eṣu yoniśo ma)nasi kurvataś cakṣur udapādi jñānaṃ vidyā buddhir udapādi (|)
 
-**Sentence: 1** tat khalu duḥkhaṃ^2 āryasatyam abhijñāya^3 parijñātavyam^4 iti me^5 (bhikṣavaḥ^6) pū(rva)m ananuśruteṣu dharmeṣu yoni(śo^7 manasi kurvataś) cakṣur udapādi jñānaṃ vidyā buddhir uda(pādi /)^8
+### 12.9
 
-**Division: 5**
+tat khalu (d)u(ḥkhasa)mudayam ā(ryasatyam abhijñayā prahī(ṇam iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś c(akṣ)ur udapādi jñānm(aṃ) vidy(ā) buddhir u(da)pādi (|)
 
-**Sentence: 1** tat khal(u) duḥkhasamudayam^9 āryasatyam abhijñāya^3 prahātavyam^4 iti me^5 bhikṣavaḥ^5 pūrvam ananuśrut(e)ṣ(u) dharmeṣu yo(niśo)^7 m(anasi) kurvataś cakṣur udapādi jñānaṃ vidyā bu(d)dhi(r uda)pādi (/)^8
+### 12.10
 
-**Division: 6**
+(tat khalu duḥkhanirodham āryasatyam abhijñayā sākṣātkṛta)m iti me bhikṣavaḥ pūrvam ananuśruteṣu dharmeṣu yoniśo manasi kurvataś cakṣur udap(ādi) jñānam vidyā buddhir udapādi |
 
-**Sentence: 1** tat^10 khalu duḥkhanirodham^11 āryasatyam abhijñayā (sākṣātkarta)vyam^4 iti me^5 bhikṣavaḥ^6 pūrvam ananuśruteṣu^12 dharmeṣu yoniśo^7 manasi kurvat(aś cakṣur udapādi) jñānam vidyā buddhir udapādi (/)^8
+### 12.11
 
-**Division: 7**
+(tat khalu duḥkhanirodhagāmimī pratipad āryasatyam abhijña)yā bhāvitam iti me bhikṣavaḥ (pūrvam ananuśru)teṣ(u dha)rme(ṣ)u yoniśo manasi kurvataś cakṣur ud(a)pā(d)i (jñ)ā(naṃ vidyā buddhir uda)p(ā)di |
 
-**Sentence: 1** tat khalu duḥkhanirodhagāminī^13 pratipad āryasa(tyam abhij)ñayā bhāvayitavyam^4 iti me^5 bhikṣavaḥ^6 pūrvam an(anuśruteṣu dha)r(m)eṣu yoniśo^7 manasi (kurva)taś cakṣur udapādi jñānaṃ vidyā buddhir udapādi /^8
+### 12.12
 
-**Division: 8**
+yāvac ca m(ama bhikṣava eṣu caturṣv āryasatyeṣv eva)ṃ (tr)ipari(vartaṃ dvādaśākāraṃ) na cakṣur udapādi na jñānaṃ na vidyā na buddhir udapā(di na tāvad aham asmād bhikṣavaḥ sadevakāl lokāt samārakāt sabrahmakāt saśramaṇabrāhmaṇikāyāḥ pra)jāyāḥ sadeva(mānuṣāyā) m(u)k(t)o ni(sṛ)to v(i)saṃyukto vipramu(k)t(o viparyāsāpagatena cetasā bahulaṃ vyahāṛsaṃ na tāvad ahaṃ bhiksavaḥ anuttarāṃ samyaksaṃbodhim abhisaṃbuddho 'smīty adhyajñāsiṣaṃ |)
 
-**Sentence: 1** tat khalu duḥkham āryasatyam abhijñayā (parijñātam^14 i)ti me^15 bhikṣavaḥ^16 pūrvam ananuśruteṣu dha(r)m(eṣu yoniśo^17 ma)nasi kurvataś cakṣur udapādi jñānaṃ vidyā buddhir udapādi (/)^18
+### 12.13
 
-**Division: 9**
+(yataś ca mama bhikṣa)va eṣu caturṣv āryas(atyeṣv evaṃ triparivartaṃ dvādaśākāraṃ cakṣur udapādi jñānaṃ vidyā buddhir udapādi tato 'ham asmāt sadevakāl lo)kāt samārakā(t sabrahmakāt saśramaṇabrāhmaṇikāyāḥ prajāyāḥ sadevamānuṣāyā mukto nissṛto) visaṃy(ukt)o (v)i(pramukto viparyāsāpagatena cetasā bahulaṃ vyahārṣam tataś cāhaṃ bhikṣavaḥ anuttarāṃ samyaksaṃbodhim abhisaṃ)buddho 'smīty adhyajñāsiṣam (|)
 
-**Sentence: 1** tat khalu (d)u(ḥkhasa)mudayam ā(ryasatyam abhijñayā prahī(ṇam^19 iti me^15 bhikṣavaḥ^16 pūrvam ananuśruteṣu dharmeṣu yoniśo^17 manasi kurvataś c(akṣ)ur udapādi jñānm(aṃ) vidy(ā) buddhir u(da)pādi ( /)^18
+## Section 13
 
-**Division: 10**
+### 13.1
 
-**Sentence: 1** (tat khalu duḥkhanirodham^20 āryasatyam^21 abhijñayā sākṣātkr̥ta)m^22 iti me^15 bhikṣavaḥ^16 pūrvam ananuśruteṣu dharmeṣu yoniśo^17 manasi kurvataś cakṣur udap(ādi) jñānam vidyā buddhir udapādi /^18
+asmiṃ khalu dharmaparyāye bhāṣyamāṇe āyuṣmatah kauṇḍinyasya vi(rajo viga)tamalaṃ dharmeṣu dharmacakṣur utpannam aśītīnāñ ca devatāsahasrāṇām (|)
 
-**Division: 11**
+### 13.2
 
-**Sentence: 1** (tat khalu duḥkhanirodhagāmimī pratipad āryasatyam abhijña)yā bhāvitam^23 iti me^15 bhikṣavaḥ^16 (pūrvam ananuśru)teṣ(u dha)rme(ṣ)u yoniśo^17 manasi kurvataś cakṣur ud(a)pā(d)i (jñ)ā(naṃ vidyā buddhir uda)p(ā)di /^18
+tatra (bhagavān ā)yuṣmantaṃ kauṇḍinyam āmantrayati (|)
 
-**Division: 12**
+### 13.3
 
-**Sentence: 1** yāvac ca m(ama bhikṣava eṣu^24 caturṣv āryasatyeṣv eva)ṃ (tr)ipari(vartaṃ^25 dvādaśākāraṃ) na cakṣur udapādi na jñānaṃ na vidyā na buddhir udapā(di na tāvad aham asmād bhikṣavaḥ^15 sadevakāl lokāt samārakāt sabrahmakāt saśramaṇabrāhmaṇikāyāḥ pra)jāyāḥ sadeva(mānuṣāyā)^26 m(u)k(t)o ni(sr̥)to^27 v(i)saṃyukto vipramu(k)t(o^28 viparyāsāpagatena^29 cetasā bahulaṃ vyahār̥saṃ na tāvad ahaṃ bhiksavaḥ^15 anuttarāṃ samyaksaṃbodhim abhisaṃbuddho 'smīty adhyajñāsiṣaṃ/^18)
+ājñātas te kauṇḍinya dharma
 
-**Division: 13**
+### 13.4
 
-**Sentence: 1** (yataś ca mama bhikṣa)va eṣu caturṣv āryas(atyeṣv evaṃ^30 triparivartaṃ^25 dvādaśākāraṃ cakṣur udapādi^31 jñānaṃ vidyā buddhir udapādi tato 'ham asmāt^32 sadevakāl^33 lo)kāt samārakā(t sabrahmakāt saśramaṇabrāhmaṇikāyāḥ^34 prajāyāḥ sadevamānuṣāyā mukto nissr̥to) visaṃy(ukt)o (v)i(pramukto viparyāsāpagatena cetasā bahulaṃ vyahārṣam^35 tataś^36 cāhaṃ bhikṣavaḥ^15 anuttarāṃ samyaksaṃbodhim abhisaṃ)buddho 'smīty adhyajñāsiṣam^37 ( /^18)
+ājñāto bhagava(nn)
 
-## Varga: 13
+### 13.5
 
-**Division: 1**
+(ājñātas te kau)ṇḍinya dha(rma)
 
-**Sentence: 1** asmiṃ^1 khalu dharmaparyāye bhāṣyamāṇe āyuṣmatah kauṇḍinyasya^2 vi(rajo viga)tamalaṃ dharmeṣu dharmacakṣur utpannam aśītīnāñ^3 ca devatāsahasrāṇām (/)
+### 13.6
 
-**Division: 2**
+ājñātaḥ sugata |
 
-**Sentence: 1** tatra (bhagavān ā)yuṣmantaṃ kauṇḍinyam āmantrayati^4 (/)
+### 13.7
 
-**Division: 3**
+ājnāta āyuṣmatā kauṇḍinyena dharmas tasmād āyuṣmat(aḥ kauṇḍinya)syāj(ñ)ātak(au)ṇḍinya ity adhivacanam (|)
 
-**Sentence: 1** ājñātas te kauṇḍinya dharma^5
+### 13.8
 
-**Division: 4**
+ājñāta āyuṣmatā kauṇḍinyena dharma iti bhaumā yakṣāḥ śabdam udīrayaṃti ghoṣam anuśrāvayaṃti
 
-**Sentence: 1** ājñāto^5 bhagava(nn)^7
+### 13.9
 
-**Division: 5**
+etan māriṣā bhagavatā bārāṇas(yām ṛṣi)vadane ṃrgadāpe triparivartaṃ dvādaśākāram dhārmyaṃ dharmacakraṃ pravartitam | aprativarty(aṃ śra)maṇena vā brāhmaṇena vā devena vā māreṇa vā brahmaṇā vā kenacid vā loke sahadharmataḥ b(ahujanahitāya bahujanasukhāya lokānukampāya arthāya hitāya sukhāya devamanuṣyāṇām iti divyāḥ kāyā a)bhivardh(iṣyanty asurāḥ kāyāh parihāsyante iti |
 
-**Sentence: 1** (ājñātas^8 te kau)ṇḍinya dha(rma)^5
+### 13.10
 
-**Division: 6**
+(bhaumānāṃ yakṣāṇāṃ śabdaṃ srutvā antarīkṣacar)ā yakṣā(ś cāturmahārājakāyikā devās trayastriṃśā) yāmās tuṣit(ā ni)rmāṇa(ratayaḥ paranirmitavaśa)v(ar)t(i)no de(vās te)na kṣaṇe(na tena lavena tena muhūrte)na tena kṣ(aṇalava)muhūrtena yāvad brahmalokaṃ śabdo jagāma (|)
 
-**Sentence: 1** ājñātaḥ^9 sugata /
+### 13.11
 
-**Division: 7**
+(brāhmakā)yikā devāḥ śabdam udīrayaṃti gho(ṣam anuśrāvayanti |)
 
-**Sentence: 1** ājnāta^10 āyuṣmatā kauṇḍinyena dharmas^11 tasmād^12 āyuṣmat(aḥ^13 kauṇḍinya)syāj(ñ)ātak(au)ṇḍinya ity adhivacanam^14 (/)
+### 13.12
 
-**Division: 8**
+etaṃ māriṣā bhagavatā bā(rā)ṇasyām ṛṣivadane (ṃrgad)āpe triparivartaṃ dvādaśākāraṃ (dhārmyaṃ dharmacakraṃ pravartitam aprativartyaṃ śramaṇena vā brāhmaṇena vā) devena vā māreṇa vā brahmaṇā va k(enacid) v(ā) l(o)k(e sahadharmataḥ bahu)janahitāya bahujanasukhāya lokānukampāya arthāya hitāya sukhāya d(e)vama(nuṣy)āṇām iti divyāḥ kāyā abhivardhiṣyanti asurakāyā parih(āsyante iti |)
 
-**Sentence: 1** ājñāta āyuṣmatā kauṇḍinyena dharma iti bhaumā yakṣāḥ śabdam udīrayaṃti^15 ghoṣam anuśrāvayaṃti^16
+### 13.13
 
-**Division: 9**
+(pra)varttitaṃ bhagavatā bārāṇasyām ṛṣivadane ṃrgadāve tripa(rivartaṃ dvādaśākār)aṃ dhārmyaṃ dharmacakraṃ tasmād asya dharmaparyāyasya dharma(ca)krapravartanam ity adhivacanam (|)
 
-**Sentence: 1** etan māriṣā^17 bhagavatā bārāṇas(yām^18 r̥ṣi)vadane^19 ṃrgadāpe^20 triparivartaṃ^21 dvādaśākāram dhārmyaṃ^22 dharmacakraṃ pravartitam^23/
+## Section 14
 
-**Sentence: 2** aprativarty(aṃ^24 śra)maṇena vā brāhmaṇena vā devena vā māreṇa vā brahmaṇā vā kenacid^25 vā loke sahadharmataḥ^23 b(ahujanahitāya^27 bahujanasukhāya lokānukampāya^28 arthāya hitāya sukhāya devamanuṣyāṇām iti divyāḥ^29 kāyā a)bhivardh(iṣyanty asurāḥ^30 kāyāh parihāsyante iti /^31
+### 14.1
 
-**Division: 10**
+(tatra bha)gavā(ṃ dvir api pañcakā(ṃ) bh(ik)ṣūn āmantrayati
 
-**Sentence: 1** (bhaumānāṃ yakṣāṇāṃ śabdaṃ srutvā antarīkṣacar)ā^32 yakṣā(ś cāturmahārājakāyikā devās^33 trayastriṃśā) yāmās tuṣit(ā^34 ni)rmāṇa(ratayaḥ^35 paranirmitavaśa)v(ar)t(i)no de(vās^35 te)na kṣaṇe(na tena lavena tena muhūrte)na^37 tena kṣ(aṇalava)muhūrtena yāvad brahmalokaṃ śabdo jagāma^38 (/)
+### 14.2
 
-**Division: 11**
+catvārīmān(i) bhikṣava āryasatyāni katamāni catvāri (|)
 
-**Sentence: 1** (brāhmakā)yikā devāḥ śabdam udīrayaṃti^39 gho(ṣam anuśrāvayanti /^40)
+### 14.3
 
-**Division: 12**
+du(ḥ)kham āryasatyam (duḥ)kh(asam)ud(a)yo duḥkhanirodho (duḥkhani)rodhagāminī pratipad āryasatyam (|)
 
-**Sentence: 1** etaṃ^41 māriṣā bhagavatā bā(rā)ṇasyām^42 r̥ṣivadane (ṃrgad)āpe^43 triparivartaṃ^44 dvādaśākāraṃ (dhārmyaṃ^45 dharmacakraṃ pravartitam^46 aprativartyaṃ^47 śramaṇena vā^48 brāhmaṇena vā) devena vā māreṇa vā brahmaṇā va k(enacid) v(ā)^49 l(o)k(e sahadharmataḥ bahu)janahitāya bahujanasukhāya lokānukampāya^50 arthāya hitāya sukhāya d(e)vama(nuṣy)āṇām iti divyāḥ^51 kāyā abhivardhiṣyanti^52 asurakāyā^53 parih(āsyante iti /^40)
+### 14.4
 
-**Division: 13**
+(d)uḥkham āryasatyam kata(rat |)
 
-**Sentence: 1** (pra)varttitaṃ^54 bhagavatā bārāṇasyām^55 r̥ṣivadane ṃrgadāve^56 tripa(rivartaṃ^57 dvādaśākār)aṃ dhārmyaṃ^58 dharmacakraṃ^59 tasmād asya dharmaparyāyasya dharma(ca)krapravartanam^60 ity adhivacanam^61 (/)
+### 14.5
 
-## Varga: 14
+(jātir duḥkham ja)rā duḥkham vyādhir duḥkhaṃ maraṇam duḥkhaṃ priyaviprayogo duḥkham apriyasaṃprayogo duḥkhaṃ yad apīcchan paryeṣamāṇo na labhate tad api duḥkhaṃ saṃkṣiptena pañcopādānaskandhā duḥkhaṃ tasya parijñāyai āryāṣṭāṅgon mārgo (bhāva)yitavya(ḥ) |
 
-**Division: 1**
+### 14.6
 
-**Sentence: 1** (tatra bha)gavā(ṃ dvir api pañcakā(ṃ)^1 bh(ik)ṣūn āmantrayati^2
+du(ḥkhasa)muda(ya ā)ryasatyaṃ katarat (|)
 
-**Division: 2**
+### 14.7
 
-**Sentence: 1** catvārīmān(i) bhikṣava āryasatyāni katamāni catvāri (/)
+tṛṣṇā paunarbhavikī nandirāgasahagatā ta(tratatrā)bhin(andinī) tasya prahāṇāya āryāṣṭāṅgo mārgo bhāvayitavyaḥ (|)
 
-**Division: 3**
+### 14.8
 
-**Sentence: 1** du(ḥ)kham^3 āryasatyam (duḥ)kh(asam)ud(a)yo duḥkhanirodho (duḥkhani)rodhagāminī^4 pratipad āryasatyam^5 (/)
+duḥkhanirodha āryasatyaṃ katarat (|)
 
-**Division: 4**
+### 14.9
 
-**Sentence: 1** (d)uḥkham āryasatyam kata(rat^6 /)
+asyā eva tṛṣṇāyā(ḥ) paunarbhavikyā nandirāgasahagatāyās tatratatrābh(ina)ndinyā yad aśeṣaṃ prahāṇaṃ pratinisargo vyantibhāva(ḥ) kṣayo (v)i(rā)go (n)irodho upaśamo 'staṃgamas tasya sākṣīkriyāyai (ā)ryāṣṭāṅgo mārgo bh(āva)y(i)tavy(aḥ |)
 
-**Division: 5**
+### 14.10
 
-**Sentence: 1** (jātir duḥkham ja)rā duḥkham vyādhir duḥkhaṃ maraṇam duḥkhaṃ priyaviprayogo duḥkham^7 apriyasaṃprayogo duḥkhaṃ yad apīcchan paryeṣamāṇo na labhate tad api duḥkhaṃ^8 saṃkṣiptena^9 pañcopādānaskandhā^10 duḥkhaṃ tasya parijñāyai āryāṣṭāṅgon mārgo (bhāva)yitavya(ḥ)^12 /
+(duḥkha)nirodhagāminī prati(pad āryasatyaṃ kata)rat (|)
 
-**Division: 6**
+### 14.11
 
-**Sentence: 1** du(ḥkhasa)muda(ya^13 ā)ryasatyaṃ katarat^14 (/)
+āryāṣṭāṅgo mā(rgas tadyathā samyagdṛṣṭiḥ samyaksaṃkalpaḥ samyagvāk samyakkarmāntaḥ samyagājīvaḥ samyagvyāyāmaḥ samyaksmṛtiḥ samyaksamādhiḥ so 'pi bhā)vayitavyaḥ (|)
 
-**Division: 7**
+### 14.12
 
-**Sentence: 1** tr̥ṣṇā paunarbhavikī nandirāgasahagatā^15 ta(tratatrā)bhin(andinī)^16 tasya^17 prahāṇāya^13 āryāṣṭāṅgo mārgo bhāvayitavyaḥ (/)
+asmiṃ khalu (dharmaparyāye bhāṣyamāṇe āyuṣmata ājñātakauṇḍinyasyānupādāyāsravebhyaś cittaṃ vimuktam a)vaśiṣṭānāṃ paṃca(kānāṃ bhikṣūṇāṃ virajo vigatamalaṃ dharmeṣu dharmacakṣur utpannaṃ tena khalu samayena eko) loke arha(ṃ ) bhagav(āṃś ca dvitīyaḥ |)
 
-**Division: 8**
+## Section 15
 
-**Sentence: 1** duḥkhanirodha^19 āryasatyaṃ katarat^14 (/)
+### 15.1
 
-**Division: 9**
+(tatra bhagavān avaśiṣṭāṃ paṃcakān bhikṣūn āmantrayate sma |)
 
-**Sentence: 1** asyā^20 eva tr̥ṣṇāyā(ḥ) paunarbhavikyā nandirāgasahagatāyās^15 tatratatrābh(ina)ndinyā yad^21 aśeṣaṃ^22 prahāṇaṃ pratinisargo^23 vyantibhāva(ḥ)^24 kṣayo (v)i(rā)go (n)irodho upaśamo^25 'staṃgamas^25 tasya sākṣīkriyāyai^27 (ā)ryāṣṭāṅgo^11 mārgo bh(āva)y(i)tavy(aḥ /)^28
+### 15.2
 
-**Division: 10**
+(rūpaṃ bh)ikṣavo 'nātmā rūpañ ced ā(tmā syān na rūpam ābādhāya duḥkhāya saṃvartteta labhyeta ca rūpa)sya evaṃ me rūpaṃ bhava(tv evaṃ mā bhūd iti |)
 
-**Sentence: 1** (duḥkha)nirodhagāminī prati(pad āryasatyaṃ kata)rat^14 (/)
+### 15.3
 
-**Division: 11**
+(yasmāt tarhi bhikṣavo rūpam anātmā tasmād rūpam ābādhāya duḥkhāya saṃvartate na) ca labhyate rūpa(syaivaṃ me rūpaṃ bhavatv evaṃ mā bhūd iti |)
 
-**Sentence: 1** āryāṣṭāṅgo^11 mā(rgas^29 tadyathā samyagdr̥ṣṭiḥ samyaksaṃkalpaḥ samyagvāk samyakkarmāntaḥ samyagājīvaḥ samyagvyāyāmaḥ^30 samyaksmr̥tiḥ samyaksamādhiḥ so 'pi bhā)vayitavyaḥ (/)
+### 15.4
 
-**Division: 12**
+(ve)danā saṃjñā saṃskārā vijñānaṃ bhikṣavo 'nātm(ā vijñānaṃ ced bhikṣavaḥ ātmā syān na vijñānam ābādhāya saṃvartteta labhyeta ca vi)jñānasyaivaṃ me vijnānaṃ bhavatv evaṃ mā bhūd iti |
 
-**Sentence: 1** asmiṃ^31 khalu (dharmaparyāye bhāṣyamāṇe āyuṣmata ājñātakauṇḍinyasyānupādāyāsravebhyaś cittaṃ vimuktam a)vaśiṣṭānāṃ^32 paṃca(kānāṃ bhikṣūṇāṃ virajo vigatamalaṃ dharmeṣu dharmacakṣur utpannaṃ^33 tena khalu samayena eko) loke^34 arha(ṃ ) bhagav(āṃś ca^55 dvitīyaḥ /^28)
+### 15.5
 
-## Varga: 15
+yasmāt tarhi vijñānam anātmā tasmā(d vijñānam ābādhāya duḥkhāya saṃvarttate na ca labhyate vi)jñāsyaivaṃ me vijñānaṃ bhavatv evaṃ mā bhūd iti |
 
-**Division: 1**
+### 15.6
 
-**Sentence: 1** (tatra bhagavān avaśiṣṭāṃ paṃcakān bhikṣūn āmantrayate sma /^36)
+kiṃ manyadhve bhi(kṣavo rūpaṃ nityam ani)tyaṃ vā (|) anityaṃ bhadant(a |)
 
-**Division: 2**
+### 15.7
 
-**Sentence: 1** (rūpaṃ bh)ikṣavo 'nātmā rūpañ^37 ced^38 ā(tmā syān na rūpam ābādhāya duḥkhāya saṃvartteta labhyeta ca rūpa)sya^39 evaṃ me rūpaṃ bhava(tv evaṃ mā bhūd iti /^36)
+y(at punar anityaṃ duḥkhaṃ tan na vā duḥkhaṃ) duḥkhaṃ bhadanta |
 
-**Division: 3**
+### 15.8
 
-**Sentence: 1** (yasmāt tarhi bhikṣavo rūpam anātmā tasmād rūpam ābādhāya^40 duḥkhāya^41 saṃvartate na) ca labhyate rūpa(syaivaṃ me rūpaṃ bhavatv evaṃ mā bhūd iti /^36)
+yat punar anityaṃ duḥkhaṃ vipariṇāmadharmi (api nu tac chrutavān āryaśrāvaka ātmata upagacched e)tan mama eṣo 'ham asmi (eṣa me ātmeti |)
 
-**Division: 4**
+### 15.9
 
-**Sentence: 1** (ve)danā saṃjñā saṃskārā vijñānaṃ bhikṣavo 'nātm(ā vijñānaṃ ced bhikṣavaḥ^42 ātmā syān na vijñānam ābādhāya saṃvartteta labhyeta ca vi)jñānasyaivaṃ me vijnānaṃ bhavatv evaṃ^43 mā bhūd iti /^35
+no bhadaṃta |
 
-**Division: 5**
+### 15.10
 
-**Sentence: 1** yasmāt tarhi^38 vijñānam anātmā tasmā(d vijñānam ābādhāya duḥkhāya^44 saṃvarttate^45 na ca labhyate vi)jñāsyaivaṃ me vijñānaṃ bhavatv evaṃ mā bhūd iti /
+evaṃ vedanā saṃjñā saṃskārā vijñānaṃ nit(y)am (anityaṃ vā |)
 
-**Division: 6**
+### 15.11
 
-**Sentence: 1** kiṃ manyadhve bhi(kṣavo rūpaṃ nityam^45 ani)tyaṃ vā (/)
+(anityaṃ bhadan)ta (|)
 
-**Sentence: 2** anityaṃ^47 bhadant(a /)
+### 15.12
 
-**Division: 7**
+yat punar anityaṃ duḥ(khaṃ tan na vā duḥkham |)
 
-**Sentence: 1** y(at punar anityaṃ duḥkhaṃ^48 tan na vā duḥkhaṃ^1) duḥkhaṃ^2 bhadanta /
+### 15.13
 
-**Division: 8**
+(duḥkhaṃ bhadanta |)
 
-**Sentence: 1** yat punar anityaṃ duḥkhaṃ vipariṇāmadharmi^3 (api nu tac chrutavān āryaśrāvaka ātmata upagacched e)tan mama eṣo 'ham asmi^4 (eṣa me ātmeti /^5)
+### 15.14
 
-**Division: 9**
+(yat punar anityaṃ duḥ)khaṃ vipariṇāmadharmi api nu tac chrutavān āryaśrāva(ka ātmata upagacched etan mama eṣo 'ham asmi eṣa me ātmeti |)
 
-**Sentence: 1** no bhadaṃta^5 /
+### 15.15
 
-**Division: 10**
+(no bhadanta |)
 
-**Sentence: 1** evaṃ^7 vedanā saṃjñā saṃskārā^8 vijñānaṃ nit(y)am^9 (anityaṃ vā /^5)
+### 15.16
 
-**Division: 11**
+(ta)smāt tarhi bhikṣavo yat kiṃcid rūpam atītānāgatapratyu(tpannaṃ ādhyātmikaṃ vā bahirdhā vā audārikaṃ vāsūkṣmaṃ vā hīnaṃ vā praṇītaṃ vā ya)d vā dūre yad vā antike tat sarva(ṃ) naitan mama naiṣo 'ham (a)smi naiṣa me ātme(ti | evam etad yathābhūtaṃ samyakprajnayā draṣṭavyam |)
 
-**Sentence: 1** (anityaṃ^10 bhadan)ta ( /)
+### 15.17
 
-**Division: 12**
+(evaṃ) yā kācid vedanā yā kācit saṃjñā ye kecit saṃskārā yat kiṃ(cid vijñānam atītānāgatapratyutpannam ādhyātmikaṃ) vā bahirdhā vā au(dārikaṃ vā sukṣmaṃ vā hīnaṃ vā pra)ṇītaṃ vā yad vā dūre yad vāntike tat sarvaṃ naitan mama (naiṣo 'ham asmi naiṣa me ātmeti | evam etad yathābhūtaṃ samyakprajñayā dra)ṣṭavyam (|)
 
-**Sentence: 1** yat punar anityaṃ duḥ(khaṃ^11 tan^12 na vā duḥkham^13 /)
+### 15.18
 
-**Division: 13**
+yataś ca bhikṣa(vaḥ śrutavān āryaśrāvaka imān paṃcopādānaskandhāṃ naivātmato nātmīyataḥ samanupaśyati |) (sa evaṃ samanupaśyaṃ na kiṃcil loka upādatte |) (anupā)dadāno na paritasyate (aparitasyan pratyātmam eva parinirvāti |) (kṣīṇā me jātir uṣitaṃ brahmacaryaṃ kṛtaṃ karaṇīyaṃ na param asmād bhavaṃ prajānāmīty=)
 
-**Sentence: 1** (duḥkhaṃ^14 bhadanta /^15)
+### 15.19
 
-**Division: 14**
+(a)smiṃ khalu dha(r)maparyā(ye bhāṣyamāṇe avaśiṣṭāṇāṃ paṃcakānāṃ bhikṣūṇāṃ anupādāyāsravebhyaś cittāni vimuktāni |) (tena khalu samayena paṃca loke 'rhanto bha)gavāṃś ca ṣaṣṭhaḥ |
 
-**Sentence: 1** (yat punar anityaṃ duḥ)khaṃ vipariṇāmadharmi api nu tac chrutavān āryaśrāva(ka ātmata upagacched etan mama eṣo 'ham asmi eṣa me ātmeti /^15)
+## Section 16
 
-**Division: 15**
+### 16.1
 
-**Sentence: 1** (no bhadanta /^15)
+tena kha(lu samayena bārāṇasyāṃ yaśo 'grakulikaputraḥ prativasati divādivam eva strīmayena tūryeṇa krīḍitvā ramitvā paricārya)
 
-**Division: 16**
+### 16.2
 
-**Sentence: 1** (ta)smāt tarhi bhikṣavo yat kiṃcid rūpam atītānāgatapratyu(tpannaṃ^16 ādhyātmikaṃ^17 vā bahirdhā^18 vā audārikaṃ vāsūkṣmaṃ vā hīnaṃ vā praṇītaṃ vā ya)d vā dūre yad vā^19 antike tat sarva(ṃ) naitan mama naiṣo 'ham (a)smi naiṣa me ātme(ti /^15
+(śrāntakā)yaḥ prāgbhārakāyaḥ pratiyaty' eva (middham avakrāntaḥ | tā api striyaḥ śrāntakāyāḥ klāṃtakāyāḥ prāgbhārakāyāḥ pratiyaty' eva middham avakrāntāḥ |)
 
-**Sentence: 2** evam etad yathābhūtaṃ samyakprajnayā draṣṭavyam/)
+### 16.3
 
-**Division: 17**
+(adrākṣīd yaśo 'grakulikaputraḥ sarātram eva svapnapratibuddhaḥ sarvās tāḥ striyo vilolikā vinagnikā vikesikā vikṣipta)bhujā nagnā pralapantyaḥ (|)
 
-**Sentence: 1** (evaṃ)^20 yā kācid vedanā yā kācit saṃjñā ye kecit saṃskārā yat kiṃ(cid vijñānam atītānāgatapratyutpannam ādhyātmikaṃ) vā bahirdhā vā au(dārikaṃ vā sukṣmaṃ vā hīnaṃ vā pra)ṇītaṃ vā yad vā dūre yad vāntike tat sarvaṃ naitan mama (naiṣo 'ham asmi naiṣa me ātmeti /
+### 16.4
 
-**Sentence: 2** evam etad yathābhūtaṃ samyakprajñayā dra)ṣṭavyam (/)
+dṛṣṭvā ca punaḥ svake antaḥpure śmaśānasaṃjñā avakrāntā (|) (atha yaśo 'grakulikaputro mahāśayanād avatīrya śatasāhasraṃ maṇipādukāyugaṃ prāvar)itvā yenāntaḥpuradvāraṃ tenopajagāma upetyāpasvaram akārṣīt (|) upadruto 'smy u(pasṛṣṭo 'smi māriṣā iti | tasyāmanuṣyā dvāraṃ vivṛṇvanti śabdaṃ cāntardhāpayanti |)
 
-**Division: 18**
+### 16.5
 
-**Sentence: 1** yataś ca bhikṣa(vaḥ śrutavān āryaśrāvaka imān paṃcopādānaskandhāṃ naivātmato nātmīyataḥ samanupaśyati /)
+(atha) yaśo 'grakulikaputro yena niveśanadvāraṃ tenopajagāma upetyāpasvaram akārṣīt (|) u(padruto 'smy upasṛṣṭo 'smi māriṣā iti |) (tasyāmanuṣyā dvāraṃ vivṛṇvanti śabdaṃ cāntardhāpayan)ti |
 
-**Sentence: 2** (sa evaṃ samanupaśyaṃ na kiṃcil loka upādatte /)
+### 16.6
 
-**Sentence: 3** (anupā)dadāno na paritasyate^21 (aparitasyan pratyātmam^22 eva parinirvāti /)
+atha yaśo 'grakulikaputro yena nagaradvāraṃ tenopajagāma upetyāpasvara(m akārṣīt |) (upadruto 'smy upasṛṣṭo 'smi māriṣā iti |) (tasyāmanuṣyā dvāraṃ vivṛṇvanti śabdaṃ cāntardhāpaya)nti |
 
-**Sentence: 4** (kṣīṇā me jātir uṣitaṃ brahmacaryaṃ kr̥taṃ karaṇīyaṃ na param^23 asmād bhavaṃ prajānāmīty=)
+### 16.7
 
-**Division: 19**
+atha yaśo 'grakulikaputro yena nadyā bārakāyās tīraṃ tenopajagāma (|)
 
-**Sentence: 1** (a)smiṃ khalu dha(r)maparyā(ye bhāṣyamāṇe avaśiṣṭāṇāṃ paṃcakānāṃ bhikṣūṇāṃ anupādāyāsravebhyaś^24 cittāni vimuktāni /)^15
+### 16.8
 
-**Sentence: 2** (tena khalu samayena paṃca loke 'rhanto bha)gavāṃś ca ṣaṣṭhaḥ^25 /
+(tena khalu samayena bhagavān nadyā bārakāyās tīre bahir vihārasyābhyavakāśe caṃkrame caṃkramyate yadbhūyasā yaśam evāgrakulikaputram āga)mayamānaḥ (|) adrākṣīd yaśo 'grakulikaputro bhagavaṃtaṃ dūrata eva (|) dṛṣṭvā ca punar āpa(svaram akāṛsīd upadruto 'smi śramaṇa upasṛṣṭo 'smi śramaṇa |)
 
-## Varga: 16
+### 16.9
 
-**Division: 1**
+(atha bhagavān yaśam agrakulikaputram ida)m avocat (|) ehi kumāra idan te anupadrutam idam anupasṛṣṭam=
 
-**Sentence: 1** tena^26 kha(lu samayena bārāṇasyāṃ yaśo 'grakulikaputraḥ^27 prativasati divādivam eva^28 strīmayena tūryeṇa krīḍitvā ramitvā paricārya)
+### 16.10
 
-**Division: 2**
+atha yaśo 'grakulikapu(traḥ śatasāhasraṃ maṇipādukayugaṃ nadyā bārakāyās tīre ujjhitvā nadīṃ bārakāṃ pratyuttīrya) yena bhagavāṃs tenopajagāma (|)
 
-**Sentence: 1** (śrāntakā)yaḥ^29 prāgbhārakāyaḥ pratiyaty' eva (middham avakrāntaḥ /^30
+### 16.11
 
-**Sentence: 2** tā api striyaḥ śrāntakāyāḥ klāṃtakāyāḥ prāgbhārakāyāḥ pratiyaty' eva middham avakrāntāḥ /^30)
+upetya bhagavatpādau śirasā vanditvā ekāṃte asthād a(tha bhagavān yaśam agrakulikaputram ādaya yena svo vihāras tenopajagāma u)p(e)tya prajñapta evāsane nyaṣīdaṃ
 
-**Division: 3**
+### 16.12
 
-**Sentence: 1** (adrākṣīd yaśo 'grakulikaputraḥ^31 sarātram^32 eva svapnapratibuddhaḥ sarvās tāḥ striyo vilolikā vinagnikā vikesikā vikṣipta)bhujā nagnā^33 pralapantyaḥ (/)
+niṣadya bhagavān yaśam agrakulikaputraṃ dhārmyā katha(yā saṃdarśayati samādāpayati samuttejayati saṃpraharṣayati yā sā buddhānāṃ) bhagavatāṃ pūrve kālakaraṇīyā dhārmī kathā tadyathā dānakathā śīlakathā svargaka(thā kāmānām āsvādādmavaṃ saṃkleśavyavadānaṃ naiṣkramyapraviveke ānuśaṃsaṃ vyavadānapakṣyān dharmān) vistareṇa saṃprakāśayati (|)
 
-**Division: 4**
+### 16.13
 
-**Sentence: 1** dr̥ṣṭvā ca punaḥ^34 svake^35 antaḥpure śmaśānasaṃjñā avakrāntā^36 (/)
+yadainaṃ bhagavān adrākṣīd dhṛṣṭacittaṃ kalyacittaṃ mudi(tacittaṃ vinivaraṇacittaṃ bhavyaṃ pratibalaṃ sāmutkarṣikīṃ dharmadeśanām ā)jñātuṃ ta(dā yā sā buddhā)nā(ṃ) bhagavatāṃ sāmutkarṣikī dharmadeśanā tadyathā duḥkhaṃ samudayo nirodho mārgaś catvāry āryasatyāni vistareṇa saṃprakāśayati (|)
 
-**Sentence: 2** (atha yaśo^37 'grakulikaputro mahāśayanād avatīrya śatasāhasraṃ maṇipādukāyugaṃ prāvar)itvā^38 yenāntaḥpuradvāraṃ tenopajagāma^39 upetyāpasvaram^40 akārṣīt (/)
+### 16.14
 
-**Sentence: 3** upadruto 'smy u(pasr̥ṣṭo^1 'smi māriṣā iti /
+tadyathā śuddhaṃ vastraṃ apagatakāḍakaṃ rajanopagaṃ raṃge prakṣiptaṃ samyag eva raṇgaṃ pratigṛhṇāti | evam eva yaśo 'grakulikaputras tasminn evāsane niṣaṇṇaś catvāry āryasatyāny abhisamayati tadyathā duḥkhaṃ samudayaṃ nirodhaṃ mārgam (|)
 
-**Sentence: 4** tasyāmanuṣyā dvāraṃ vivr̥ṇvanti śabdaṃ cāntardhāpayanti^2 /)
+### 16.15
 
-**Division: 5**
+atha yaśo 'grakulikaputro dṛṣṭadharmā prāptadharmā viditadharmā paryavagāḍhadharmā tīrṇakāṃkṣas tīrṇavicikitsaḥ aparapratyayo 'nanyaneyaḥ śāstuḥ śāsane dharmeṣu vaiśāradyaprāpta utthāyāsanād ekāṃsam uttarāsaṃgaṃ kṛtvā yena bhagavāṃs tenāṃjaliṃ praṇamya bhagavaṃtam idam avocat (|)
 
-**Sentence: 1** (atha) yaśo^3 'grakulikaputro yena niveśanadvāraṃ tenopajagāma^4 upetyāpasvaram akārṣīt (/^5)
+### 16.16
 
-**Sentence: 2** u(padruto 'smy^5 upasr̥ṣṭo 'smi māriṣā^7 iti /^8)
+abhikrānto 'haṃ bhadantaḥ abhikrāntaḥ eṣo 'haṃ bhagavaṃtaṃ śaraṇaṃ gacchāmi dharmañ ca bhikṣusaṃghaṃ ca upāsakaṃ ca mān dhārayādyāgreṇa yāvajjīvaṃ prāṇopetaṃ śaraṇaṃ gatam abhiprasannam |
 
-**Sentence: 3** (tasyāmanuṣyā dvāraṃ vivr̥ṇvanti śabdaṃ cāntardhāpayan)ti /^8
+## Section 17
 
-**Division: 6**
+### 17.1
 
-**Sentence: 1** atha yaśo^3 'grakulikaputro yena nagaradvāraṃ tenopajagāma^4 upetyāpasvara(m akārṣīt^9 /)
+adrākṣīd anyatarā avaruddhikā yaśaḥ kumāraḥ sve mahāśayane na dṛśyate (|)
 
-**Sentence: 2** (upadruto 'smy^6 upasr̥ṣṭo 'smi māriṣā^7 iti /^8)
+dṛṣṭvā ca punar yenāgrakuliko gṛhapatis tenopajagāma upetyāgrakulikaṃ gṛhapatim idam avocat (|) yat khalv ārya jānīyā yaśaḥ kumāraḥ sve mahāśayane na dṛśyate |
 
-**Sentence: 3** (tasyāmanuṣyā dvāraṃ vivr̥ṇvanti śabdaṃ cāntardhāpaya)nti /
+### 17.2
 
-**Division: 7**
+athāgrakulikasya gṛhapater etad abhavat mā haiva kumāraḥ corair vā dhūrtair vā svāpateyakāraṇād bahir niṣkrāmito bhaviṣyati | iti viditvā caturdiśam aśvadūtāṃ preṣayati svayam eva ca pradīpik(ā)hastaiḥ puruṣaiḥ sārdhaṃ yena nadī bārakā tenopajagāma |
 
-**Sentence: 1** atha yaśo^3 'grakulikaputro yena nadyā^10 bārakāyās tīraṃ tenopajagāma (/)
+### 17.3
 
-**Division: 8**
+adrākṣīd agrakuliko gṛhapatir nadyā bārakāyās tīre śatasāhasraṃ maṇipādukayugam ujjhitaṃ dṛṣṭvā ca punar asyaitad abhavaṃ mā haiva kumāraś corair vā dhūrtair vā svāpateyakāraṇād bahir niṣkrāmito bhaviṣyati mā haiva kumāro tena tīrthena nadīṃ bārakām uttīrṇo bhaviṣyati (|)
 
-**Sentence: 1** (tena khalu samayena bhagavān nadyā bārakāyās tīre bahir vihārasyābhyavakāśe caṃkrame^11 caṃkramyate yadbhūyasā yaśam^12 evāgrakulikaputram āga)mayamānaḥ (/)
+### 17.4
 
-**Sentence: 2** adrākṣīd yaśo^3 'grakulikaputro bhagavaṃtaṃ^13 dūrata eva (/)
+athāgrakuliko gṛhapatis tenaiva tīrthena nadīṃ bārakām uttīrya yena bhagavāṃs tenopajagāma (|)
 
-**Sentence: 3** dr̥ṣṭvā ca punar āpa(svaram^14 akār̥sīd upadruto 'smi śramaṇa upasr̥ṣṭo 'smi śramaṇa /^15)
+### 17.5
 
-**Division: 9**
+adrākṣīd bhagavān agrakulikaṃ gṛhapatiṃ dūrata eva (|) dṛṣṭvā ca punar asyaitad abhavad yanv ahaṃ tadrūpan ṛdhyabhisaṃskārān abhisaṃskuryāṃ yathāgrakuliko gṛhapatir asminn evāsane niṣaṇṇaṃ yaśam agrakulikaputraṃ na paśyed=
 
-**Sentence: 1** (atha bhagavān yaśam^15 agrakulikaputram ida)m avocat^17 (/)
+### 17.6
 
-**Sentence: 2** ehi kumāra idan te^18 anupadrutam idam anupasr̥ṣṭam=^19
+atha bhagavāṃs tadrūpān ṛdhyabhisaṃskārān abhisaṃskaroti yathāgrakuliko gṛhapatir yaśaṃ kumāraṃs tan naivāsane niṣaṇṇaṃ paśyati |
 
-**Division: 10**
+### 17.7
 
-**Sentence: 1** atha yaśo^20 'grakulikapu(traḥ śatasāhasraṃ^21 maṇipādukayugaṃ^22 nadyā bārakāyās tīre ujjhitvā nadīṃ^23 bārakāṃ pratyuttīrya) yena^24 bhagavāṃs tenopajagāma^25 (/)
+athāgrakuliko gṛhapatir yena bhagavāṃs tenopajagāma upetya bhagavaṃtam idam avocat (|)
 
-**Division: 11**
+### 17.8
 
-**Sentence: 1** upetya bhagavatpādau^25 śirasā vanditvā ekāṃte asthād^27 a(tha bhagavān yaśam^16 agrakulikaputram ādaya yena svo vihāras tenopajagāma^25 u)p(e)tya prajñapta evāsane nyaṣīdaṃ^23
+kaccid bhagavān yaśaṃ kumāram adrākṣīt=
 
-**Division: 12**
+### 17.9
 
-**Sentence: 1** niṣadya bhagavān yaśam^16 agrakulikaputraṃ dhārmyā^29 katha(yā saṃdarśayati samādāpayati samuttejayati saṃpraharṣayati yā sā buddhānāṃ) bhagavatāṃ pūrve^30 kālakaraṇīyā dhārmī^31 kathā (193.b) tadyathā dānakathā śīlakathā svargaka(thā kāmānām āsvādādmavaṃ^32 saṃkleśavyavadānaṃ naiṣkramyapraviveke ānuśaṃsaṃ^33 vyavadānapakṣyān dharmān^34) vistareṇa saṃprakāśaya(193.c)ti^35 (/)
+tena hi gṛhapate niṣīdasva sthānam etad vidyate yad ihaivāga(tam asminn āsane niṣaṇṇaṃ yaśaṃ kumāraṃ drakṣyasīti |)
 
-**Division: 13**
+### 17.10
 
-**Sentence: 1** yadainaṃ bhagavān adrākṣīd^36 dhr̥ṣṭacittaṃ kalyacittaṃ mudi(tacittaṃ vinivaraṇacittaṃ bhavyaṃ pratibalaṃ sāmutkarṣikīṃ^37 dharmadeśanām^35 ā)(195.a)jñātuṃ ta(dā yā^39 sā buddhā)nā(ṃ) bhagavatāṃ sāmutkarṣikī dharmadeśanā tadyathā duḥkhaṃ samudayo nirodho mārgaś catvāry^40 āryasatyāni vistareṇa^41 saṃprakāśayati (/)
+(athāgrakulikasya gṛhapater etad abhavat |) (nūnaṃ bhagavatā yaśaḥ kumāro dṛṣṭo bhaviṣyati tathā hi bhagavān evam āha | tena hi gṛhapate niṣīda sthānam etad vidyate yad asminn evāsane nisaṇṇaṃ yaśaṃ kumāraṃ drakṣyasīti viditvā hṛṣṭas tuṣṭaḥ pramudita udagraḥ prītisaumanasyajāto bhagavatpādau śirasā vanditvaikānte nyaṣīdad=)
 
-**Division: 14**
+### 17.11
 
-**Sentence: 1** tadyathā (195.b) śuddhaṃ vastraṃ apagatakāḍakaṃ rajanopagaṃ raṃge prakṣiptaṃ samyag eva raṇgaṃ pratigr̥hṇāti /^15
+(ekāntaniṣaṇṇam agrakulikaṃ gṛhapatiṃ bhagavān dhārmyā kathayā saṃdarśayatisamādāpayati samuttejayati saṃprahaṛsayatiyā sā buddhānāṃ bhagavatāṃ pūrve kālakaranīyā dhārmī kathā tadyathā dānakathā śīlakathā svargakathā kāmānām āsvādādīnavaṃ saṃkleśavyavadānaṃ naiṣkramyapraviveke ānuśaṃsaṃ vyavadānapakṣyān dharmān vistareṇa saṃprakāśayati yadā cainaṃ bhagavān adrākṣīd dhṛṣṭacittam kalyacittaṃ muditacittaṃ vinivaraṇacittaṃ bhavyaṃ pratibalaṃ sāmutkarṣikīṃ dharmadeśanām ājñātuṃ tadā yā sā buddhānāṃ bhagavatāṃ sāmutkarṣikī dharmadeśanā tadyathā duḥkhaṃ samudayo nirodho mārgaś catvāry āryasatyāni vistareṇa saṃprakāśayati tadyathā śuddhaṃ vastram apagatakādakaṃ rajanopagaṃ raṃge prakṣiptaṃ samyag eva raṃgaṃ pratigṛhṇāti evam evāgrakuliko gṛhapatis tasminn evāsane niṣaṇṇaś catvary āryasatyāny abhisamayati tadyathā duḥkhaṃ samudayaṃ nirodhaṃ mārgam |)
 
-**Sentence: 2** evam eva yaśo^1 'grakulikaputras tasminn e(195.c)vāsane niṣaṇṇaś catvāry āryasatyāny abhisamayati^2 tadyathā duḥkhaṃ samudayaṃ^3 nirodhaṃ mārgam^4 (/)
+### 17.12
 
-**Division: 15**
+(athāgrakuliko gṛhapatir dṛṣṭadharmā prāptadharmā viditadharmā paryavagāḍhadharmā tīrṇakāṃkṣas tīrṇavicikitsaḥ apa)rapr(atyayo 'nanyaneyaḥ śāstuḥ śāsane dharmeṣu vaiśāradyaprāpta utthāyāsanād ekāṃsam uttarāsaṃgaṃ kṛtvā yena bhagavāṃs tenāṃjaliṃ pra)ṇamya bha(gavaṃtam idam avocat |)
 
-**Sentence: 1** atha yaśo^5 'grakulikaputro dr̥ṣṭadharmā^6 prāptadharmā^6 viditadharmā^6 paryavagāḍhadharmā^6 tīrṇakāṃkṣas tīrṇavicikitsaḥ^7 aparapratyayo 'nanyaneyaḥ śāstuḥ^8 śāsane dharmeṣu vaiśāradyaprāpta^9 utthāyāsanād ekāṃsam uttarāsaṃgaṃ kr̥tvā yena bhagavāṃs tenāṃjaliṃ praṇamya^10 bhagavaṃtam idam avocat^11 (/)
+### 17.13
 
-**Division: 16**
+(abhi)kr(ān)t(o) 'h(aṃ) bh(a)da(n)taḥ abhikr(ān)taḥ eṣ(o) 'h(aṃ) bhagav(aṃtaṃ śa)raṇ(aṃ) g(acchāmi dharmaṃ) ca bh(i)kṣusa(ṃ)gh(aṃ) ca up(ā)s(a)k(aṃ) ca m(ān dhā)rayādyāgre(ṇa yāvajjīvaṃ prāṇopataṃ śaraṇaṃ gatam abhiprasannam |)
 
-**Sentence: 1** abhikrānto 'haṃ bhadantaḥ^12 abhikrāntaḥ (173.a) eṣo 'haṃ bhagavaṃtaṃ^13 śaraṇaṃ gacchāmi dharmañ^14 ca bhikṣusaṃghaṃ ca^15 upāsakaṃ ca mān dhārayādyāgreṇa yāvajjīvaṃ prāṇopetaṃ śaraṇaṃ^16 gatam abhiprasannam /^17
+### 17.14
 
-## Varga: 17
+(ta )sm(iṃ) khalu dharmaparyāye bhāṣyamāṇe agrakulikasya gṛhapater virajo vigatamalaṃ dharmeṣu dharmacakṣur utpannaṃ yaśasya ca ku(mārasyānupādāyāsravebhyaś ci)tt(am) vi(mu)ktaṃ |
 
-**Division: 1**
+### 17.15
 
-**Sentence: 1** adrākṣīd (173.b) anyatarā^18 avaruddhikā^19 yaśaḥ^20 kumāraḥ sve mahāśayane na dr̥śyate^21 (/)
+atha bhagavāṃs tān ṛdhyabhisaṃskārāṃ (prati)prasrabhya tasyāṃ velāyāṃ gāthāṃ babhāṣe |
 
-**Sentence: 2** dr̥ṣṭvā ca punar yenāgrakuliko gr̥hapatis tenopajagāma^22 upetyāgrakulikaṃ gr̥hapatim idam avocat (/)^23
+### 17.16
 
-**Sentence: 3** (173.c) yat khalv ārya jānīyā yaśaḥ^24 kumāraḥ sve mahāśayane na dṛśyate^25 /^26
+alaṃkṛtaś cāpi careta dharmaṃ  
+dāntaḥ śāntaḥ saṃyato brahma(cārī |)  
+(sarve)ṣu bh(ū)t(e)ṣu nidhāya daṇḍaṃ  
+sa brāhmaṇaḥ sa śra(maṇaḥ sa bhi)kṣuḥ ||
 
-**Division: 2**
+### 17.17
 
-**Sentence: 1** athāgrakulikasya gr̥hapater etad abhavat mā haiva kumāraḥ^27 corair vā dhūrtair vā svāpateyakāraṇād^25 bahir (174.a) niṣkrāmito bhaviṣyati^29 /
+athāgrakuliko gṛhapatir yaśaṃ kumāram idam avocat (|)
 
-**Sentence: 2** iti viditvā caturdiśam aśvadūtāṃ preṣayati^23 svayam eva ca pradīpik(ā)hastaiḥ puruṣaiḥ^30 sārdhaṃ yena nadī bārakā tenopajagāma^31 /
+### 17.18
 
-**Division: 3**
+ehi kumāra niveśanaṃ gamiṣyāmaḥ mā(tā te śrāntakāyā) k(lā)nt(a)kāyā paridevati |
 
-**Sentence: 1** (174.b) adrākṣīd agrakuliko gr̥hapatir nadyā bārakāyās tīre śatasāhasraṃ^32 maṇipādukayugam ujjhitaṃ dr̥ṣṭvā ca punar asyaitad abhavaṃ^33 mā^34 haiva kumāraś corair vā dhū(174.c)rtair vā svāpateyakāraṇād^35 bahir niṣkrāmito^36 bhaviṣyati mā haiva kumāro tena tīrthena nadīṃ^37 bārakām uttīrṇo bhaviṣyati (/)
+### 17.19
 
-**Division: 4**
+atha bhagavān agra(kulikaṃ gṛ)hapatim idam avocat (|)
 
-**Sentence: 1** athāgrakuliko^38 gr̥hapatis tenaiva tīrthena nadīṃ bārakām uttīrya yena bhagavāṃs tenopajagāma^39 (/)
+### 17.20
 
-**Division: 5**
+kiṃ manyase gṛhapate yenedānīm aśaikṣeṇa jñānena aśaikṣeṇa darśanena catvāry (āryasa)tyāny abhisamitāni duḥkhaṃ samudayo nirodho mārgaḥ api (nu sa punar api gṛhī gṛ)ham adhyāvaset samnidhikāraparibhogena vā kāmāṃ paribhuṃjīta (|)
 
-**Sentence: 1** adrākṣīd^40 bhagavān agrakulikaṃ gr̥hapatiṃ^41 dūrata^42 eva ( /)
+### 17.21
 
-**Sentence: 2** dr̥ṣṭvā ca punar asyaitad abhavad yanv^43 ahaṃ tadrūpan^44 r̥dhyabhisaṃskārān^45 abhisaṃskuryāṃ yathāgrakuliko gr̥hapatir asminn evāsane niṣaṇṇaṃ^46 yaśam agrakulikaputraṃ^47 na paśyed=^43
+no bhadanta (|)
 
-**Division: 6**
+### 17.22
 
-**Sentence: 1** atha bhagavāṃs^49 tadrūpān r̥dhyabhisaṃskārān abhisaṃskaroti^50 yathāgrakuliko gr̥hapatir^51 yaśaṃ kumāraṃs tan naivāsane^1 niṣaṇṇaṃ paśyati /
+yathā khalu tvayā gṛ(hapate śaikṣ)eṇa (jñā)nena ś(ai)kṣeṇa darśanena catvāry āryasaty(āny abhisamitāni du)ḥkhaṃ (sa)mudayo nirodho mārga evam eva yaśena kumāreṇa a(ś)ai(kṣe)ṇa jñānena aśaikṣeṇa darśa(nena catvāry āryasat)y(āny a)bhisamitāni duḥkhaṃ samu(da)y(o nirodho mārgaḥ |)
 
-**Division: 7**
+### 17.23
 
-**Sentence: 1** athāgrakuliko gr̥hapatir yena bhagavāṃs tenopajagāma^2 upetya bhagavaṃtam^3 idam avocat (/)
+(lābhā bhadanta) yaśena k(u)māreṇa sulabdhā yenāśaikṣeṇa jñā(nenāśaikṣeṇa) darśanena (catvāry āryasatyāny abhi)samitān(i) duḥkhaṃ samuda(yo) n(i)rodho mārgah (|)
 
-**Division: 8**
+### 17.24
 
-**Sentence: 1** kaccid bhagavān yaśaṃ^4 kumāram adrākṣīt=
+sādhu bhagavāṃ yaśena (kumāreṇa paścācchramaṇena yenāgrakulaṃ tenopasaṃkrāmed anukaṃpā)m (up)ādāya (|) adhivāsayati bhagavān agrakuli(kasya) gṛhapat(e)s tūṣṇīṃbhāvena (|)
 
-**Division: 9**
+### 17.25
 
-**Sentence: 1** tena hi gr̥hapate niṣīdasva^5 sthānam etad vidyate yad^6 ihaivāga(tam asminn āsane niṣaṇṇaṃ yaśaṃ^7 kumāraṃ drakṣyasīti /)
+athāgrakuliko (gṛha)pati(r bhagavata)s tūṣṇīṃbhāvenādhivāsanaṃ viditvā bhagavatpādau śirasā vanditvā bhagavato 'ntikāt prakrāntaḥ (|)
 
-**Division: 10**
+### 17.26
 
-**Sentence: 1** (athāgrakulikasya gr̥hapater etad abhavat^8 /)
+(tena) khalu samay(e)na ṣaḍ loke arhaṃto bhaga(vāṃ)ś ca saptamaḥ |
 
-**Sentence: 2** (nūnaṃ bhagavatā yaśaḥ^9 kumāro dr̥ṣṭo bhaviṣyati tathā hi bhagavān^10 evam āha /
+## Section 18
 
-**Sentence: 3** tena hi gr̥hapate niṣīda sthānam etad^11 vidyate yad asminn evāsane nisaṇṇaṃ yaśaṃ^4 kumāraṃ drakṣyasīti viditvā hr̥ṣṭas^12 tuṣṭaḥ pramudita udagraḥ^13 prītisaumanasyajāto bhagavatpādau^14 śirasā vanditvaikānte nyaṣīdad=)
+### 18.1
 
-**Division: 11**
+a(tha bhagavāṃs tasyā e)va rātrer atyayād āyuṣmatā yaśena paścācchramaṇena yenāgrakulikasya gṛhapater niveśa(naṃ teno)pajagāma (|)
 
-**Sentence: 1** (ekāntaniṣaṇṇam agrakulikaṃ gr̥hapatiṃ bhagavān dhārmyā^15 kathayā saṃdarśayatisamādāpayati samuttejayati saṃprahar̥sayatiyā sā^16 buddhānāṃ bhagavatāṃ pūrve^17 kālakaranīyā dhārmī^18 kathā tadyathā dānakathā śīlakathā svargakathā kāmānām āsvādādīnavaṃ^19 saṃkleśavyavadānaṃ^20 naiṣkramyapraviveke ānuśaṃsaṃ vyavadānapakṣyān dharmān vistareṇa saṃprakāśayati yadā cainaṃ bhagavān adrākṣīd dhr̥ṣṭacittam kalyacittaṃ^21 muditacittaṃ vinivaraṇacittaṃ bhavyaṃ pratibalaṃ sāmutkarṣikīṃ^22 dharmadeśanām ājñātuṃ tadā yā sā^16 buddhānāṃ bhagavatāṃ sāmutkarṣikī^23 dharmadeśanā tadyathā duḥkhaṃ^24 samudayo^25 nirodho mārgaś catvāry āryasatyāni vistareṇa saṃprakāśayati tadyathā śuddhaṃ vastram apagatakādakaṃ^26 rajanopagaṃ^27 raṃge prakṣiptaṃ samyag eva raṃgaṃ pratigr̥hṇāti evam evāgrakuliko gr̥hapatis tasminn evāsane niṣaṇṇaś catvary āryasatyāny abhisamayati tadyathā duḥkhaṃ samudayaṃ nirodhaṃ mārgam^28 /)
+### 18.2
 
-**Division: 12**
+adrāṣṭām āyuṣmato yaśasya mahallikā (purā)ṇadvitīyā ca bhagavaṃtaṃ dūrata eva (|)
 
-**Sentence: 1** (athāgrakuliko^29 gr̥hapatir dr̥ṣṭadharmā prāptadharmā viditadharmā paryavagāḍhadharmā tīrṇakāṃkṣas tīrṇavicikitsaḥ apa)(196.a)rapr(atyayo 'nanyaneyaḥ śāstuḥ śāsane dharmeṣu vaiśāradyaprāpta utthāyāsanād ekāṃsam uttarāsaṃgaṃ kr̥tvā yena bhagavāṃs tenāṃjaliṃ pra)(196.b)ṇamya bha(gavaṃtam idam avocat /)
+### 18.3
 
-**Division: 13**
+dṛṣṭvā ca punar bhagavato 'rthāyāsanaṃ prajñapayata evaṃ cāh(atuḥ |) (niṣī)datā(ṃ bha)gavāṃ (prajña)pta evāsane (|) nyaṣīda(d bhagavān prajñap)t(a e)vāsane (|)
 
-**Sentence: 1** (abhi)kr(ān)t(o) 'h(aṃ) bh(a)da(n)(194.a)taḥ abhikr(ān)taḥ eṣ(o) 'h(aṃ) bhagav(aṃtaṃ śa)raṇ(aṃ) g(acchāmi dharmaṃ) ca bh(i)kṣusa(ṃ)gh(aṃ) ca up(ā)s(a)k(aṃ) ca m(ān dhā)(196.c)rayādyāgre(ṇa yāvajjīvaṃ prāṇopataṃ śaraṇaṃ gatam abhiprasannam /)
+### 18.4
 
-**Division: 14**
+athāyuṣmato yaśasya mahallikā purāṇadvitīyā ca bhagavatpādau śirasā vandi(tvaikānte nyaṣī)dat(ām |)
 
-**Sentence: 1** (ta )sm(iṃ) khalu dharma(194.b)paryāye bhāṣyamāṇe agrakulikasya gr̥hapater virajo vigatamalaṃ dharmeṣu dharmacakṣur utpannaṃ yaśasya^30 ca ku(mārasyānupādāyāsravebhyaś ci)tt(am) vi(mu)ktaṃ /
+### 18.5
 
-**Division: 15**
+(ekāntaniṣaṇṇe āyu)ṣmato yaśasya ma(hallikāṃ pu)rāṇadvitīyāṃ ca bhagavāṃ dhārmyā kathayā saṃdarśayati samādāpayati samuttejayati saṃprahaṛsay(ati yā sā buddhānāṃ bhagavatāṃ pūrve kālakara)ṇīya dhārmī kathā (tadyathā) dānakathā śīlakathā svargakathā kāmānām āsvādādmavaṃ saṃkleśavyavadānaṃ naiṣkramyapravive(ke ānuśaṃsaṃ vyavadānapakṣyān dharmān vistareṇa saṃ)prakāśaya(ti |)
 
-**Sentence: 1** atha bhagavāṃs tān r̥dhyabhi(194.c)saṃskārāṃ (prati)prasrabhya tasyāṃ velāyāṃ gāthāṃ babhāṣe^31 /
+### 18.6
 
-**Division: 17**
+(yadaite) bhagavān adrākṣīd dhṛṣṭaci(tte ka)lyacitte muditacitte vinivaraṇacitte bhavye pratib(ale sāmutkarṣikīṃ dharmadeśanām ājñātuṃ tadā yā sā buddhānāṃ bhagavatāṃ sāmutkarṣikī dharmadeśanā tadyathā duḥkhaṃ samudayo nirodho mārgaś catvāry āryasatyāni vistareṇa saṃprakāśayati |)
 
-**Sentence: 1** athāgrakuliko^1 gr̥hapatir yaśaṃ kumāram idam avocat (/)
+### 18.7
 
-**Division: 18**
+(tadyathā śuddhaṃ vastram apagatakāḍakaṃ rajanopagaṃ raṃge prakṣiptaṃ samyag eva raṃgaṃ pratigṛhṇāty evam evāyuṣmato yaśasya mahallikā purāṇadvitīyā ca tasminn evāsane niṣaṇṇe catvāry āryasatyāny abhisamitavatyau tadyathā duḥkhaṃ samudayaṃ nirodhaṃ margam |)
 
-**Sentence: 1** ehi kumāra niveśanaṃ gamiṣyāmaḥ^2 mā(tā te śrāntakāyā) k(lā)nt(a)kāyā paridevati /^3
+### 18.8
 
-**Division: 19**
+(athāyuṣmato yaśasya mahallikā purāṇadvitīyā ca dṛṣṭadharme prāptadharme viditadharme paryavagāḍhadharme tīrṇakāṃkṣe tīrṇavicikitse aparapratyaye ananyaneye śāstuḥ śāsane dharmeṣu vaiśāradyaprāpte utthāyāsanād ekāṃsam uttarāsaṃgaṃ kṛtvā yena bhagavāṃs tenāṃjaliṃ praṇamya bhagavantam idam avocatām=)
 
-**Sentence: 1** atha bhagavān agra(kulikaṃ gr̥)hapatim idam avocat (/)
+### 18.9
 
-**Division: 20**
+(abhikrānte āvāṃ bhadantābhikrānte ete ā)vā(ṃ) bhagavanta(ṃ) śara(ṇaṃ gac)chāvo dharmañ ca bhik(ṣ)usaṃghaṃ ca (|) upāsike cāvāṃ dhārayādyāgreṇa yāvajjīvaṃ prāṇopete śa(raṇagate abhiprasanne |)
 
-**Sentence: 1** kiṃ manyase gr̥hapate yenedānīm^4 aśaikṣeṇa jñānena aśaikṣeṇa darśanena catvāry (āryasa)tyāny abhisamitāni^5 duḥkhaṃ samudayo nirodho mārgaḥ api (nu sa punar api gr̥hī gr̥)ham^6 adhyāvaset samnidhikāraparibhogena^7 vā kāmāṃ paribhuṃjīta^3 (/)
+### 18.10
 
-**Division: 21**
+(atha bha)gavān (āyuṣmato) yaśasya mahallikā(ṃ) purāṇa(dvi)tīyāṃ ca dhārmyā kathayā saṃdarśayitvā samādāpayitvā samutt(e)jayitvā saṃpraharṣayitvā (utthāyāsanāt prakrāṇtaḥ |)
 
-**Sentence: 1** no bhadanta (/)
+## Section 19
 
-**Division: 22**
+### 19.1
 
-**Sentence: 1** yathā khalu tvayā gr̥(hapate śaikṣ)eṇa (jñā)nena ś(ai)kṣeṇa darśanena^9 catvāry āryasaty(āny abhisamitāni^5 du)ḥkhaṃ (sa)mudayo nirodho mārga^10 evam eva yaśena^11 kumāreṇa^12 a(ś)ai(kṣe)ṇa jñānena^13 aśaikṣeṇa darśa(nena catvāry āryasat)y(āny a)bhisamitāni^14 duḥkhaṃ samu(da)y(o nirodho mārgaḥ /)
+(aśrauṣur bārāṇasyāṃ dvi)t(ī)yatṛtīyacaturthapaṃcamāḥ kulikaputrāḥ pūrṇo vimalo gavāṃpatiḥ subāhur ya(ś)o 'grakulikaputra(ḥ) keśaśma(śrūṇy avatārya kāṣāyāṇi vastrāṇy ācchādya samyag) e(va ś)r(addhayā) ag(ā)r(ād a)nagārikāṃ pravrajitaḥ (|)
 
-**Division: 23**
+### 19.2
 
-**Sentence: 1** (lābhā bhadanta) yaśena^15 k(u)māreṇa sulabdhā yenāśaikṣeṇa jñā(nenāśaikṣeṇa) darśanena^16 (catvāry āryasatyāny abhi)samitān(i)^17 duḥkhaṃ samuda(yo) n(i)rodho mārgah (/)
+śrutvā ca punar eṣām etad abhavan na batāvaro buddho bhaviṣyati nāvara(ṃ dharmākhyānaṃ yatredānīṃ yaśo 'grakulikaputras tathā) su(k)umāra(s ta)thā sukhaiṣī keśaśmasrūṇy avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddhayā agārād anagā(rikāṃ pravrajitaḥ | yannu vayam api keśaśmaśrūṇy avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddhayā agārād anagārikāṃ pravrajemeti |)
 
-**Division: 24**
+### 19.3
 
-**Sentence: 1** sādhu bhagavāṃ^13 yaśena (kumāreṇa paścācchramaṇena yenāgrakulaṃ tenopasaṃkrāmed anukaṃpā)m (up)ādāya^19 (/)
+(atha dvitīyatṛtīyacaturthapaṃca)mā(ḥ) kulikaputrāḥ pūrṇo vimalo gavā(ṃ)p(at)i(ḥ) subāhur yena bhagavāṃs te(no)pajagmur u(pe)tya bhagavatpādau śirasā (vanditvaikānte 'sthur=)
 
-**Sentence: 2** adhivāsayati bhagavān agrakuli(kasya) gr̥hapat(e)s tūṣṇīṃbhāvena (/)
+### 19.4
 
-**Division: 25**
+(ekāntasthitāḥ pūrṇo vimalo gavāṃ)patiḥ subāhur (bha)gava(nta)m idam avocan (|)
 
-**Sentence: 1** athāgrakuliko (gr̥ha)pati(r bhagavata)s^20 tūṣṇīṃbhāvenādhivāsanaṃ^21 viditvā bhagavatpādau^22 śirasā vanditvā bhagavato 'ntikāt prakrāntaḥ (/)
+### 19.5
 
-**Division: 26**
+labhemahi vayaṃ bhadanta svākhyāte dharmavinaye pravrajyām upasaṃpadaṃ (bhikṣubhāvaṃ carema vayaṃ bhagavato 'ntike brahmacaryaṃ |)
 
-**Sentence: 1** (tena)^23 khalu samay(e)na ṣaḍ loke arhaṃto bhaga(vāṃ)ś ca saptamaḥ /
+### 19.6
 
-## Varga: 18
+(labdha)vantas te āyu(ṣma)ntaḥ s(vā)khyāte dharmavinaye pravrajyām upasaṃpadaṃ bhik(ṣ)ubhāvam (|) evaṃ pravrajitās te āyuṣma(nta ekākino vyapakṛṣṭā apramattā ātāpinaḥ prahitātmā vyāhārṣur=)
 
-**Division: 1**
+### 19.7
 
-**Sentence: 1** a(tha bhagavāṃs tasyā^24 e)va rātrer atyayād^25 āyuṣmatā yaśena paścācchramaṇena^26 yenāgrakulikasya gr̥hapater niveśa(naṃ teno)pajagāma^27 (/)^28
+(ekākino vyapakṛṣṭā apramattā ātāpinaḥ prahitātmano viharanto yadarthaṃ kulaputrāh kesaśmaśrūṇy avatārya kāṣāyā)ni vastrāṇy ācchādya samyag eva śraddhayā a(g)ārād anagārikāṃ pravrajanti | tad anuttaraṃ brahmacaryaparyavasānaṃ dṛṣṭa (eva dharme svayam abhijñayā sākṣātkṛtvopasaṃpadya) p(rav)edayaṃ(ti kṣ)īṇā no jātir uṣitam brahmacaryaṃ kṛtaṃ karaṇīyaṃ nāparam asmād bhavaṃ prajānīmaḥ (|)
 
-**Division: 2**
+### 19.8
 
-**Sentence: 1** adrāṣṭām^29 āyuṣmato yaśasya^30 mahallikā (purā)ṇadvitīyā ca bhagavaṃtaṃ^31 dūrata eva (/)
+tena khalu sama(yena daśa loke 'rhanto bhagavān ekadaśamaḥ |)
 
-**Division: 3**
+## Section 20
 
-**Sentence: 1** dr̥ṣṭvā ca punar bhagavato 'rthāyāsanaṃ^32 prajñapayata^33 evaṃ cāh(atuḥ /^34)
+### 20.1
 
-**Sentence: 2** (niṣī)datā(ṃ^35 bha)gavāṃ (prajña)pta evāsane (/)
+(aśrauṣur bārāṇasyāṃ paṃcā)śad u(tsa)dotsadā grāmikadārakā yaśo 'grakulikaputro dvitīyatṛtīyacaturthapañcamāḥ kulika(putrāḥ pūrno vimalo gavāṃpatiḥ subāhuḥ) keśaśmaśrūṇy ava(tā)rya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddhayā agārā(d a)nagārikāṃ pravrajitāḥ (|)
 
-**Sentence: 3** nyaṣīda(d^36 bhagavān prajñap)t(a e)vāsane (/)
+### 20.2
 
-**Division: 4**
+śru(tvā ca punar eṣām etad abhavat |) (na batāvaro buddho bhaviṣyati nāvaraṃ dha)rmākh(y)āna(ṃ) yatredā(nīṃ ya)śaḥ pūrṇo vimalo gavāṃpatiḥ s(u)bāhus tathā sukumā(rā)s tathā sukhaiṣiṇaḥ keśa(śmaśrūṇy avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddha)yā ag(ā)rād anagārikāṃ pravrajitāḥ (|)
 
-**Sentence: 1** athāyuṣmato yaśasya^30 mahallikā purāṇadvitīyā ca bhagavatpādau^22 śirasā vandi(tvaikānte nyaṣī)dat(ām^37 /)
+### 20.3
 
-**Division: 5**
+śrutv(ā) ca punar yena bhagavāṃs tenopajagmur upetya bhagavatp(ā)dau śirasā (vanditvaikānte tasthur=)
 
-**Sentence: 1** (ekāntaniṣaṇṇe^38 āyu)ṣmato yaśasya^30 ma(hallikāṃ pu)rāṇadvitīyāṃ ca bhagavāṃ^39 dhārmyā^40 kathayā saṃdarśayati samādāpayati samuttejayati saṃprahar̥say(ati yā^41 sā buddhānāṃ bhagavatāṃ pūrve kālakara)ṇīya dhārmī^42 kathā (tadyathā) dānakathā śīlakathā svargakathā kāmānām āsvādādmavaṃ^43 saṃkleśavyavadānaṃ^44 naiṣkramyapravive(ke ānuśaṃsaṃ^45 vyavadānapakṣyān^46 dharmān vistareṇa saṃ)prakāśaya(ti /)
+### 20.4
 
-**Division: 6**
+(ekāntasthitāḥ paṃcāśad utsadotsadā grāmikadārakā bhagavantam idam avocan |)
 
-**Sentence: 1** (yadaite)^47 bhagavān adrākṣīd^1 dhr̥ṣṭaci(tte ka)lyacitte muditacitte vinivaraṇacitte^2 bhavye pratib(ale sāmutkarṣikīṃ^3 dharmadeśanām ājñātuṃ tadā yā^4 sā buddhānāṃ bhagavatāṃ sāmutkarṣikī dharmadeśanā tadyathā duḥkhaṃ samudayo nirodho mārgaś^5 catvāry āryasatyāni vistareṇa^6 saṃprakāśayati /)
+### 20.5
 
-**Division: 7**
+labh(e)mahi vayaṃ bhadanta (svākhyāte dharmavinaye pravrajyām upasaṃpadaṃ bhikṣubhāvaṃ carema vayaṃ bhagavato 'ntike brahmacaryam |)
 
-**Sentence: 1** (tadyathā śuddhaṃ vastram apagatakāḍakaṃ^7 rajanopagaṃ raṃge prakṣiptaṃ samyag eva raṃgaṃ pratigr̥hṇāty evam evāyuṣmato yaśasya^8 mahallikā purāṇadvitīyā ca tasminn evāsane niṣaṇṇe catvāry āryasatyāny abhisamitavatyau^9 tadyathā duḥkhaṃ samudayaṃ nirodhaṃ margam /)^10
+### 20.6
 
-**Division: 8**
+(labdhavantas te āyuṣmantaḥ svākhyāte dhar)mavinaye pravra(jyām upasaṃpadaṃ bhikṣubhāvam evaṃ pravrajitās te āyuṣmanto ekākino vyapakṛṣṭā apramattā ātāpinaḥ prahitātmano vyāhārṣur=)
 
-**Sentence: 1** (athāyuṣmato yaśasya^8 mahallikā purāṇadvitīyā ca dr̥ṣṭadharme prāptadharme viditadharme paryavagāḍhadharme tīrṇakāṃkṣe tīrṇavicikitse aparapratyaye ananyaneye śāstuḥ śāsane^11 dharmeṣu vaiśāradyaprāpte utthāyāsanād^12 ekāṃsam uttarāsaṃgaṃ kr̥tvā yena bhagavāṃs tenāṃjaliṃ praṇamya^13 bhagavantam idam avocatām=)
+### 20.7
 
-**Division: 9**
+(ekākino vyapakṛṣṭā apramattā ātāpinaḥ prahitātmano viharanto yadarthaṃ kulaputrāḥ keśaśmasrūṇy avatārya kāṣā)y(ā)ṇi va(strāṇy ācchādya samyag eva śraddha)yāgārād anagāri(kāṃ pravrajanti tad anuttaraṃ brahmacaryaparyavasānaṃ dṛṣṭa eva dharme svayam abhijñayā sākṣātkṛtvopasaṃpadya pra)vedayanti kṣ(īṇā no jātir uṣitaṃ brahmacaryaṃ kṛ)taṃ karaṇī(yaṃ nāparam asmād bhavaṃ prajānīmaḥī)
 
-**Sentence: 1** (abhikrānte āvāṃ bhadantābhikrānte ete ā)vā(ṃ) bhagavanta(ṃ)^14 śara(ṇaṃ gac)chāvo dharmañ^15 ca bhik(ṣ)usaṃghaṃ ca^16 (/)
+### 20.8
 
-**Sentence: 2** upāsike cāvāṃ dhārayādyāgreṇa yāvajjīvaṃ^17 prāṇopete^18 śa(raṇagate^19 abhiprasanne /^20)
+(tena khalu samayena ṣaṣṭir) loke 'rhanto bhagavā(ṃś) ca (ekaṣaṣtimaḥ |)
 
-**Division: 10**
+## Section 21
 
-**Sentence: 1** (atha bha)gavān (āyuṣmato) yaśasya^8 mahallikā(ṃ) purāṇa(dvi)tīyāṃ ca dhārmyā^21 kathayā saṃdarśayitvā^22 samādāpayitvā^23 samutt(e)jayitvā^24 saṃpraharṣayitvā^25 (utthāyāsanāt prakrāṇtaḥ^26 /)
+### 21.1
 
-## Varga: 19
+(tatra bhagavāṃ) bhikṣūn āmaṃtra(yate |)
 
-**Division: 1**
+(mukto 'haṃ bhikṣavaḥ sarva)pāśebhyo ye divyā ye (ca mānuṣāḥ yūyam api bhikṣavo muktāḥ sarvapāśebhyo ye divya ye ca mānuṣā)ḥ carata bhikṣavaś cary(āṃ prakramiṣyāmo bahujanahitāya bahujana)sukhā(ya lokānukaṃpāyai arthāya) hitāya sukhāya devamanuṣyāṇāṃ (mā ca vo dvāv ekena gamiṣyatha |) (aham api yenorubilvā senā)yanagrā(makas tena caryāṃ prakramiṣyāmy=)
 
-**Sentence: 1** (aśrauṣur bārāṇasyāṃ dvi)t(ī)yatr̥tīyacaturthapaṃcamāḥ^27 kulikaputrāḥ pūrṇo vimalo gavāṃpatiḥ subāhur ya(ś)o 'grakulikaputra(ḥ) keśaśma(śrūṇy^28 avatārya kāṣāyāṇi vastrāṇy ācchādya samyag) e(va ś)r(addhayā) ag(ā)r(ād^29 a)nagārikāṃ pravrajitaḥ^30 (/)
+### 21.2
 
-**Division: 2**
+(atha mārasya pāpīyasyaitad abhavad ayaṃ śramaṇo gautamo bārā)ṇasyāṃ vi(haraty ṛṣivadane mṛgadāpe evaṃ śrāvakāṃ dharmaṃ deśayati) mukto 'haṃ bhikṣavaḥ (sarvapāśebhyo ye) divyā ye ca mānuṣāh (yūyam api bhikṣavo muktāḥ sarvapāśebhyo ye divyā ye ca mānuṣāḥ carata bhikṣavaś caryāṃ prakramiṣyāmo bahujanahitāya pūrvavad yāvad aham api yenoruhilvā senāyana)grāma(kas tena caryāṃ prakramiṣyāmīti yannv aham asyopasaṃkrameyaṃ yad uta vyākṣepakarmaṇy= )
 
-**Sentence: 1** śrutvā ca punar eṣām etad abhavan na batāvaro buddho bhaviṣyati nāvara(ṃ dharmākhyānaṃ^31 yatredānīṃ yaśo^32 'grakulikaputras tathā^33) su(k)umāra(s ta)thā^34 sukhaiṣī^34 keśaśmasrūṇy^28 avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddhayā agārād anagā(rikāṃ pravrajitaḥ /^35
+### 21.3
 
-**Sentence: 2** yannu^35 vayam api^37 keśaśmaśrūṇy^28 avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddhayā agārād anagārikāṃ pravrajemeti /)
+(atha mārah pāpīyān māṇavakavarṇam ātmā)nam abhinirmāya ye(na bhagavāṃs tenopajagāma |)
 
-**Division: 3**
+### 21.4
 
-**Sentence: 1** (atha dvitīyatr̥tīyacaturthapaṃca)mā(ḥ)^1 kulikaputrāḥ pūrṇo vimalo gavā(ṃ)p(at)i(ḥ)^2 subāhur yena bhagavāṃs te(no)pajagmur^3 u(pe)tya bhagavatpādau śirasā (vanditvaikānte 'sthur=)
+upetya ta(syāṃ velāyām gāthāṃ babhāṣe |)
 
-**Division: 4**
+(a)mukto mu(ktasaṃjñī san)  
+(kiṃ mukto 'smīti manyase |)  
+(mahābandhanabaddho 'si)  
+(na me śramaṇa mokṣyase ||)
 
-**Sentence: 1** (ekāntasthitāḥ^4 pūrṇo vimalo gavāṃ)patiḥ subāhur (bha)gava(nta)m idam avocan (/)
+### 21.5
 
-**Division: 5**
+(atha bhagavata etad abhavat) māro 'yaṃ pāpīyām (upasaṃkrānto yad uta vyākṣepakarma)ṇī(ti viditvā gāthāṃ babhāṣe |)
 
-**Sentence: 1** labhemahi^5 vayaṃ bhadanta svākhyāte dharmavinaye pravrajyām upasaṃpadaṃ (bhikṣubhāvaṃ carema vayaṃ bhagavato 'ntike brahmacaryaṃ /^10)
+(mukto 'haṃ sarvapāśebhyo)  
+(ye divyā ye ca mānuṣāḥ)  
+(evaṃ jānīhi pāpīyaṃ)  
+(nihatas tvam ihāntaka ||)
 
-**Division: 6**
+### 21.6
 
-**Sentence: 1** (labdha)vantas te āyu(ṣma)ntaḥ s(vā)khyāte dharmavinaye pravrajyām upasaṃpadaṃ bhik(ṣ)ubhāvam (/)
+(atha) mārasya pāpīyasya etad a(bhavat |) (jānāti me śramaṇo gautamaś cetasā cittam iti viditvā duḥkhī durmanā vipratisārī tatraivāntarhitaḥ |)
 
-**Sentence: 2** evaṃ pravrajitās te āyuṣma(nta ekākino vyapakr̥ṣṭā^6 apramattā ātāpinaḥ prahitātmā^7 vyāhārṣur=)
+### 21.7
 
-**Division: 7**
+(tatra bhagavān bhikṣūn āmantrayate sma |) mukto 'haṃ bhikṣavaḥ sarvapāśebhyo (ye divyā ye ca mānuṣāḥ yūyam api bhikṣavo muktāḥ sarvapāśebhyo ye divyā ye ca mānuṣāḥ carata bhikṣavaś caryāṃ bahujanahitāya pūrvavad yāvad aham api yenorubilvā senāyanagrāmakas tena caryāṃ prakramiṣyāmi |)
 
-**Sentence: 1** (ekākino vyapakr̥ṣṭā apramattā ātāpinaḥ^8 prahitātmano viharanto yadarthaṃ kulaputrāh kesaśmaśrūṇy^9 avatārya kāṣāyā)ni vastrāṇy ācchādya samyag eva śraddhayā a(g)ārād anagārikāṃ pravrajanti/^10
+### 21.8
 
-**Sentence: 2** tad anuttaraṃ brahmacaryaparyavasānaṃ dr̥ṣṭa (eva dharme svayam abhijñayā^11 sākṣātkr̥tvopasaṃpadya) p(rav)edayaṃ(ti^12 kṣ)īṇā no jātir uṣitam brahmacaryaṃ^13 kr̥taṃ karaṇīyaṃ nāparam asmād bhavaṃ prajānīmaḥ^14 (/^15)
-
-**Division: 8**
-
-**Sentence: 1** tena khalu sama(yena daśa loke 'rhanto bhagavān ekadaśamaḥ /^10)
-
-## Varga: 20
-
-**Division: 1**
-
-**Sentence: 1** (aśrauṣur bārāṇasyāṃ paṃcā)śad u(tsa)dotsadā^16 grāmikadārakā yaśo^17 'grakulikaputro dvitīyatr̥tīyacaturthapañcamāḥ^18 kulika(putrāḥ pūrno vimalo gavāṃpatiḥ^19 subāhuḥ)^20 keśaśmaśrūṇy^21 ava(tā)rya kāṣāyāṇi vastrāṇy^22 ācchādya samyag eva śraddhayā agārā(d a)nagārikāṃ pravrajitāḥ^23 (/)
-
-**Division: 2**
-
-**Sentence: 1** śru(tvā ca punar eṣām etad abhavat /)
-
-**Sentence: 2** (na batāvaro^24 buddho bhaviṣyati nāvaraṃ dha)rmākh(y)āna(ṃ) yatredā(nīṃ ya)śaḥ^25 pūrṇo vimalo gavāṃpatiḥ s(u)bāhus^20 tathā^26 sukumā(rā)s tathā^27 sukhaiṣiṇaḥ keśa(śmaśrūṇy^9 avatārya kāṣāyāṇi vastrāṇy ācchādya samyag eva śraddha)yā ag(ā)rād anagārikāṃ pravrajitāḥ^28 (/)^29
-
-**Division: 3**
-
-**Sentence: 1** śrutv(ā)^30 ca punar yena bhagavāṃs tenopajagmur^31 upetya bhagavatp(ā)dau śirasā (vanditvaikānte tasthur=)
-
-**Division: 4**
-
-**Sentence: 1** (ekāntasthitāḥ paṃcāśad utsadotsadā grāmikadārakā bhagavantam idam avocan /^10)
-
-**Division: 5**
-
-**Sentence: 1** labh(e)mahi vayaṃ bhadanta (svākhyāte dharmavinaye pravrajyām^1 upasaṃpadaṃ bhikṣubhāvaṃ carema^2 vayaṃ bhagavato^3 'ntike brahmacaryam /)
-
-**Division: 6**
-
-**Sentence: 1** (labdhavantas te āyuṣmantaḥ svākhyāte dhar)mavinaye pravra(jyām^1 upasaṃpadaṃ bhikṣubhāvam evaṃ pravrajitās te^4 āyuṣmanto ekākino vyapakr̥ṣṭā apramattā ātāpinaḥ prahitātmano vyāhārṣur=)
-
-**Division: 7**
-
-**Sentence: 1** (ekākino vyapakr̥ṣṭā apramattā ātāpinaḥ prahitātmano viharanto yadarthaṃ kulaputrāḥ keśaśmasrūṇy^5 avatārya kāṣā)y(ā)ṇi va(strāṇy ācchādya samyag eva śraddha)yāgārād^6 anagāri(kāṃ pravrajanti tad anuttaraṃ brahmacaryaparyavasānaṃ dr̥ṣṭa eva dharme svayam abhijñayā sākṣātkr̥tvopasaṃpadya pra)vedayanti^7 kṣ(īṇā no^8 jātir uṣitaṃ brahmacaryaṃ kr̥)taṃ karaṇī(yaṃ^9 nāparam asmād bhavaṃ^10 prajānīmaḥī^11)
-
-**Division: 8**
-
-**Sentence: 1** (tena khalu samayena ṣaṣṭir) loke 'rhanto bhagavā(ṃś)^12 ca (ekaṣaṣtimaḥ /)
-
-## Varga: 21
-
-**Division: 1**
-
-**Sentence: 1** (tatra^13 bhagavāṃ^14) bhikṣūn āmaṃtra(yate^15/)
-
-**Sentence: 2** (mukto 'haṃ bhikṣavaḥ sarva)pāśebhyo ye divyā ye (ca mānuṣāḥ yūyam api bhikṣavo muktāḥ sarvapāśebhyo ye divya ye ca mānuṣā)ḥ carata bhikṣavaś cary(āṃ^16 prakramiṣyāmo^17 bahujanahitāya^18 bahujana)sukhā(ya lokānukaṃpāyai arthāya) hitāya sukhāya devamanuṣyāṇāṃ (mā ca vo dvāv ekena gamiṣyatha /^19)
-
-**Sentence: 3** (aham api yenorubilvā senā)yanagrā(makas^20 tena caryāṃ^16 prakramiṣyāmy=)
-
-**Division: 2**
-
-**Sentence: 1** (atha mārasya pāpīyasyaitad abhavad ayaṃ śramaṇo gautamo bārā)ṇasyāṃ vi(haraty^21 r̥ṣivadane mr̥gadāpe^22 evaṃ śrāvakāṃ^23 dharmaṃ deśayati) mukto 'haṃ^24 bhikṣavaḥ (sarvapāśebhyo ye) divyā ye ca mānuṣāh (yūyam api bhikṣavo muktāḥ sarvapāśebhyo ye divyā^25 ye ca mānuṣāḥ carata bhikṣavaś caryāṃ prakramiṣyāmo bahujanahitāya pūrvavad yāvad aham api yenoruhilvā senāyana)grāma(kas^26 tena caryāṃ^27 prakramiṣyāmīti yannv aham asyopasaṃkrameyaṃ yad uta vyākṣepakarmaṇy= )
-
-**Division: 3**
-
-**Sentence: 1** (atha mārah pāpīyān māṇavakavarṇam ātmā)nam abhinirmāya^28 ye(na bhagavāṃs tenopajagāma^29 /)
-
-**Division: 4**
-
-**Sentence: 1** upetya ta(syāṃ velāyām gāthāṃ babhāṣe /)
-
-**Division: 5**
-
-**Sentence: 1** (atha bhagavata etad abhavat) māro 'yaṃ^33 pāpīyām (upasaṃkrānto yad uta vyākṣepakarma)ṇī(ti^34 viditvā gāthāṃ babhāṣe^35 /)
-
-**Division: 6**
-
-**Sentence: 1** (atha) mārasya pāpīyasya^3 etad a(bhavat /)
-
-**Sentence: 2** (jānāti me śramaṇo gautamaś cetasā cittam iti viditvā duḥkhī durmanā vipratisārī tatraivāntarhitaḥ /^4)
-
-**Division: 7**
-
-**Sentence: 1** (tatra bhagavān bhikṣūn āmantrayate sma^5/)
-
-**Sentence: 2** mukto 'haṃ bhikṣavaḥ sarvapāśebhyo (ye divyā ye ca mānuṣāḥ yūyam api bhikṣavo muktāḥ sarvapāśebhyo ye divyā^6 ye ca mānuṣāḥ carata bhikṣavaś caryāṃ^7 bahujanahitāya pūrvavad yāvad aham api yenorubilvā senāyanagrāmakas^8 tena caryāṃ^9 prakramiṣyāmi /)
-
-**Division: 8**
-
-**Sentence: 1** (evam bhadanteti bhikṣavo bhagavataḥ pratiśrutya janapadeṣu^10 caryāṃ prakrāntāḥ /^4)
+(evam bhadanteti bhikṣavo bhagavataḥ pratiśrutya janapadeṣu caryāṃ prakrāntāḥ |)

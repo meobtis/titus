@@ -1,791 +1,89 @@
 ---
 title: "Bhaiṣajyaguruvaiḍūryaprabharājasūtra"
-titus_id: bhaisajy
-script: iast
-language: sa
+titus_id: "bhaisajy"
+script: "iast"
+language: "sa"
 buddhist: true
-plain: true
-source_url: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/bhaisajy/bhais.htm
-source_edition: "Nalinaksha Dutt, Gilgit Manuscripts, vol. 1, Delhi: Sri Satguru Publication 1984,"
-contributors: "electronically prepared by Almuth Degener, Mainz 2003; TITUS version by Jost Gippert,"
+source_url: "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/bhaisajy/bhais.htm"
+source_edition: "Nalinaksha Dutt, Gilgit Manuscripts, vol. 1, Delhi: Sri Satguru Publication 1984, pp. 1-32"
+contributors: "electronically prepared by Almuth Degener, Mainz 2003; TITUS version by Jost Gippert, Frankfurt a/M, 1.5.2011"
 copyright: "TITUS Project, Johann Wolfgang Goethe-Universität Frankfurt am Main. Digitized text provided for scholarly research."
 ---
 
 # Bhaiṣajyaguruvaiḍūryaprabharājasūtra
 
-## Page: 1
+oṃ namaḥ sarvajñāya | namo bhagavate bhaiṣajyaguruvaidūryaprabharājāya tathāgatāya | evaṃ mayā śrutam | ekasmin samaye bhagavāñ janapadacaryāṃ caramāṇo 'nupūrveṇa yena vaiśālīṃ mahānagarīṃ tenānuprāpto 'bhūt | tatra khalu bhagavān vaiśālyāṃ viharati sma | vādyasvaravṛkṣamūle mahatā bhikṣusaṃghena sārdham aṣṭābhir bhikṣusahasraiḥ ṣaṭtriṃśadbhiś ca bodhisattvasahasraiḥ sārdhaṃ rājāmātyabrāhmaṇagṛhapatisaṃhatyā devanāgayakṣagandharvāsuragaruḍakinnaramahoragamanuṣyāmanuṣyaparṣadā ca parivṛtaḥ puraskṛto dharmaṃ deśayati sma | atha khalu [maṃjuśrīr dharma]rājaputro buddhānubhāvenotthāyāsanād ekāṃsam uttarāsaṃgaṃ kṛtvā dakṣiṇaṃ jānumaṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya yena bhagavān tenāṃjaliṃ praṇamya bhagavantam etad avocat |
 
-**Line of ed.: 1** oṃ namaḥ sarvajñāya^1 \ namo bhagavate bhaiṣajyaguruvaidūryaprabharājāya
+deśayatu bhagavan teṣāṃ tathāgatānāṃ nāmadheyāni | teṣāṃ pūrvapraṇidhānaviśeṣavistaravibhaṅgaṃ vayaṃ śrutvā sarvakarmāvaraṇāni viśodhayema paścime kāle paścime samaye [saddharmapratirūpake]] vartamāne sattvā[nā]m anugraham upādāya | atha [bhagavān] maṃjuśriye kumārabhūtāya sādhukāram adāt | sādhu sādhu maṃjuśrīr mahākāruṇikas tvaṃ maṃjuśrīḥ tvam aprameyāṃ karuṇāṃ janayitvā samādhesase nānāka[rmāvaraṇenā]vṛtānāṃ sattvānām arthāya hitāya sukhāya devamanuṣyāṇāṃ ca hitārthāya | tena hi tvaṃ maṃjuśrīḥ śṛṇu sādhu ca suṣṭhu ca manasikuru bhāṣiṣye | evaṃ bhagavan iti maṃjuśrīḥ kumārabhūto bhagavataḥ pratyaśrauṣīt |
 
-**Line of ed.: 2** tathāgatāya^2 \
+bhagavān tasyai-tad avocat | asti maṃjuśrīḥ [pūrva]smin digbhāga ito buddhakṣetrād daśagaṃgānadīvālukāsamāni buddhakṣetrāṇy atikramya vaidūryanirbhāsā nāma lokadhātuḥ | tatra bhaiṣajyaguruvaidūryaprabho nāma tathāgato 'rhan samyaksaṃbuddho viharati vidyācaraṇasampannaḥ sugato lokavid-anuttarapuruṣadamyasārathiś ca śāstā devānāṃ manuṣyāṇāṃ ca buddho bhagavān | tasya khalu punar maṃjuśrīr bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya pūrvaṃ bodhisattvacārikāṃ carata imāni dvādaśa mahāpraṇidhānāny abhūvan | katamāni dvādaśa mahāpraṇidhānāni | prathamaṃ tasya mahāpraṇidhānam abhūt | yadāham anāgata adhvani anuttarāṃ samyaksaṃbodhim abhisaṃbudhyeyaṃ tadā mama śarīraprabhayāprameyāsaṃkhyeyāparimāṇā lokadhātavo bhrājeran tapyeran viroceran |
 
-**Line of ed.: 3** evaṃ mayā śrutam \ ekasmin samaye bhagavāñ janapadacaryāṃ^3
+yathā cāhaṃ dvātriṃśadbhir mahāpuruṣalakṣaṇaiḥ samanvāgato 'śītibhiś cānuvyaṃjanair alaṃkṛtadehas tathaiva sarvasattvā bhaveyuḥ | [dvitīyaṃ tasya mahāpraṇidhānam abhūt | yadāham anāgata adhvany anuttarāṃ samyaksaṃbodhim abhisaṃbudhyeyaṃ tadā bodhiprāptasya ca me kāyo 'narghavaidūryamaṇir ivāntarbahiratyantapariśuddho vimalaprabhāsampannaḥ syāt | vipulakāyas tadupamena śriyā tejasā ca pratyupasthitaḥ syāt | tasyāṃśujālāni raviśaśikarān atikrāmeyuḥ | te ca ye kecit sattvā lokadhātau jātāś ca ye cāpi puruṣās te tamisrāyāṃ rātrāv andhakāre nānādiśaṃ gaccheyuḥ | sarvadikṣu mamābhayā spṛṣṭāḥ kuśalāni ca] karmāṇi kurvīran |
 
-**Line of ed.: 4** caramāṇo ՚nupūrveṇa yena vaiśālīṃ mahānagarīṃ tenānuprāpto
+tṛtīyaṃ tasya mahāpraṇidhānam abhūt | [yadā ... tadā] bodhiprāptasya ca me ye [sattvāḥ] aprameyaprajñopāyabalādhānenāparimāṇasya sattvadhātor akṣayāyo-pabhogāya paribhogāya syuḥ | kasyaci sattvasya kenacid vaikalyaṃ na syāt | caturthaṃ tasya mahāpraṇidhānam abhūt | [yadā ... tadā] bodhiprāpto 'haṃ ye kumārgapratipannā sattvāḥ śrāvakamārgapratipannāḥ pratyekabuddhamārgapratipannāś ca te sattvā anuttare bodhimārge mahāyāne niyojayeran | paṃcamaṃ tasya mahāpraṇidhānam abhūt | [yadā ... tadā] bodhiprāptasya ca me ye sattvā mama śāsane brahmacaryaṃ careyus te sarva akhaṇḍaśīlā syuḥ susaṃvṛtāḥ | mā ca kasyaci śīlavipannasya mama nāmadheyaṃ śrutvā kvacid durgatigamanaṃ syāt |
 
-**Line of ed.: 5** ՚bhūt \ tatra khalu bhagavān vaiśālyāṃ^4 viharati sma \
+ṣaṣṭhaṃ tasya mahāpraṇidhānam abhūt | [yadā ... tadā] bodhiprāptasya ca me ye sattvā hīnakāyā vikalendriyā durvarṇā jaḍaiḍamūkā laṃgāḥ kubjāḥ śvitrāḥ kuṇḍā andhā badhirā unmattā ye cānye śarīrasthavyādhayas te mama nāmadheyaṃ śrutvā sarve sakalendriyā suparipūrṇagātrā bhaveyuḥ | saptamaṃ tasya mahāpraṇidhānam abhūt | [yadā ... tadā] bodhiprāptasya ca me ye nānāvyādhiparipīḍitā sattvā atrāṇā aśaraṇā bhaiṣajyopakaraṇavirahitā anāthā daridrā duḥkhitā sace teṣāṃ ma[ma] nāmadheyaṃ karṇapuṭe nipatet teṣāṃ sarvavyādhayaḥ praśameyur nīrogāś ca nirupadravāś ca [te] syur yāva bodhiparyavasānam | aṣṭamaṃ tasya mahāpraṇidhānam abhūt |
 
-**Line of ed.: 6** vādyasvaravr̥kṣamūle^5 mahatā bhikṣusaṃghena sārdham aṣṭābhir bhikṣusahasraiḥ ṣaṭtriṃśadbhiś^6
+[yadā ... tadā] yaḥ kaścin mātṛgrāmo nānāstrīdoṣaśataiḥ sāṃkliṣṭaṃ strībhāvaṃ vijugupsitaṃ mātṛgrāmayoniṃ ca parimoktukāmo mama nāmadheyaṃ dhārayet tasya mātṛgrāmasya na strībhāvo bhaved yāva bodhiparyavasānam | navamaṃ tasya mahāpraṇidhānam abhūt | [yadā ... tadā] bodhiprāpto 'haṃ sarvasattvān mārapāśabandhanabaddhān nānādṛṣṭigahanasaṃkaṭaprāptān sarvamārapāśadṛṣṭigatibhyo vinivartya samyagdṛṣṭau niyojyānupūrveṇa bodhisattvacārikāṃ sandarśayeyam | daśamaṃ tasya mahāpraṇidhānam abhūt | [yadā ... tadā] bodhiprāptasya ca me ye kecit sattvā rājādhibhayabhītā ye vā bandhanabaddhāvaruddhā vadhārhā anekamāyābhir upadrutā vimānitāś ca kāyikavācikacaitasikaduḥkhair abhyāhatās te mama nāmadheya[sya] śrava[ṇena] madīyena puṇyānubhāvena ca sarvabhayopadravebhyaḥ parimucyeran |
 
-**Line of ed.: 7** ca bodhisattvasahasraiḥ sārdhaṃ rājāmātyabrāhmaṇagr̥hapatisaṃhatyā
+ekādaśamaṃ tasya mahāpraṇidhānam abhūt | [yadā ...tadā] bodhiprāptasya ca me ye sattvāḥ kṣudhāgninā prajvalitā āhārapānaparyeṣṭyabhiyuktās tannidānaṃ pāpaṃ kurvanti sace te mama nāmadheyaṃ dhārayeyur ahaṃ teṣāṃ varṇagandharasopetenāhāreṇa śarīraṃ santarpayeyam | dvādaśamaṃ tasya mahāpraṇidhānam abhūt | [yadā ... tadā] bodhiprāptasya [ca me ye] kecit sattvā vasanavirahitā daridrāḥ śītoṣṇadaṃśamaśakair upadrutā rātrindivaṃ duḥkham anubhavanti sace te mama nāmadheyaṃ dhārayeyur ahaṃ teṣāṃ ca vastraparibhogam upasaṃhareyaṃ nānāraṃgai raktān [ca] kāmān upanāmayeyaṃ vividhaiś ca ratnābharaṇagandhamālyavilepana-vādyatūryatāḍāvacairaiḥ sarvasattvānāṃ sarvābhiprāyān paripūrayeyam |
 
-**Line of ed.: 8** devanāgayakṣagandharvāsuragaruḍakinnaramahoragamanuṣyāmanuṣyaparṣadā
+imāni dvādaśa mahāpraṇidhānāni [maṃjuśrī]ḥ bhagavān bhaiṣajyaguruvaidūryaprabhas tathāgato 'rhan samyaksaṃbuddhaḥ pūrvaṃ bodhicārikāṃ caran kṛtavān | tasya khalu punar maṃjuśrīr bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya yat praṇidhānaṃ yac ca buddhakṣetraguṇavyūhaṃ tan na śakyaṃ kalpena vā kalpāvaśeṣeṇa vā kṣapayitum | suviśuddhaṃ tad buddhakṣetraṃ vyapagataśilaśarkarakaṭhalyam apagata-kāmadoṣam apagatāpāyaduḥkhaśabdam apagatamātṛgrāmam | vaidūryamayī ca sā mahāpṛthivī kuḍyaprākāraprāsādatoraṇagavākṣajālaniryūhasaptaratnamayī yādṛśī sukhāvatī lokadhātus tādṛśī | tatra vaidūryanirbhāsāyāṃ lokadhātau dvau bodhisattvau mahāsattvau teṣām aprameyāṇām asaṃkhyeyānāṃ bodhisattvānāṃ mahāsattvānāṃ pramukhau ekakaḥ sūryavairocano nāma dvitīyaś candravairocanaḥ |
 
-**Line of ed.: 9** ca parivr̥taḥ^7 puraskr̥to dharmaṃ deśayati sma \ atha
+yau tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya saddharmakośaṃ dhārayataḥ | tasmāt tarhi maṃjuśrīḥ śrāddhena kulaputreṇa vā kuladuhitrā vā tatra buddhakṣetropapattaye praṇidhānaṃ karaṇīyam | punar aparaṃ bhagavān maṃjuśriyaṃ kumārabhūtam āmantrayate sma | santi maṃjuśrīḥ pṛthagjanā sattvā ye na jānanti kuśalākuśalaṃ karma te lobhābhibhūtā ajānanto dānaṃ dānasya ca mahāvipākaṃ bālāgramūrkhāḥ śraddhendriyavikalā dhanasaṃcayarakṣaṇābhiyuktāḥ | na ca dānasaṃvibhāge teṣāṃ cittaṃ krāmate dānakāla upasthite sva-śarīramāṃsachedana iva vā manasaḥ [duḥkham] bhavaty aneke ca sattvā ye svayam eva na paribhuṃjanti prāg eva mātāpi[tṛbhāryāduhi]tÒĒṇāṃ dāsyanti prāg eva dāsadāsīkarmakarāṇāṃ prāg evānyeṣāṃ yācakānāṃ te tādṛśā sattvā itaś cyutvā pretaloka upapatsyante tiryagyonau vā |
 
-**Line of ed.: 10** khalu [maṃjuśrīr dharma]rājaputro buddhānubhāvenotthāyāsanād ekāṃsam
+yaiḥ pūrvaṃ manuṣyabhūtaiḥ śrutaṃ bhaviṣyati tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyaṃ tatra teṣāṃ yamalokasthitānāṃ tiryagyonisthitānāṃ vā tasya tathāgatasya nāma sumukhībhaviṣyati | saha smaraṇamātreṇātaś cyutvā punar api manuṣyaloka upapatsyante jātismarāś ca bhaviṣyanti | te te durgatibhayabhītā na bhūyaḥ kāmaguṇebhir arthikā bhaviṣyanti dānābhiratāś ca bhaviṣyanti dānasya ca varṇavādinaḥ sarvam api parityāgenānupūrveṇa karacaraṇaśīrṣanayanaṃ ca māṃsaśoṇitaṃ yācakānām anupradāsyanti prāg evānyaṃ dhanaskandham | punar aparaṃ maṃjuśrīḥ santi sattvā ye tathāgatānuddiśya śikṣāpadāni dhārayanti te śīlavipattim āpadyante dṛṣṭivipattim ācāravipattiṃ vā kadācid āpadyante |
 
-**Line of ed.: 11** uttarāsaṃgaṃ^8 kr̥tvā dakṣiṇaṃ jānumaṇḍalaṃ pr̥thivyāṃ pratiṣṭhāpya
+śīlavipannā ye punar śīlavanto bhavanti śīlaṃ rakṣanti na punar bahuśrutaṃ paryeṣyanti na ca tathāgatabhāṣitānāṃ sūtrāntānāṃ gaṃbhīram artham ājānanti | ye ca punar bahuśrutās te adhimānikā bhaviṣyanti mānastabdhāḥ pareṣām īrṣyāparāyaṇā saddharmam [ava]manyante pratikṣipanti | mārapakṣikās te tādṛśā mohapuruṣā svayaṃ kumārgapratipannā anyāni cānekāni sattvakoṭiniyutaśatasahasrāṇi mahāprapāte prapātayanti | teṣām evaṃrūpāṇāṃ sattvānāṃ bhūyiṣṭhena narakavāsagatir bhaviṣyati | tatra yais tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyaṃ śrutaṃ bhaviṣyati teṣāṃ tatra narake sthitānāṃ buddhānubhāvena tasya tathāgatasya nāmadheyaṃ sumukhībhaviṣyati te tataś cyutvā punar api manuṣyaloka upapatsyante samyagdṛṣṭisampannā vīryavantaḥ kalyāṇāśayās te gṛhān utsṛjya tathāgataśāsane pravrajitvānupūrveṇa bodhisattvacārikāṃ paripūrayiṣyanti |
 
-**Line of ed.: 12** yena bhagavān tenāṃjaliṃ praṇamya bhagavantam etad avocat \ deśayatu
+punar aparaṃ maṃjuśrīḥ santi sattvā ya ātmano varṇaṃ bhāṣante matsariṇaḥ pareṣām avarṇam uccārayanti ātmotkarṣakaparapaṃsakā sattvāḥ parasparasatkṛtās tryapāyeṣu bahūni varṣasahasrāṇi duḥkham anubhaviṣyanti | ta aneka-varṣasahasrāṇām atyayena tataś cyutvā gavāśvoṣṭragardabhādiṣu tiryagyoniṣūpapadyante kaśā-daṇḍaprahāreṇa tāḍitāḥ kṣuttarṣapīḍita-śarīrā mahāntaṃ bhāraṃ vahamānā mārgaṃ gacchanti |
 
-**Line of ed.: 13** bhagavan teṣāṃ tathāgatānāṃ nāmadheyāni \ teṣāṃ pūrvapraṇidhānaviśeṣavistaravibhaṅgaṃ^9
+yadi kadācin manuṣyajanmapratilābhaṃ pratilapsyante te nityakālaṃ nīcakuleṣūpapatsyante dāsatve ca paravaśagatā bhaviṣyanti | yaiḥ pūrvaṃ manuṣyabhūtais tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyaṃ śrutaṃ bhaviṣyati te tena kuśalamūlena sarvaduḥkhebhyaḥ parimokṣyante tīkṣṇendriyāś ca bhaviṣyanti paṇḍitā vyaktā medhāvinaś ca kuśalaparyeṣṭyabhiyuktā nityaṃ ca kalyāṇamitrasamavadhānaṃ lapsyante mārapāśam ucchidyā-vidyāṇḍakośaṃ bhindanti kleśanadīm ucchoṣayanti jātijarāvyādhimaraṇabhayaśokaparidevaduḥkhadaurmanasyopāyāsebhyaḥ parimucyanti | punar aparaṃ maṃjuśrīḥ santi sattvā ye paiśunyābhiratā sattvānāṃ parasparaṃ kalahavigrahavivādān kārāpayanti te parasparaṃ vigrahacittā sattvā nānāvidhama-kuśalam abhisaṃskurvanti kāyena vācā manasā anyonyam ahitakāmā nityaṃ parasparam anarthāya parākrāmanti te ca vanadevatām āvāhayanti vṛkṣadevatāṃ giridevatāṃ ca śmaśāneṣu pṛthakpṛthagbhūtān āvāhayanti tiryagyonigatāñ ca prāṇino jīvitād vyavaropayanti māṃsarudhirabhakṣān yakṣarākṣasān pūjayanti |
 
-## Page: 2
-**Line of ed.: 1** vayaṃ śrutvā sarvakarmāvaraṇāni^10 viśodhayema^11 paścime
+tasya śatror nāma vā śarīrapratimāṃ vā kṛtvā tatra ghoravidyāṃ sādhayanti kākhordavetālānuprayogena jīvitāntarāyaṃ vā śarīravināśaṃ vā kartukāmāḥ | yaiḥ punas tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyaṃ śrutaṃ bhaviṣyati teṣāṃ na śakyaṃ kenāntarāyaṃ kartum | sarve ca te parasparaṃ maitracittā hitacittā avyāpanna-cittāś ca viharanti svakasvakena parigraheṇa saṃtṛṣṭāḥ | punar aparaṃ maṃjuśrīḥ etāś catasraḥ parṣado bhikṣubhikṣuṇyūpāsakopāsikā ye cānye śrāddhāḥ kulaputrā vā kuladuhitaro vā āryāṣṭāṃgaiḥ samanvāgatā upavāsam upavasanti ekavārṣikaṃ vā traimāsikaṃ vā śikṣāpadaṃ dhārayiṣyanti yeṣām evaṃ praṇidhānam evam abhiprāyam anena vayaṃ kuśalamūlena paścimāyāṃ diśi sukhāvatyāṃ lokadhātau upapadyema yatrāmitāyus tathāgataḥ |
 
-**Line of ed.: 2** kāle paścime samaye [saddharmapratirūpake]^12] vartamāne sattvā[nā]m
+yaiḥ punas tasya bhagavato bhaiṣajaguruvaidūryaprabhasya tathāgatasya nāmadheyaṃ śrutaṃ bhaviṣyati teṣāṃ maraṇakālasamaye aṣṭau bodhisattvā ṛddhyāgatā upadarśayanti te tatra nānāraṃgeṣu padmeṣūpapādukāḥ prādurbhaviṣyanti | kecit punar devaloka upapadyante teṣāṃ tatropapannānāṃ pūrvakaṃ kuśalamūlaṃ na kṣīyate na ca durgatigamanaṃ bhaviṣyati | te tataś cyutvā iha manuṣyaloka upapatsyante rājāno bhaviṣyanti caturdvīpeśvarāś cakravartinas te anekāni sattvakoṭīniyutaśatasahasrāṇi daśasu kuśaleṣu karmapatheṣu pratiṣṭhāpayiṣyanti | apare punaḥ kṣatriyamahāśālakuleṣu brāhmaṇamahāśālakuleṣu gṛhapatimahāśālakuleṣu prabhūtadhanadhānyakośakoṣṭhāgārasamṛddheṣu ca kuleṣūpapatsyante |
 
-**Line of ed.: 3** anugraham upādāya \ atha [bhagavān] maṃjuśriye kumārabhūtāya
+te rūpasaṃpannāś ca bhaviṣyanti aiśvaryasaṃpannāś ca bhaviṣyanti parivārasaṃpannāś ca bhaviṣyanti | yaś ca mātṛgrāmas tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyaṃ śrutvā codgrahīṣyati tasya sa eva paścimastrībhāvaḥ pratikāṃkṣitavyaḥ | atha khalu maṃjuśrīḥ kumārabhūto bhagavantam etad avocat | ahaṃ bhagavan paścime kāle paścime samaye teṣāṃ śrāddhānāṃ kulaputrāṇāṃ kuladuhitÒĒṇāṃ ca tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyaṃ śrāvayiṣyāmi antaśaḥ svapnāntaram api buddhanāmakaṃ karṇapuṭeṣūpasaṃhariṣyāmi | ya idaṃ sūtraratnaṃ dhārayiṣyanti vācayiṣyanti deśayiṣyanti paryavāpsyanti parebhyo vistareṇa saṃprakāśayiṣyanti likhiṣyanti likhāpayiṣyanti pustakagataṃ vā kṛtvā satkariṣyanti nānāpuṣpadhūpagandhamālyavilepanachatradhvajapatākābhis tais tat paṃcaraṃgikavastraiḥ pariveṣṭya śucau pradeśe sthāpayitavyam |
 
-**Line of ed.: 4** sādhukāram adāt \ sādhu sādhu maṃjuśrīr mahākāruṇikas tvaṃ maṃjuśrīḥ
+yatraiva idaṃ sūtrāntaṃ sthāpitaṃ bhavati tatra catvāro mahārājānaḥ saparivārā anyāni cānekāni devakoṭiniyutaśatasahasrāṇi upasaṃkramiṣyanti tatredaṃ sūtraṃ pracariṣyati | te ca bhagavan idaṃ sūtraratnaṃ prakāśayiṣyanti | tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya pūrvapraṇidhānaviśeṣavistaravibhāgaṃ ca tasya tathāgatasya nāmadheyaṃ dhārayiṣyanti teṣāṃ nākālamaraṇaṃ bhaviṣyati na teṣāṃ kenacic chakyam ojo 'pahartum | hṛtaṃ vaujaḥ punar api pratisaṃharati | bhagavān āha | evam etan maṃjuśrīḥ evam etat tadyathā vadasi | yaś ca maṃjuśrīḥ śrāddhaḥ kulaputro vā kuladuhitā vā tasya tathāgatasya pūjāṃ kartukāmas tena tasya tathāgatasya pratimā kārāpayitavyā saptarātrindivam āryāṣṭāṃgamārgasamanvāgatenopavāsam upavasitavyam |
 
-**Line of ed.: 5** tvam aprameyāṃ karuṇāṃ^13 janayitvā^14 samādhesase^15 nānāka[rmāvaraṇenā]vr̥tānāṃ sattvānām
+śucinā śucim āhāraṃ kṛtvā śucau pradeśe [nānāpuṣpāṇi saṃstārya]] nānāgandhapradhūpite nānāvastrachatradhvajapatākāsamalaṅkṛte tasmin pṛthivīpradeśe susnātagātreṇa śucivimalavasanadhāriṇā nirmalacittenākaluṣacittena avyāpādacittena sarvasattveṣu maitracittena [upekṣācittena]] sarvasattvānām antike samacittena bhavitavyam | nānātūryasaṃgītipravāditena sā tathāgatapratimā pradakṣiṇīkartavyā | tasya tathāgatasya pūrvapraṇidhānāni manasikartavyāni | idaṃ sūtraṃ pravartayitavyam | yaṃ cetayati yaṃ prārthayati taṃ sarvābhi[prāyam] paripūrayati yadi [dīrgham āyuḥ kāmayate]] dīrghāyuṣko bhavati yadi bhogaṃ prārthayate bhogasamṛddho bhavati yady aiśvaryam abhiprārthayate tad alpakṛcchreṇa prāpnoti yadi putrābhilāṣī bhavati putraṃ pratilabhate |
 
-**Line of ed.: 6** arthāya hitāya sukhāya devamanuṣyāṇāṃ^16 ca
+ya iha pāpakaṃ svapnaṃ paśyanti yatra vāya[saḥ] sthito bhavati durnimittaṃ vā yatrāmaṅgalaśataṃ vā sthitaṃ bhavati tais tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya pūjā kartavyā | sarvaduḥsvapnadurnimittāmāṅgalyāś ca bhāvāḥ praśamiṣyanti | yeṣām agnyudaka-viṣaśastraprapāta-caṇḍahastisiṃha-vyāghraṛkṣatarakṣu-dvīpikāśīviṣa-vṛścikaśatapadadaṃśamaśakādibhayaṃ bhavati tais tasya tathāgatasya pūjā kartavyā | te sarvabhayebhyaḥ parimokṣyante | yeṣāṃ corabhayaṃ taskarabhayaṃ tais tasya tathāgatasya pūjā kartavyā | punar aparaṃ maṃjuśrīḥ ye śrāddhāḥ kulaputrā vā kuladuhitaro vā ye yāvajjīvaṃ triśaraṇam upagṛhṇanti ananyadevatāś ca bhavanti ye paṃca śikṣāpadāni dhārayanti ye cabodhi-bsattvasaṃvaraṃ caturvaraśikṣāpadaśataṃ dhārayanti ye punar api niṣkrāntagṛhavāsā bhikṣavaḥ paṃcādhike dve śikṣāpadaśate dhārayanti yā bhikṣuṇyaḥ paṃcaśataśikṣāpadāni dhārayanti ye ca yathāparigṛhītāc chikṣāsaṃvarād anyatarāc chikṣāpadād bhraṣṭā bhavanti sace te durgatibhayabhītās tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyaṃ dhārayeyur na bhūyas teṣām [strī]apāyagamanaduḥkhaṃ pratikāṃkṣitavyam |
 
-**Line of ed.: 7** hitārthāya \ tena hi tvaṃ maṃjuśrīḥ śr̥ṇu sādhu ca suṣṭhu ca
+yaś ca mātṛgrāmaḥ prasavanakāle tīvrāṃ duḥkhāṃ kharāṃ kaṭukāṃ vedanāṃ vedayati yā tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyam anusmaret pūjāṃ ca kuryāt sā sukhaṃ ca prasūyate sarvāṅgaparipūrṇaṃ putraṃ janayiṣyati | abhirūpaḥ prāsādiko darśanīyas tīkṣṇendriyo buddhimān sārogyasvalpābādho bhaviṣyati na ca śakyate amanuṣyais tasyaujo 'pahartum | atha khalu bhagavān āyuṣmantam ānandam āmantrayate sma | śraddadhāsi tvam ānanda pattīyiṣyasi yad ahaṃ tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasyārhataḥ samyaksaṃbuddhasya guṇān varṇayiṣyāmi |
 
-**Line of ed.: 8** manasikuru bhāṣiṣye^17 \ evaṃ bhagavan iti maṃjuśrīḥ kumārabhūto
+athavā te kāṅkṣā vā vimatir vā vicikitsā vātra gaṃbhīre buddhagocare | athāyuṣmān ānando bhagavantam etad avocat | na me [bhadanta bhagavan] atra kāṅkṣā vā vimatir vā vicikitsā vā tathāgatabhāṣiteṣu sūtrānteṣu | tat kasya hetoḥ | nāsti tathāgatānām apariśuddhakāyavāgmanaḥsamudācāratā | imau bhagavañ candrasūryāv evaṃ mahārddhikāv evaṃ mahānubhāvau pṛthivyāṃ prapatetā[m] sa sumerur vā parvatarājaḥ sthānā[t] calen na tu buddhānāṃ vacanam anyathā bhavet | kiṃ tu bhadanta bhagavan santi sattvāḥ śraddhendriyavikalā idaṃ buddhagocaraṃ śrutvā evaṃ vakṣyanti | katham etan nāmadheyasmaraṇa-mātreṇa tasya tathāgatasya tāvanto guṇānuśaṃsā bhavanti | te na śraddadhati na pattīyanti pratikṣipanti |
 
-**Line of ed.: 9** bhagavataḥ pratyaśrauṣīt \ bhagavān tasyai-^18tad avocat \ asti
+teṣāṃ dīrgharātram anarthāya na hitāya na sukhāya vinipātāya bhaviṣyati | bhagavān āha | asthānam ānandānavakāśo yena tasya tathāgatasya nāmadheyaṃ śrutaṃ tasya sattvasya durgatyapāyagamanaṃ bhaven nedaṃ sthānaṃ vidyate duḥśraddhānīyaṃ cānanda buddhānāṃ buddhagocaram | yat tvam ānanda śraddadhāsi pattīyasi tathāgatasyaiṣo 'nubhāvo draṣṭavyaḥ | abhūmir atra sarvaśrāvakapratyekabuddhānāṃ sthāpayitvaika jāti[prati]baddhān bodhisattvān mahāsattvā[n iti] | durlabha ānanda manuṣyapratilābho durlabhaṃ triratne [śraddhāgauravaṃ su]durlabham [tathāgatasya nāmadheyaśravaṇam]] | tasya [bhagavataḥ] tathāgatasya [bhaiṣajyaguruvaidūryaprabhasyānanda]] bodhisattvacaryām apramāṇām upāyakauśalyam apy apramāṇam [apramāṇaṃ cāsya] praṇidhāna[viśeṣa]vistaram |
 
-**Line of ed.: 10** maṃjuśrīḥ [pūrva]smin^19 digbhāga ito buddhakṣetrād^20 daśagaṃgānadīvālukāsamāni
+ākāṅkṣamāṇo 'haṃ tasya tathāgatasya kalpaṃ vā kalpāvaśeṣaṃ vā bodhisattvacārikāyā vistaravibhaṅgaṃ nirdiśeyam | kṣīyetānanda kalpaṃ na tv eva [śakyam]] tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya pūrvapraṇidhānaviśeṣavistarā[nta]m adhigantum | tena khalu punaḥ samayena tasyām eva parṣadi trāṇamukto nāma bodhisattvo mahāsattvaḥ sannipatito 'bhūt | sanniṣaṇṇaḥ utthāyāsanād ekāṃsam uttarāsaṅgaṃ kṛtvā dakṣiṇaṃ jānumaṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya yena bhagavān tenāñjaliṃ praṇamya bhagavantam etad avocat | bhaviṣyanti [bhadanta]] bhagavan sattvāḥ paścime kāle paścime samaye nānāvyādhiparipīḍitā dīrghavyādhinā [kṣīṇagātrāḥ] kṣuttarṣābhyāṃ śuṣkakaṇṭha+oṣṭhā maraṇābhimukhā rorudyamānebhir mitrajñātisalohitaiḥ parivāritā andhakārāṃ diśaṃ paśyanto yamapuruṣair ākarṣyamāṇāś ca |
 
-**Line of ed.: 11** buddhakṣetrāṇy^21 atikramya vaidūryanirbhāsā^22 nāma
+tasya kalevare maṃcaśayite vijñānaṃ yamasya dharmarājasyāgratām upanīyate | yac ca tasya sattvasya sahajānubaddham eva yat kiṃcit tena puruṣeṇa kuśalam akuśalaṃ vā kṛtaṃ bhavati tat sarvaṃ sulikhitaṃ kṛtvā yamasya dharmarājasyopa[nā]myate | tadā yamo 'pi dharmarājas taṃ pṛcchati gaṇayati yathākṛtaṃ cāsya kuśalam akuśalaṃ vā tathājñām ājñāpayati | tatra ye te mitrajñātisalohitās tasyāturasyārthāya taṃ bhagava[ntam] bhaiṣajyaguruvaidūryaprabhaṃ tathāgataṃ śaraṇaṃ gaccheyus tasya [ca] tathāgatasya pūjāṃ kuryuḥ | sthānam etad vidyate ya[t] tasya tadvijñānaṃ punar api pratinivarteta svapnāntaragata ivātmānaṃ saṃjānīte |
 
-**Line of ed.: 12** lokadhātuḥ \ tatra bhaiṣajyaguruvaidūryaprabho nāma^23 tathāgato ՚rhan
+yadi vā saptame divase yadi vā [ekaviṃśatime] divase yadi vā pañcatriṃśatime divase yadi vaikonapañcāśatime divase tasya vijñānaṃ punar api nivarteta smṛtim upalabheta | tasya kuśalam akuśalaṃ vā karmavipākaṃ svayam eva pratyakṣaṃ bhavati | jñātvā sa jīvitahetau [na kadā]pi pāpam akuśalaṃ karma kariṣyati | tasmāc chrāddhena kulaputreṇa vā kuladuhi[trā] vā tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya pūjā kartavyā | athāyuṣmān ānandas trāṇamuktaṃ nāma bodhisattvam etad avocat | kathaṃ kulapu[tra] tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya pūjā kartavyā | trāṇamukto bodhisattva āha |
 
-**Line of ed.: 13** samyaksaṃbuddho viharati vidyācaraṇasampannaḥ sugato lokavid-^24anuttarapuruṣadamyasārathiś
+ye bhadantānanda mahato vyādhitaḥ parimocitukāmās tais tasyāturasyārthāya sapta divasāny āryāṣṭāṅgasamanvāgatam upavāsa[m u]pavasitavyaṃ bhikṣusaṃghasya cāhārapānaiḥ sarvopakaraṇai[ḥ yathā]śakti pūjopasthānaṃ kartavyam | bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyaṃ triṣkṛtvā rātryāṃ triṣkṛtvā divase manasikartavyam | navacatvāriṃśad-vāre idaṃ sūtram uccārayitavyam | ekonapañcāśad dīpāḥ prajvālayitavyāḥ | sapta pratimāḥ kartavyāḥ | ekaikayā pratimayā sapta sapta dīpāḥ prajvālayitavyāḥ | ekaiko dīpaḥ śakaṭacakrapramāṇaḥ kartavyaḥ | yady ekonacatvāriṃśatime divasa āloko na kṣīyate veditavyaṃ sarvasaṃpad iti |
 
-**Line of ed.: 14** ca śāstā devānāṃ manuṣyāṇāṃ^25 ca buddho
+pañcaraṅgikāś ca patākā ekonapañcāśa[dadhikāḥ] kartavyāḥ | punar aparaṃ bhadantānanda yeṣāṃ rājñāṃ kṣatriyāṇāṃ mūrdhābhiṣiktānām upadravā vopasargā vā ye pratyupasthitā bhaveyur vyādhipīḍā vā svacakrapīḍā vā [pa]racakrapīḍā vā nakṣatrapīḍā vā candragrahasūryagrahapīḍā vā [akālavātavṛṣṭipīḍā vā avagrahapīḍā vā samutthitā amāṅgalyā vā saṃkrāmakavyādhir vā vipad vā samupasthitā tena rājñā] kṣatriyeṇa mūrdhābhiṣiktena sarvasa[ttveṣu] maitracittena bhavitavyaṃ baṃdhanagatāś ca sattvā mocayitavyāḥ | tasya ca bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya yathāpūrvoktapūjā karaṇīyā | tadā tasya rājñaḥ kṣatriyasya mūrdhābhiṣiktasya etena kuśalamūlena ca tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya pūrvapraṇidhānaviśeṣavistareṇa tatra viṣaye kṣemaṃ bhaviṣyati subhikṣaṃ kālena vātavṛṣṭiśasyasampado bhaviṣyanti sarve ca viṣayanivāsinaḥ sattvā arogā sukhitāḥ prāmodya-bahulāḥ |
 
-## Page: 3
-**Line of ed.: 1** bhagavān^26 \ tasya khalu punar maṃjuśrīr bhagavato^27 bhaiṣajyaguruvaidūryaprabhasya
+na ca tatra viṣaye duṣṭayakṣarākṣasabhūtapiśācā sattvānāṃ viheṭhayanti | sarvadurnimittānica na paśyanti | tasya ca rājñaḥ kṣatriyasya mūrdhābhiṣiktasya āyurvarṇabalārogyā-iśvaryābhivṛddhir bhaviṣyati | athāyuṣmān ānandas trāṇamuktaṃ bodhisattvam etad avocat | kathaṃ kulaputra parikṣīṇāyuḥ punar evābhivivardhate | trāṇamukto bodhisattva āha | nanu tvayā bhadantānanda tathāgatasyāntikāc chrutam | santi akālamaraṇāni | teṣāṃ pratikṣepeṇa maṃtrauṣadhiprayogā upadiṣṭāḥ | santi sattvā vyādhitāḥ | na ca guruko vyādhiḥ | bhaiṣajyopasthāpakavirahitā yadi vā vaidyāḥ [bhaiṣajyam]] kurvanti idaṃ prathamam akālamaraṇam |
 
-**Line of ed.: 2** tathāgatasya pūrvaṃ^28 bodhisattvacārikāṃ carata^29 imāni dvādaśa
+dvitīyam akālamaraṇaṃ yasya rājadaṇḍena kālakriyā | [tṛtī]yam akālamaraṇaṃ ya atīva pramattāḥ pramādavihāriṇas teṣāṃ manuṣyā ojo 'paharanti | caturtham akālamaraṇaṃ ye agnidāhena kālaṃ kurvanti | paṃcamaṃ cākālamaraṇaṃ ye ca udakena mriyante | ṣaṣṭham akālamaraṇaṃ ye [siṃha]vyāghravyāḍacaṇḍamṛgamadhyagatā vāsaṃ kalpayanti ca mriyante | saptamam akālamaraṇaṃ ye giritaṭāt prapatanti | aṣṭamam akālamaraṇaṃ ye viṣakākhordavetālānuprayogeṇa mriyante | navamam akālamaraṇaṃ ye kṣuttṛṣopahatāḥ [āhāra]pānam alabhamānāḥ [ārtāḥ] kālaṃ kurvanti | etāni saṃkṣepato 'kālamaraṇāni tathāgatena nirdiṣṭāni | anyāni cāprameyāṇy akālamaraṇāni |
 
-**Line of ed.: 3** mahāpraṇidhānāny abhūvan^30 \ katamāni dvādaśa mahāpraṇidhānāni^31 \
+atha khalu tatra parṣadi dvādaśa mahāyakṣasenāpatayaḥ sannipatitā abhūvan yaduta kiṃbhīro nāma mahāyakṣasenāpatir vajraś ca nāma mahāyakṣasenāpatir mekhilo nāma [mahā]yakṣasenāpatir antilo nāma mahāyakṣasenāpatir anilo nāma mahāyakṣasenāpatiḥ saṇṭhilo nāma mahāyakṣasenāpatir indalo nāma mahāyakṣasenāpatiḥ pāyilo nāma mahāyakṣasenāpatir mahālo nāma mahāyakṣasenāpatiś cidālo nāma mahāyakṣasenāpatiś caundhulo nāma mahāyakṣasenāpatir vikalo nāma [mahāyakṣasenāpatiḥ] | ete dvādaśa mahāyakṣasenāpataya ekaikānucaraparivāritā ekakaṇṭhena bhagavantam evam āhuḥ | śrutam asmābhiś ca bhagavatā buddhānubhāvena tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyam |
 
-**Line of ed.: 4** prathamaṃ tasya mahāpraṇidhānam abhūt \ yadāham^32 anāgata adhvani
+na bhūyas asmākaṃ durgatibhayam | te vayaṃ sahitā samagrā yāvajjīvaṃ buddhaṃ śaraṇaṃ gacchāmo dharmaṃ śaraṇaṃ gacchāmaḥ saṅghaṃ śaraṇaṃ gacchāmaḥ sarvasattvānām arthāya hitāya sukhāya autsukyaṃ kariṣyāmo yo viśeṣeṇa grāme vā nagare vā janapade vā araṇyāyatane vā idaṃ sūtraṃ pracārayiṣyati yo vā tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya nāmadheyaṃ dhārayiṣyati [pūjopa]sthānaṃ kariṣyati tāvat taṃ bhagavan sattvaṃ rakṣiṣyāmaḥ [pari]pālayiṣyāmaḥ sarvāmāṅgalyāc ca parimocayiṣyāmaḥ sarveṣām āśāṃ paripūrayiṣyāmaḥ | atha khalu bhagavān teṣāṃ yakṣasenāpatīnāṃ sādhukāram adāt | sādhu sādhu mahāyakṣasenāpatayaḥ |
 
-**Line of ed.: 5** +anuttarāṃ^33 samyaksaṃbodhim^34 abhisaṃbudhyeyaṃ tadā mama śarīraprabhayāprameyāsaṃkhyeyāparimāṇā
+yad yūyaṃ tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya kṛtajñatām anusmaramāṇānāṃ sarvasattvānāṃ hitāya prati[pannāḥ] | athāyuṣmān ānando bhagavantam etad avocat | ko nāmāyaṃ bhagavan dharmaparyāyaḥ kathaṃ cainaṃ dhārayāmi | bhagavān āha | tena hy ānanda dharmaparyāyam idaṃ bhaiṣajyaguruvaidūryaprabhasya tathāgatasya pūrvapraṇidhānaviśeṣavistaram iti | dhāraya dvādaśānāṃ mahāyakṣasenāpatīnām [praṇidhānam i]ti nāma dhāraya | idam avocad bhagavān | āttamanā maṃjuśrīḥ kumārabhūta āyuṣmāñ cānandas trāṇamukto bodhisattvas te ca bodhisattvās te ca mahāśrāvakās te ca rājā[mātya]brāhmaṇagṛhapatayaḥ [sarvāvatī parṣat sadevamānuṣāsuragandha]rvaś ca loko bhagavato bhāṣitam abhyanandan ||
 
-**Line of ed.: 6** lokadhātavo bhrājeran tapyeran^35 viroceran^36 \
+āryabhaiṣajyagurur nāma mahāyānasūtraṃ samāptam || deyo 'yaṃ mahāśrāddhopāsakabhasantra ena tathā sārdhaṃ ca mamtoṭy ena sārdhaṃ magalaśūreṇa tathā sārdham āyaṃ devendrabhūtena pitunā ca kosy ena sārdhaṃ mātā...ry ena | deyadharma ayaṃ mahāśrāddhopāsaka śrīdeva sāhi surendravikramādityanandena tathā
 
-**Line of ed.: 7** yathā cāhaṃ dvātriṃśadbhir^37 mahāpuruṣalakṣaṇaiḥ samanvāgato ՚śītibhiś
+*[Colophon of Ms. B]*
 
-**Line of ed.: 8** cānuvyaṃjanair alaṃkr̥tadehas tathaiva sarvasattvā^38 bhaveyuḥ \
+śamidevitrailokadevibhaṭṭārikayā tathā sārdhaṃ vihaly ena | ... tathā sārdhaṃ mātāpitrau paramaduṣkarakatrau tathā sādha sarvasattvaiḥ sarvaprāṇibhir yad atra puṇyāṃ tad bhavatu antarajñānaṃ cāpnuyāt tathā sārdhaṃ ṣuṣkiṭīkaṭīśiriena sārdha cālāṣukhena sārdhaṃ bhugavariyenaina sārdhaṃ koily ena tathā sārdhaṃ māthary ena
 
-**Line of ed.: 9** [dvitīyaṃ^39 tasya mahāpraṇidhānam abhūt \ yadāham anāgata adhvany
+*[Colophon of Ms. C]*
 
-**Line of ed.: 10** anuttarāṃ samyaksaṃbodhim abhisaṃbudhyeyaṃ tadā bodhiprāptasya^40 ca me
-
-**Line of ed.: 11** kāyo ՚narghavaidūryamaṇir ivāntarbahiratyantapariśuddho vimalaprabhāsampannaḥ
-
-**Line of ed.: 12** syāt \ vipulakāyas tadupamena śriyā tejasā ca pratyupasthitaḥ
-
-**Line of ed.: 13** syāt \ tasyāṃśujālāni raviśaśikarān atikrāmeyuḥ \ te ca ye
-
-## Page: 4
-**Line of ed.: 1** kecit sattvā lokadhātau jātāś ca ye cāpi puruṣās te tamisrāyāṃ
-
-**Line of ed.: 2** rātrāv andhakāre nānādiśaṃ gaccheyuḥ \ sarvadikṣu mamābhayā spr̥ṣṭāḥ
-
-**Line of ed.: 3** kuśalāni ca] karmāṇi kurvīran^41 \ tr̥tīyaṃ tasya mahāpraṇidhānam
-
-**Line of ed.: 4** abhūt \ [yadā ... tadā] bodhiprāptasya ca me ye [sattvāḥ] aprameyaprajñopāyabalādhānenāparimāṇasya^42
-
-**Line of ed.: 5** sattvadhātor akṣayāyo-^43pabhogāya paribhogāya
-
-**Line of ed.: 6** syuḥ^44 \ kasyaci^45 sattvasya kenacid vaikalyaṃ na syāt^46 \
-
-**Line of ed.: 7** caturthaṃ tasya mahāpraṇidhānam abhūt \ [yadā ... tadā] bodhiprāpto ՚haṃ ye
-
-**Line of ed.: 8** kumārgapratipannā sattvāḥ^47 śrāvakamārgapratipannāḥ pratyekabuddhamārgapratipannāś^48
-
-**Line of ed.: 9** ca te sattvā anuttare bodhimārge mahāyāne niyojayeran^49 \
-
-**Line of ed.: 10** paṃcamaṃ tasya mahāpraṇidhānam abhūt \ [yadā ... tadā] bodhiprāptasya ca
-
-**Line of ed.: 11** me ye^50 sattvā mama śāsane^51 brahmacaryaṃ ^52careyus te sarva akhaṇḍaśīlā
-
-**Line of ed.: 12** syuḥ susaṃvr̥tāḥ \ mā ca kasyaci śīlavipannasya mama nāmadheyaṃ śrutvā
-
-**Line of ed.: 13** kvacid durgatigamanaṃ syāt^53 \ ṣaṣṭhaṃ tasya mahāpraṇidhānam abhūt^54 \
-
-## Page: 5
-**Line of ed.: 1** [yadā ... tadā] bodhiprāptasya ca me ye sattvā hīnakāyā vikalendriyā
-
-**Line of ed.: 2** durvarṇā^55 jaḍaiḍamūkā laṃgāḥ^56 kubjāḥ śvitrāḥ kuṇḍā^57 andhā
-
-**Line of ed.: 3** badhirā unmattā ye cānye śarīrasthavyādhayas te mama nāmadheyaṃ
-
-**Line of ed.: 4** śrutvā sarve sakalendriyā suparipūrṇagātrā bhaveyuḥ \ saptamaṃ tasya
-
-**Line of ed.: 5** mahāpraṇidhānam abhūt \ [yadā ... tadā] bodhiprāptasya ca me ye
-
-**Line of ed.: 6** nānāvyādhiparipīḍitā sattvā atrāṇā aśaraṇā^58 bhaiṣajyopakaraṇavirahitā
-
-**Line of ed.: 7** anāthā daridrā duḥkhitā sace teṣāṃ ma[ma] nāmadheyaṃ
-
-**Line of ed.: 8** karṇapuṭe nipatet^59 teṣāṃ sarvavyādhayaḥ praśameyur nīrogāś ca nirupadravāś
-
-**Line of ed.: 9** ca [te] syur yāva bodhiparyavasānam \ aṣṭamaṃ tasya mahāpraṇidhānam
-
-**Line of ed.: 10** abhūt \ [yadā ... tadā] yaḥ^60 kaścin mātr̥grāmo nānāstrīdoṣaśataiḥ
-
-**Line of ed.: 11** sāṃkliṣṭaṃ strībhāvaṃ vijugupsitaṃ^61 mātr̥grāmayoniṃ ca
-
-**Line of ed.: 12** parimoktukāmo^62 mama nāmadheyaṃ dhārayet tasya mātr̥grāmasya na strībhāvo
-
-**Line of ed.: 13** bhaved^63 yāva bodhiparyavasānam \ navamaṃ tasya mahāpraṇidhānam
-
-## Page: 6
-**Line of ed.: 1** abhūt \ [yadā ... tadā] bodhiprāpto ՚haṃ sarvasattvān
-
-**Line of ed.: 2** mārapāśabandhanabaddhān nānādr̥ṣṭigahanasaṃkaṭaprāptān sarvamārapāśadr̥ṣṭigatibhyo
-
-**Line of ed.: 3** vinivartya samyagdr̥ṣṭau niyojyānupūrveṇa^64 bodhisattvacārikāṃ^65
-
-**Line of ed.: 4** sandarśayeyam^66 \ daśamaṃ tasya mahāpraṇidhānam abhūt^67 \
-
-**Line of ed.: 5** [yadā ... tadā] bodhiprāptasya ca^68 me ye kecit sattvā rājādhibhayabhītā
-
-**Line of ed.: 6** ye vā bandhanabaddhāvaruddhā vadhārhā^69 anekamāyābhir upadrutā^70
-
-**Line of ed.: 7** vimānitāś^71 ca ^72kāyikavācikacaitasikaduḥkhair abhyāhatās
-
-**Line of ed.: 8** te mama nāmadheya[sya] śrava[ṇena]^73 madīyena puṇyānubhāvena ca
-
-**Line of ed.: 9** sarvabhayopadravebhyaḥ parimucyeran^74 \ ekādaśamaṃ tasya mahāpraṇidhānam
-
-**Line of ed.: 10** abhūt \ [yadā ...tadā] bodhiprāptasya ca me ye sattvāḥ
-
-**Line of ed.: 11** kṣudhāgninā prajvalitā ^75āhārapānaparyeṣṭyabhiyuktās tannidānaṃ
-
-**Line of ed.: 12** pāpaṃ kurvanti sace te mama nāmadheyaṃ dhārayeyur ahaṃ teṣāṃ varṇagandharasopetenāhāreṇa
-
-## Page: 7
-**Line of ed.: 1** śarīraṃ santarpayeyam \ dvādaśamaṃ tasya^76 mahāpraṇidhānam
-
-**Line of ed.: 2** abhūt \ [yadā ... tadā] bodhiprāptasya [ca me ye]
-
-**Line of ed.: 3** kecit sattvā vasanavirahitā^77 daridrāḥ śītoṣṇadaṃśamaśakair upadrutā
-
-**Line of ed.: 4** rātrin+divaṃ^78 duḥkham anubhavanti sace te mama nāmadheyaṃ dhārayeyur ahaṃ^79
-
-**Line of ed.: 5** teṣāṃ ca vastraparibhogam upasaṃhareyaṃ nānāraṃgai raktān [ca] kāmān^80 upanāmayeyaṃ
-
-**Line of ed.: 6** vividhaiś ca ratnābharaṇagandhamālyavilepana-^81vādyatūryatāḍāvacairaiḥ
-
-**Line of ed.: 7** sarvasattvānāṃ sarvābhiprāyān paripūrayeyam \ imāni
-
-**Line of ed.: 8** dvādaśa mahāpraṇidhānāni^82 [maṃjuśrī]ḥ bhagavān bhaiṣajyaguruvaidūryaprabhas
-
-**Line of ed.: 9** tathāgato ՚rhan samyaksaṃbuddhaḥ pūrvaṃ bodhicārikāṃ caran
-
-**Line of ed.: 10** kr̥tavān^83 \
-
-**Line of ed.: 11** tasya khalu punar maṃjuśrīr bhagavato bhaiṣajyaguruvaidūryaprabhasya^84 tathāgatasya
-
-**Line of ed.: 12** yat praṇidhānaṃ yac ca buddhakṣetraguṇavyūhaṃ tan na^85 śakyaṃ kalpena
-
-**Line of ed.: 13** vā kalpāvaśeṣeṇa vā kṣapayitum^86 \ suviśuddhaṃ tad buddhakṣetraṃ
-
-## Page: 8
-**Line of ed.: 1** vyapagataśilaśarkarakaṭhalyam^87 apagata-^88kāmadoṣam apagatāpāyaduḥkhaśabdam
-
-**Line of ed.: 2** apagatamātr̥grāmam \ vaidūryamayī ca sā mahāpr̥thivī kuḍyaprākāraprāsādatoraṇagavākṣajālaniryūhasaptaratnamayī^89
-
-**Line of ed.: 3** yādr̥śī sukhāvatī
-
-**Line of ed.: 4** lokadhātus tādr̥śī^90 \ tatra vaidūryanirbhāsāyāṃ lokadhātau^91 dvau
-
-**Line of ed.: 5** bodhisattvau mahāsattvau teṣām aprameyāṇām asaṃkhyeyānāṃ bodhisattvānāṃ
-
-**Line of ed.: 6** mahāsattvānāṃ pramukhau^92 +ekakaḥ^93 sūryavairocano nāma^94 dvitīyaś candravairocanaḥ \
-
-**Line of ed.: 7** yau^95 tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya
-
-**Line of ed.: 8** saddharmakośaṃ dhārayataḥ^96 \ tasmāt tarhi maṃjuśrīḥ śrāddhena kulaputreṇa
-
-**Line of ed.: 9** vā kuladuhitrā vā tatra buddhakṣetropapattaye praṇidhānaṃ^97 karaṇīyam \
-
-**Line of ed.: 10** punar aparaṃ^98 bhagavān maṃjuśriyaṃ^99 kumārabhūtam āmantrayate sma \
-
-**Line of ed.: 11** santi maṃjuśrīḥ pr̥thagjanā^100 sattvā ye na jānanti kuśalākuśalaṃ karma
-
-**Line of ed.: 12** te^101 lobhābhibhūtā ajānanto dānaṃ dānasya ca mahāvipākaṃ bālāgramūrkhāḥ^102
-
-**Line of ed.: 13** śraddhendriyavikalā dhanasaṃcayarakṣaṇābhiyuktāḥ \ na ca dānasaṃvibhāge
-
-**Line of ed.: 14** teṣāṃ cittaṃ krāmate^103 dānakāla upasthite sva-^104śarīramāṃsachedana
-
-## Page: 9
-**Line of ed.: 1** iva vā manasaḥ [duḥkham] bhavaty^105 aneke ca sattvā^106 ye
-
-**Line of ed.: 2** svayam eva^107 na paribhuṃjanti prāg eva mātāpi[tr̥bhāryāduhi]tÒĒṇāṃ^108
-
-**Line of ed.: 3** dāsyanti^109 prāg eva dāsadāsīkarmakarāṇāṃ^110 prāg evānyeṣāṃ yācakānāṃ^111
-
-**Line of ed.: 4** te tādr̥śā sattvā itaś cyutvā pretaloka upapatsyante tiryagyonau^112
-
-**Line of ed.: 5** vā \ yaiḥ^113 pūrvaṃ manuṣyabhūtaiḥ śrutaṃ bhaviṣyati^114 tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya
-
-**Line of ed.: 6** tathāgatasya nāmadheyaṃ tatra teṣāṃ yamalokasthitānāṃ^115
-
-**Line of ed.: 7** tiryagyonisthitānāṃ vā tasya tathāgatasya nāma sumukhībhaviṣyati \
-
-**Line of ed.: 8** saha smaraṇamātreṇātaś cyutvā^116 punar api manuṣyaloka upapatsyante^117
-
-**Line of ed.: 9** jātismarāś ca bhaviṣyanti^118 \ te^119 te durgatibhayabhītā na bhūyaḥ kāmaguṇebhir
-
-**Line of ed.: 10** arthikā^120 bhaviṣyanti^121 dānābhiratāś ca bhaviṣyanti dānasya^122
-
-**Line of ed.: 11** ca varṇavādinaḥ sarvam api^123 parityāgenānupūrveṇa karacaraṇaśīrṣanayanaṃ ca
-
-**Line of ed.: 12** māṃsaśoṇitaṃ^124 yācakānām anupradāsyanti^125 prāg evānyaṃ dhanaskandham \
-
-## Page: 10
-**Line of ed.: 1** punar aparaṃ maṃjuśrīḥ santi sattvā ye tathāgatānuddiśya^126 śikṣāpadāni
-
-**Line of ed.: 2** dhārayanti^127 te śīlavipattim āpadyante dr̥ṣṭivipattim ācāravipattiṃ
-
-**Line of ed.: 3** vā kadācid^128 āpadyante \ śīlavipannā ye^129 punar śīlavanto
-
-**Line of ed.: 4** bhavanti^130 śīlaṃ rakṣanti na punar bahuśrutaṃ^131 paryeṣyanti^132 na ca tathāgatabhāṣitānāṃ^133
-
-**Line of ed.: 5** sūtrāntānāṃ gaṃbhīram artham ājānanti^134 \ ye ca punar^135
-
-**Line of ed.: 6** bahuśrutās^136 te +adhimānikā^137 bhaviṣyanti mānastabdhāḥ pareṣām īrṣyāparāyaṇā^138
-
-**Line of ed.: 7** saddharmam [ava]manyante^139 pratikṣipanti \ mārapakṣikās
-
-**Line of ed.: 8** te tādr̥śā mohapuruṣā svayaṃ kumārgapratipannā anyāni cānekāni
-
-**Line of ed.: 9** sattvakoṭiniyutaśatasahasrāṇi mahāprapāte prapātayanti^140 \ teṣām
-
-**Line of ed.: 10** evaṃrūpāṇāṃ^141 sattvānāṃ bhūyiṣṭhena^142 narakavāsagatir^143 bhaviṣyati \
-
-**Line of ed.: 11** tatra yais tasya^144 bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyaṃ
-
-**Line of ed.: 12** śrutaṃ bhaviṣyati teṣāṃ tatra narake sthitānāṃ buddhānubhāvena tasya^145
-
-## Page: 11
-**Line of ed.: 1** tathāgatasya nāmadheyaṃ^146 sumukhībhaviṣyati te tataś cyutvā^147 punar api
-
-**Line of ed.: 2** manuṣyaloka upapatsyante^148 samyagdr̥ṣṭisampannā vīryavantaḥ kalyāṇāśayās^149
-
-**Line of ed.: 3** te gr̥hān utsr̥jya tathāgataśāsane^150 pravrajitvānupūrveṇa^151 bodhisattvacārikāṃ
-
-**Line of ed.: 4** paripūrayiṣyanti^152 \
-
-**Line of ed.: 5** punar aparaṃ maṃjuśrīḥ santi sattvā ya ātmano^153 varṇaṃ bhāṣante^154
-
-**Line of ed.: 6** matsariṇaḥ pareṣām avarṇam uccārayanti^155 +ātmotkarṣakaparapaṃsakā^156
-
-**Line of ed.: 7** sattvāḥ parasparasatkr̥tās tryapāyeṣu^157 bahūni varṣasahasrāṇi duḥkham anubhaviṣyanti \
-
-**Line of ed.: 8** ta aneka-^158varṣasahasrāṇām atyayena tataś cyutvā^159 gavāśvoṣṭragardabhādiṣu^160
-
-**Line of ed.: 9** tiryagyoniṣūpapadyante kaśā-^161daṇḍaprahāreṇa^162
-
-## Page: 12
-**Line of ed.: 1** tāḍitāḥ kṣuttarṣapīḍita-^163śarīrā mahāntaṃ bhāraṃ vahamānā mārgaṃ gacchanti^164 \
-
-**Line of ed.: 2** yadi kadācin manuṣyajanmapratilābhaṃ^165 pratilapsyante^166 te nityakālaṃ
-
-**Line of ed.: 3** nīcakuleṣūpapatsyante dāsatve ca paravaśagatā bhaviṣyanti^167 \ yaiḥ
-
-**Line of ed.: 4** pūrvaṃ manuṣyabhūtais tasya^168 bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya
-
-**Line of ed.: 5** nāmadheyaṃ śrutaṃ bhaviṣyati te^169 tena^170 kuśalamūlena sarvaduḥkhebhyaḥ
-
-**Line of ed.: 6** parimokṣyante^171 tīkṣṇendriyāś ca bhaviṣyanti paṇḍitā vyaktā medhāvinaś
-
-**Line of ed.: 7** ca^172 kuśalaparyeṣṭyabhiyuktā^173 nityaṃ ca kalyāṇamitrasamavadhānaṃ^174
-
-**Line of ed.: 8** lapsyante^175 mārapāśam ucchidyā-^176vidyāṇḍakośaṃ bhindanti^177
-
-## Page: 13
-**Line of ed.: 1** kleśanadīm ucchoṣayanti^178 jātijarāvyādhimaraṇabhayaśokaparidevaduḥkhadaurmanasyopāyāsebhyaḥ^179
-
-**Line of ed.: 2** parimucyanti^180 \
-
-**Line of ed.: 3** punar aparaṃ maṃjuśrīḥ santi sattvā ye^181 paiśunyābhiratā sattvānāṃ
-
-**Line of ed.: 4** parasparaṃ kalahavigrahavivādān kārāpayanti^182 te parasparaṃ vigrahacittā
-
-**Line of ed.: 5** sattvā nānāvidhama-^183kuśalam abhisaṃskurvanti kāyena vācā manasā
-
-**Line of ed.: 6** +anyonyam ahitakāmā^184 nityaṃ parasparam anarthāya^185 parākrāmanti te ca^186
-
-**Line of ed.: 7** vanadevatām^187 āvāhayanti vr̥kṣadevatāṃ giridevatāṃ ca śmaśāneṣu pr̥thakpr̥thagbhūtān^188
-
-**Line of ed.: 8** āvāhayanti tiryagyonigatāñ ca prāṇino^189 jīvitād
-
-**Line of ed.: 9** vyavaropayanti^190 māṃsarudhirabhakṣān yakṣarākṣasān^191 pūjayanti \ tasya
-
-**Line of ed.: 10** śatror nāma^192 vā śarīrapratimāṃ vā kr̥tvā tatra ghoravidyāṃ^193 sādhayanti
-
-**Line of ed.: 11** kākhordavetālānuprayogena^194 jīvitāntarāyaṃ vā śarīravināśaṃ^195 vā
-
-## Page: 14
-**Line of ed.: 1** kartukāmāḥ \ yaiḥ punas^196 tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya
-
-**Line of ed.: 2** nāmadheyaṃ śrutaṃ bhaviṣyati teṣāṃ na śakyaṃ kenāntarāyaṃ^197
-
-**Line of ed.: 3** kartum \ sarve ca^198 te parasparaṃ maitracittā^199 hitacittā avyāpanna-^200cittāś
-
-**Line of ed.: 4** ca viharanti svakasvakena parigraheṇa saṃtr̥ṣṭāḥ \
-
-**Line of ed.: 5** punar aparaṃ maṃjuśrīḥ etāś catasraḥ parṣado^201 bhikṣubhikṣuṇyūpāsakopāsikā
-
-**Line of ed.: 6** ye cānye^202 śrāddhāḥ kulaputrā vā kuladuhitaro vā +āryāṣṭāṃgaiḥ
-
-**Line of ed.: 7** samanvāgatā^203 upavāsam upavasanti +ekavārṣikaṃ vā traimāsikaṃ
-
-**Line of ed.: 8** vā^204 śikṣāpadaṃ dhārayiṣyanti^205 yeṣām evaṃ praṇidhānam evam abhiprāyam anena
-
-**Line of ed.: 9** vayaṃ^206 kuśalamūlena paścimāyāṃ diśi sukhāvatyāṃ lokadhātau^207 +upapadyema^208
-
-**Line of ed.: 10** yatrāmitāyus tathāgataḥ \ yaiḥ punas tasya bhagavato bhaiṣajaguruvaidūryaprabhasya
-
-**Line of ed.: 11** tathāgatasya^209 nāmadheyaṃ śrutaṃ bhaviṣyati teṣāṃ maraṇakālasamaye
-
-**Line of ed.: 12** +aṣṭau bodhisattvā r̥ddhyāgatā^210 upadarśayanti^211 te tatra
-
-**Line of ed.: 13** nānāraṃgeṣu^212 padmeṣūpapādukāḥ prādurbhaviṣyanti^213 \ kecit punar devaloka
-
-**Line of ed.: 14** upapadyante^214 teṣāṃ tatropapannānāṃ pūrvakaṃ kuśalamūlaṃ^215 na kṣīyate
-
-## Page: 15
-**Line of ed.: 1** na ca durgatigamanaṃ^216 bhaviṣyati \ te tataś cyutvā^217 +iha manuṣyaloka
-
-**Line of ed.: 2** upapatsyante^218 rājāno bhaviṣyanti^219 caturdvīpeśvarāś cakravartinas^220
-
-**Line of ed.: 3** te +anekāni sattvakoṭīniyutaśatasahasrāṇi daśasu kuśaleṣu karmapatheṣu
-
-**Line of ed.: 4** pratiṣṭhāpayiṣyanti^221 \ apare punaḥ kṣatriyamahāśālakuleṣu^222
-
-**Line of ed.: 5** brāhmaṇamahāśālakuleṣu^223 gr̥hapatimahāśālakuleṣu^223 prabhūtadhanadhānyakośakoṣṭhāgārasamr̥ddheṣu^224 ca kuleṣūpapatsyante
-
-**Line of ed.: 6** \ te^225 rūpasaṃpannāś ca
-
-**Line of ed.: 7** bhaviṣyanti^226 +aiśvaryasaṃpannāś ca bhaviṣyanti^227 parivārasaṃpannāś ca^228
-
-**Line of ed.: 8** bhaviṣyanti \ yaś ca mātr̥grāmas^229 tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya^230
-
-**Line of ed.: 9** tathāgatasya nāmadheyaṃ śrutvā codgrahīṣyati^231 tasya^232
-
-**Line of ed.: 10** sa +eva paścimastrībhāvaḥ^233 pratikāṃkṣitavyaḥ \
-
-**Line of ed.: 11** atha khalu maṃjuśrīḥ kumārabhūto bhagavantam etad avocat \ ahaṃ
-
-**Line of ed.: 12** bhagavan paścime kāle paścime samaye teṣāṃ śrāddhānāṃ kulaputrāṇāṃ
-
-**Line of ed.: 13** kuladuhitÒĒṇāṃ ca tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya
-
-## Page: 16
-**Line of ed.: 1** nāmadheyaṃ śrāvayiṣyāmi^234 +antaśaḥ^235 svapnāntaram api^236 buddhanāmakaṃ
-
-**Line of ed.: 2** karṇapuṭeṣūpasaṃhariṣyāmi^237 \ ya idaṃ sūtraratnaṃ^238 dhārayiṣyanti vācayiṣyanti
-
-**Line of ed.: 3** deśayiṣyanti paryavāpsyanti^239 parebhyo vistareṇa saṃprakāśayiṣyanti
-
-**Line of ed.: 4** likhiṣyanti likhāpayiṣyanti^240 pustakagataṃ vā kr̥tvā
-
-**Line of ed.: 5** satkariṣyanti^241 nānāpuṣpadhūpagandhamālyavilepanachatradhvajapatākābhis
-
-**Line of ed.: 6** tais tat paṃcaraṃgikavastraiḥ^242 pariveṣṭya^243 śucau pradeśe sthāpayitavyam \
-
-**Line of ed.: 7** yatraiva +idaṃ sūtrāntaṃ sthāpitaṃ bhavati^244 tatra ^245catvāro mahārājānaḥ
-
-**Line of ed.: 8** saparivārā anyāni cānekāni ^246devakoṭiniyutaśatasahasrāṇi
-
-**Line of ed.: 9** +upasaṃkramiṣyanti^247 tatredaṃ sūtraṃ pracariṣyati^248 \ te ca bhagavan
-
-**Line of ed.: 10** +idaṃ sūtraratnaṃ prakāśayiṣyanti^249 \ tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya
-
-**Line of ed.: 11** tathāgatasya pūrvapraṇidhānaviśeṣavistaravibhāgaṃ^250 ca tasya
-
-## Page: 17
-**Line of ed.: 1** tathāgatasya nāmadheyaṃ dhārayiṣyanti teṣāṃ nākālamaraṇaṃ^251 bhaviṣyati
-
-**Line of ed.: 2** na teṣāṃ kenacic chakyam ojo ՚pahartum^252 \ hr̥taṃ vaujaḥ punar api
-
-**Line of ed.: 3** pratisaṃharati^253 \ bhagavān āha \ evam etan maṃjuśrīḥ evam etat tadyathā vadasi \
-
-**Line of ed.: 4** yaś ca maṃjuśrīḥ śrāddhaḥ kulaputro vā kuladuhitā vā tasya tathāgatasya
-
-**Line of ed.: 5** pūjāṃ kartukāmas^254 tena tasya tathāgatasya pratimā kārāpayitavyā^255
-
-**Line of ed.: 6** saptarātrindivam^256 āryāṣṭāṃgamārgasamanvāgatenopavāsam upavasitavyam^257 \
-
-**Line of ed.: 7** śucinā śucim āhāraṃ kr̥tvā^258 śucau pradeśe
-
-**Line of ed.: 8** [nānāpuṣpāṇi saṃstārya]^259] nānāgandhapradhūpite^260 nānāvastrachatradhvajapatākāsamalaṅkr̥te^261 tasmin^262 pr̥thivīpradeśe susnātagātreṇa
-
-**Line of ed.: 9** śucivimalavasanadhāriṇā nirmalacittenākaluṣacittena^263 +avyāpādacittena^264
-
-**Line of ed.: 10** sarvasattveṣu^265 maitracittena [+upekṣācittena]^266] sarvasattvānām
-
-## Page: 18
-**Line of ed.: 1** antike^267 samacittena bhavitavyam^268 \ nānātūryasaṃgītipravāditena^269
-
-**Line of ed.: 2** sā^270 tathāgatapratimā pradakṣiṇīkartavyā^271 \ tasya tathāgatasya pūrvapraṇidhānāni
-
-**Line of ed.: 3** manasikartavyāni \ idaṃ sūtraṃ pravartayitavyam^272 \ yaṃ cetayati^273
-
-**Line of ed.: 4** yaṃ prārthayati taṃ^274 sarvābhi[prāyam] paripūrayati yadi [dīrgham āyuḥ
-
-**Line of ed.: 5** kāmayate]^275] dīrghāyuṣko bhavati yadi bhogaṃ^276 prārthayate^277 bhogasamr̥ddho
-
-**Line of ed.: 6** bhavati yady aiśvaryam abhiprārthayate tad^278 alpakr̥cchreṇa prāpnoti^279
-
-**Line of ed.: 7** yadi putrābhilāṣī^280 bhavati putraṃ pratilabhate^281 \ ya iha pāpakaṃ
-
-**Line of ed.: 8** svapnaṃ paśyanti yatra vāya[saḥ]^282 sthito bhavati durnimittaṃ vā^283
-
-**Line of ed.: 9** yatrāmaṅgalaśataṃ vā sthitaṃ bhavati^284 tais tasya^285 bhagavato bhaiṣajyaguruvaidūryaprabhasya
-
-**Line of ed.: 10** tathāgatasya pūjā^286 kartavyā \ sarvaduḥsvapnadurnimittāmāṅgalyāś^287
-
-## Page: 19
-**Line of ed.: 1** ca bhāvāḥ praśamiṣyanti \ yeṣām agnyudaka-^288viṣaśastraprapāta-^289caṇḍahastisiṃha-^290vyāghra+r̥kṣatarakṣu-^291dvīpikāśīviṣa-^292vr̥ścikaśatapadadaṃśamaśakādibhayaṃ
-
-**Line of ed.: 2** bhavati tais tasya^293 tathāgatasya pūjā
-
-**Line of ed.: 3** kartavyā \ te sarvabhayebhyaḥ parimokṣyante \ yeṣāṃ^294 corabhayaṃ taskarabhayaṃ^295
-
-**Line of ed.: 4** tais tasya^296 tathāgatasya pūjā kartavyā^297 \
-
-**Line of ed.: 5** punar aparaṃ maṃjuśrīḥ ye^298 śrāddhāḥ kulaputrā vā kuladuhitaro vā
-
-**Line of ed.: 6** ye^299 yāvajjīvaṃ triśaraṇam upagr̥hṇanti^300 +ananyadevatāś ca bhavanti^301
-
-**Line of ed.: 7** ye paṃca śikṣāpadāni^302 dhārayanti ye cabodhi-^303bsattvasaṃvaraṃ caturvaraśikṣāpadaśataṃ^304
-
-**Line of ed.: 8** dhārayanti ye punar api niṣkrāntagr̥havāsā bhikṣavaḥ
-
-**Line of ed.: 9** paṃcādhike^305 dve śikṣāpadaśate dhārayanti^306 yā bhikṣuṇyaḥ paṃcaśataśikṣāpadāni
-
-**Line of ed.: 10** dhārayanti ye ca yathāparigr̥hītāc chikṣāsaṃvarād anyatarāc
-
-## Page: 20
-**Line of ed.: 1** chikṣāpadād bhraṣṭā^307 bhavanti sace te durgatibhayabhītās^308 tasya
-
-**Line of ed.: 2** bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyaṃ dhārayeyur na
-
-**Line of ed.: 3** bhūyas teṣām^309 [strī]apāyagamanaduḥkhaṃ^310 pratikāṃkṣitavyam \ yaś ca mātr̥grāmaḥ
-
-**Line of ed.: 4** prasavanakāle tīvrāṃ duḥkhāṃ kharāṃ kaṭukāṃ vedanāṃ vedayati yā^311
-
-**Line of ed.: 5** tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyam anusmaret^312
-
-**Line of ed.: 6** pūjāṃ ca kuryāt sā sukhaṃ^313 ca prasūyate sarvāṅgaparipūrṇaṃ^314
-
-**Line of ed.: 7** putraṃ janayiṣyati \ abhirūpaḥ prāsādiko darśanīyas tīkṣṇendriyo
-
-**Line of ed.: 8** buddhimān sārogyasvalpābādho^315 bhaviṣyati na ca śakyate
-
-**Line of ed.: 9** +amanuṣyais tasyaujo ՚pahartum^316 \
-
-**Line of ed.: 10** atha khalu bhagavān āyuṣmantam ānandam āmantrayate^317 sma \
-
-**Line of ed.: 11** śraddadhāsi^318 tvam ānanda pattīyiṣyasi^319 yad ahaṃ tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya
-
-## Page: 21
-**Line of ed.: 1** tathāgatasyārhataḥ samyaksaṃbuddhasya guṇān varṇayiṣyāmi^320 \
-
-**Line of ed.: 2** athavā te kāṅkṣā^321 vā vimatir vā vicikitsā
-
-**Line of ed.: 3** vātra gaṃbhīre buddhagocare \ athāyuṣmān ānando^322 bhagavantam etad avocat \
-
-**Line of ed.: 4** na me [bhadanta bhagavan]^323 atra^324 kāṅkṣā vā vimatir vā vicikitsā
-
-**Line of ed.: 5** vā tathāgatabhāṣiteṣu sūtrānteṣu^325 \ tat kasya hetoḥ \ nāsti
-
-**Line of ed.: 6** tathāgatānām apariśuddhakāyavāgmanaḥsamudācāratā^326 \ imau^327 bhagavañ
-
-**Line of ed.: 7** candrasūryāv evaṃ mahārddhikāv evaṃ^328 mahānubhāvau pr̥thivyāṃ prapatetā[m]^329
-
-**Line of ed.: 8** sa^330 sumerur vā parvatarājaḥ sthānā[t] +calen^331 na tu buddhānāṃ
-
-**Line of ed.: 9** vacanam anyathā bhavet^332 \ kiṃ tu bhadanta bhagavan santi sattvāḥ
-
-**Line of ed.: 10** śraddhendriyavikalā idaṃ^333 buddhagocaraṃ śrutvā +evaṃ vakṣyanti^334 \
-
-**Line of ed.: 11** katham etan^335 nāmadheyasmaraṇa-^336mātreṇa tasya tathāgatasya tāvanto^337
-
-## Page: 22
-**Line of ed.: 1** guṇānuśaṃsā bhavanti^338 \ te na śraddadhati^339 na pattīyanti pratikṣipanti^340 \
-
-**Line of ed.: 2** teṣāṃ dīrgharātram anarthāya na hitāya na sukhāya^341 vinipātāya
-
-**Line of ed.: 3** bhaviṣyati \ bhagavān āha \ asthānam ānandānavakāśo yena^342
-
-**Line of ed.: 4** tasya tathāgatasya nāmadheyaṃ śrutaṃ^343 tasya sattvasya durgatyapāyagamanaṃ^344
-
-**Line of ed.: 5** bhaven nedaṃ sthānaṃ vidyate duḥśraddhānīyaṃ^345 cānanda buddhānāṃ buddhagocaram \
-
-**Line of ed.: 6** yat tvam ānanda śraddadhāsi^346 pattīyasi tathāgatasyaiṣo
-
-**Line of ed.: 7** ՚nubhāvo draṣṭavyaḥ \ abhūmir atra^347 sarvaśrāvakapratyekabuddhānāṃ sthāpayitvaika
-
-**Line of ed.: 8** jāti[prati]baddhān^348 bodhisattvān mahāsattvā[n iti] \ durlabha
-
-**Line of ed.: 9** +ānanda^349 manuṣyapratilābho^350 durlabhaṃ triratne^351 [śraddhāgauravaṃ^352
-
-**Line of ed.: 10** su]durlabham^353 [tathāgatasya nāmadheyaśravaṇam]^354] \ tasya [bhagavataḥ] tathāgatasya
-
-## Page: 23
-**Line of ed.: 1** [bhaiṣajyaguruvaidūryaprabhasyānanda]^355] bodhisattvacaryām apramāṇām
-
-**Line of ed.: 2** upāyakauśalyam apy apramāṇam [apramāṇaṃ cāsya] praṇidhāna[viśeṣa]vistaram^356 \
-
-**Line of ed.: 3** ākāṅkṣamāṇo ՚haṃ tasya tathāgatasya^357 kalpaṃ vā kalpāvaśeṣaṃ^358
-
-**Line of ed.: 4** vā bodhisattvacārikāyā vistaravibhaṅgaṃ nirdiśeyam^359 \
-
-**Line of ed.: 5** kṣīyetānanda kalpaṃ na tv eva [śakyam]^360] tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya
-
-**Line of ed.: 6** tathāgatasya pūrvapraṇidhānaviśeṣavistarā[nta]m adhigantum^361 \
-
-**Line of ed.: 7** tena khalu^362 punaḥ samayena tasyām eva parṣadi^363 trāṇamukto nāma
-
-**Line of ed.: 8** bodhisattvo mahāsattvaḥ sannipatito ՚bhūt \ sanniṣaṇṇaḥ^364 +utthāyāsanād
-
-## Page: 24
-**Line of ed.: 1** ekāṃsam uttarāsaṅgaṃ^365 kr̥tvā^366 dakṣiṇaṃ jānumaṇḍalaṃ pr̥thivyāṃ pratiṣṭhāpya
-
-**Line of ed.: 2** yena bhagavān tenāñjaliṃ praṇamya bhagavantam etad avocat \ bhaviṣyanti
-
-**Line of ed.: 3** [bhadanta]^367] bhagavan sattvāḥ paścime kāle paścime samaye nānāvyādhiparipīḍitā
-
-**Line of ed.: 4** dīrghavyādhinā^368 [kṣīṇagātrāḥ] kṣuttarṣābhyāṃ^369
-
-**Line of ed.: 5** śuṣkakaṇṭha++oṣṭhā maraṇābhimukhā rorudyamānebhir mitrajñātisalohitaiḥ^370
-
-**Line of ed.: 6** parivāritā andhakārāṃ diśaṃ paśyanto^371 yamapuruṣair ākarṣyamāṇāś ca^372 \
-
-**Line of ed.: 7** tasya kalevare^373 maṃcaśayite^374 vijñānaṃ yamasya dharmarājasyāgratām upanīyate \
-
-**Line of ed.: 8** yac ca tasya sattvasya^375 ^376sahajānubaddham eva^377 yat kiṃcit
-
-**Line of ed.: 9** tena puruṣeṇa kuśalam akuśalaṃ^378 vā kr̥taṃ bhavati tat sarvaṃ
-
-**Line of ed.: 10** sulikhitaṃ kr̥tvā yamasya dharmarājasyopa[nā]myate^379 \ tadā^380 yamo ՚pi
-
-**Line of ed.: 11** dharmarājas taṃ pr̥cchati gaṇayati^381 yathākr̥taṃ^382 cāsya kuśalam akuśalaṃ
-
-**Line of ed.: 12** vā tathājñām ājñāpayati \ tatra ye te mitrajñātisalohitās
-
-## Page: 25
-**Line of ed.: 1** tasyāturasyārthāya taṃ bhagava[ntam] bhaiṣajyaguruvaidūryaprabhaṃ tathāgataṃ
-
-**Line of ed.: 2** śaraṇaṃ gaccheyus tasya [ca] tathāgatasya pūjāṃ kuryuḥ \ ^383sthānam etad
-
-**Line of ed.: 3** vidyate ya[t] tasya tadvijñānaṃ punar api pratinivarteta svapnāntaragata
-
-**Line of ed.: 4** ivātmānaṃ saṃjānīte^384 \ yadi vā saptame divase yadi vā [+ekaviṃśatime]
-
-**Line of ed.: 5** divase yadi vā pañcatriṃśatime^385 divase yadi vaikonapañcāśatime^386
-
-**Line of ed.: 6** divase tasya vijñānaṃ punar api nivarteta^387 smr̥tim upalabheta \
-
-**Line of ed.: 7** tasya^388 kuśalam akuśalaṃ vā karmavipākaṃ^389 svayam eva pratyakṣaṃ^390
-
-**Line of ed.: 8** bhavati \ jñātvā sa jīvitahetau^391 [na kadā]pi pāpam akuśalaṃ
-
-**Line of ed.: 9** karma kariṣyati^392 \ tasmāc chrāddhena kulaputreṇa vā kuladuhi[trā]
-
-**Line of ed.: 10** vā tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya pūjā kartavyā^393 \
-
-**Line of ed.: 11** athāyuṣmān ānandas trāṇamuktaṃ^394 nāma bodhisattvam etad avocat^395 \
-
-**Line of ed.: 12** kathaṃ kulapu[tra] tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya pūjā kartavyā \
-
-## Page: 26
-**Line of ed.: 1** trāṇamukto bodhisattva āha \ ye bhadantānanda^396 mahato^397
-
-**Line of ed.: 2** vyādhitaḥ^398 parimocitukāmās tais tasyāturasyārthāya sapta divasāny āryāṣṭāṅgasamanvāgatam
-
-**Line of ed.: 3** upavāsa[m u]pavasitavyaṃ^399 bhikṣusaṃghasya cāhārapānaiḥ
-
-**Line of ed.: 4** sarvopakaraṇai[ḥ yathā]śakti^400 pūjopasthānaṃ kartavyam \ bhagavato^401 bhaiṣajyaguruvaidūryaprabhasya
-
-**Line of ed.: 5** tathāgatasya nāmadheyaṃ triṣkr̥tvā rātryāṃ triṣkr̥tvā
-
-**Line of ed.: 6** divase manasikartavyam^402 \ navacatvāriṃśad-^403vāre +idaṃ sūtram uccārayitavyam \
-
-**Line of ed.: 7** ekonapañcāśad^404 dīpāḥ prajvālayitavyāḥ^405 \ sapta pratimāḥ
-
-**Line of ed.: 8** kartavyāḥ \ ekaikayā pratimayā sapta sapta dīpāḥ^406 prajvālayitavyāḥ^407 \
-
-**Line of ed.: 9** ekaiko^408 dīpaḥ śakaṭacakrapramāṇaḥ kartavyaḥ \ yady ekonacatvāriṃśatime^409
-
-**Line of ed.: 10** divasa āloko na kṣīyate veditavyaṃ sarvasaṃpad iti^410 \
-
-**Line of ed.: 11** pañcaraṅgikāś ca patākā ekonapañcāśa[dadhikāḥ]^411 kartavyāḥ \
-
-## Page: 27
-**Line of ed.: 1** punar aparaṃ bhadantānanda yeṣāṃ rājñāṃ kṣatriyāṇāṃ^412 mūrdhābhiṣiktānām
-
-**Line of ed.: 2** upadravā vopasargā vā ye^413 pratyupasthitā bhaveyur vyādhipīḍā^414
-
-**Line of ed.: 3** vā svacakrapīḍā vā [pa]racakrapīḍā^415 vā nakṣatrapīḍā vā
-
-**Line of ed.: 4** candragrahasūryagrahapīḍā vā [akālavātavr̥ṣṭipīḍā vā +avagrahapīḍā^416
-
-**Line of ed.: 5** vā samutthitā amāṅgalyā vā saṃkrāmakavyādhir vā vipad vā
-
-**Line of ed.: 6** samupasthitā tena rājñā] kṣatriyeṇa mūrdhābhiṣiktena sarvasa[ttveṣu]
-
-**Line of ed.: 7** maitracittena bhavitavyaṃ baṃdhanagatāś ca sattvā mocayitavyāḥ \ tasya
-
-**Line of ed.: 8** ca bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya yathāpūrvoktapūjā
-
-**Line of ed.: 9** karaṇīyā^417 \ tadā tasya rājñaḥ kṣatriyasya mūrdhābhiṣiktasya
-
-**Line of ed.: 10** +etena kuśalamūlena ca^418 tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya
-
-**Line of ed.: 11** tathāgatasya pūrvapraṇidhānaviśeṣavistareṇa^419 tatra viṣaye kṣemaṃ bhaviṣyati
-
-## Page: 28
-**Line of ed.: 1** subhikṣaṃ kālena vātavr̥ṣṭiśasyasampado bhaviṣyanti^420 sarve ca
-
-**Line of ed.: 2** viṣayanivāsinaḥ sattvā^421 arogā sukhitāḥ prāmodya-^422bahulāḥ \ na
-
-**Line of ed.: 3** ca tatra viṣaye duṣṭayakṣarākṣasabhūtapiśācā^423 sattvānāṃ viheṭhayanti^424 \
-
-**Line of ed.: 4** sarvadurnimittānica na paśyanti^425 \ tasya ca rājñaḥ kṣatriyasya^426
-
-**Line of ed.: 5** mūrdhābhiṣiktasya +āyurvarṇabalārogyā-^427iśvaryābhivr̥ddhir bhaviṣyati \ athāyuṣmān
-
-**Line of ed.: 6** ānandas trāṇamuktaṃ bodhisattvam etad avocat^428 \ kathaṃ kulaputra
-
-**Line of ed.: 7** parikṣīṇāyuḥ punar evābhivivardhate^429 \ trāṇamukto bodhisattva
-
-**Line of ed.: 8** āha \ nanu tvayā^430 bhadantānanda tathāgatasyāntikāc chrutam \
-
-**Line of ed.: 9** santi +akālamaraṇāni^431 \ teṣāṃ pratikṣepeṇa maṃtrauṣadhiprayogā^432
-
-**Line of ed.: 10** upadiṣṭāḥ \ santi sattvā vyādhitāḥ \ na ca guruko^433 vyādhiḥ \
-
-**Line of ed.: 11** bhaiṣajyopasthāpakavirahitā^434 yadi vā vaidyāḥ [bhaiṣajyam]^435] kurvanti^436 +idaṃ
-
-## Page: 29
-**Line of ed.: 1** prathamam akālamaraṇam \ dvitīyam akālamaraṇaṃ yasya rājadaṇḍena
-
-**Line of ed.: 2** kālakriyā^437 \ [tr̥tī]yam akālamaraṇaṃ ya atīva pramattāḥ pramādavihāriṇas
-
-**Line of ed.: 3** teṣāṃ manuṣyā^438 ojo ՚paharanti \ caturtham akālamaraṇaṃ ye +agnidāhena
-
-**Line of ed.: 4** kālaṃ kurvanti \ paṃcamaṃ cākālamaraṇaṃ ye ca +udakena
-
-**Line of ed.: 5** mriyante^439 \ ṣaṣṭham akālamaraṇaṃ ye [siṃha]vyāghravyāḍacaṇḍamr̥gamadhyagatā
-
-**Line of ed.: 6** vāsaṃ kalpayanti ca mriyante^440 \ saptamam akālamaraṇaṃ ye giritaṭāt^441
-
-**Line of ed.: 7** prapatanti \ aṣṭamam akālamaraṇaṃ ye viṣakākhordavetālānuprayogeṇa^442
-
-**Line of ed.: 8** mriyante^443 \ navamam akālamaraṇaṃ ye kṣuttr̥ṣopahatāḥ
-
-**Line of ed.: 9** [āhāra]pānam alabhamānāḥ [ārtāḥ]^444 kālaṃ kurvanti \ etāni
-
-**Line of ed.: 10** saṃkṣepato^445 ՚kālamaraṇāni tathāgatena nirdiṣṭāni \ anyāni
-
-**Line of ed.: 11** cāprameyāṇy akālamaraṇāni^446 \
-
-**Line of ed.: 12** atha khalu^447 tatra parṣadi^448 dvādaśa mahāyakṣasenāpatayaḥ sannipatitā
-
-**Line of ed.: 13** abhūvan yaduta kiṃbhīro^449 nāma^450 mahāyakṣasenāpatir vajraś^451 ca
-
-## Page: 30
-**Line of ed.: 1** nāma^452 mahāyakṣasenāpatir mekhilo^453 nāma^452 [mahā]yakṣasenāpatir
-
-**Line of ed.: 2** antilo^454 nāma mahāyakṣasenāpatir anilo^455 nāma mahāyakṣasenāpatiḥ
-
-**Line of ed.: 3** saṇṭhilo^456 nāma^457 mahāyakṣasenāpatir indalo^458 nāma^452
-
-**Line of ed.: 4** mahāyakṣasenāpatiḥ pāyilo^459 nāma^452 mahāyakṣasenāpatir mahālo^460
-
-**Line of ed.: 5** nāma mahāyakṣasenāpatiś cidālo^461 nāma mahāyakṣasenāpatiś caundhulo^462
-
-**Line of ed.: 6** nāma^452 mahāyakṣasenāpatir^463 vikalo nāma^464 [mahāyakṣasenāpatiḥ] \
-
-**Line of ed.: 7** ete dvādaśa mahāyakṣasenāpataya ekaikānucaraparivāritā^465 ekakaṇṭhena^466
-
-**Line of ed.: 8** bhagavantam evam āhuḥ \ śrutam asmābhiś ca^467 bhagavatā buddhānubhāvena
-
-**Line of ed.: 9** tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya nāmadheyam \ na
-
-**Line of ed.: 10** bhūyas asmākaṃ durgatibhayam \ te^468 vayaṃ sahitā samagrā yāvajjīvaṃ buddhaṃ
-
-## Page: 31
-**Line of ed.: 1** śaraṇaṃ gacchāmo dharmaṃ śaraṇaṃ gacchāmaḥ saṅghaṃ śaraṇaṃ gacchāmaḥ
-
-**Line of ed.: 2** sarvasattvānām arthāya hitāya sukhāya +autsukyaṃ kariṣyāmo^469 yo^470
-
-**Line of ed.: 3** viśeṣeṇa grāme vā nagare vā janapade vā^471 +araṇyāyatane vā +idaṃ sūtraṃ
-
-**Line of ed.: 4** pracārayiṣyati yo vā tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya nāmadheyaṃ
-
-**Line of ed.: 5** dhārayiṣyati [pūjopa]sthānaṃ kariṣyati tāvat taṃ bhagavan
-
-**Line of ed.: 6** sattvaṃ rakṣiṣyāmaḥ^472 [pari]pālayiṣyāmaḥ^473 sarvāmāṅgalyāc ca parimocayiṣyāmaḥ^474
-
-**Line of ed.: 7** sarveṣām āśāṃ^475 paripūrayiṣyāmaḥ \ atha khalu bhagavān teṣāṃ
-
-**Line of ed.: 8** yakṣasenāpatīnāṃ sādhukāram adāt \ sādhu sādhu mahāyakṣasenāpatayaḥ \
-
-**Line of ed.: 9** yad yūyaṃ tasya bhagavato bhaiṣajyaguruvaidūryaprabhasya tathāgatasya
-
-**Line of ed.: 10** kr̥tajñatām anusmaramāṇānāṃ sarvasattvānāṃ hitāya prati[pannāḥ] \
-
-**Line of ed.: 11** athāyuṣmān ānando^476 bhagavantam etad avocat^477 \ ko
-
-**Line of ed.: 12** nāmāyaṃ bhagavan dharmaparyāyaḥ kathaṃ cainaṃ dhārayāmi \ bhagavān āha \
-
-**Line of ed.: 13** tena hy ānanda dharmaparyāyam idaṃ bhaiṣajyaguruvaidūryaprabhasya tathāgatasya pūrvapraṇidhānaviśeṣavistaram
-
-## Page: 32
-**Line of ed.: 1** iti \ dhāraya^478 dvādaśānāṃ mahāyakṣasenāpatīnām
-
-**Line of ed.: 2** [praṇidhānam i]ti^479 nāma dhāraya \ idam avocad bhagavān \ āttamanā
-
-**Line of ed.: 3** maṃjuśrīḥ kumārabhūta āyuṣmāñ cānandas trāṇamukto bodhisattvas te ca
-
-**Line of ed.: 4** bodhisattvās te ca mahāśrāvakās te ca rājā[mātya]brāhmaṇagr̥hapatayaḥ
-
-**Line of ed.: 5** [sarvāvatī parṣat sadevamānuṣāsuragandha]rvaś^480 ca loko bhagavato bhāṣitam
-
-**Line of ed.: 6** abhyanandan \\ āryabhaiṣajyagurur nāma mahāyānasūtraṃ samāptam \\
-
-**Line of ed.: 7** deyo ՚yaṃ^481 mahāśrāddhopāsakabhasantra ena tathā sārdhaṃ ca mamtoṭy ena sārdhaṃ magalaśūreṇa
-
-**Line of ed.: 8** tathā sārdham āyaṃ devendrabhūtena pitunā ca kosy ena sārdhaṃ mātā...ry ena \
-
-**Line of ed.: 9** deyadharma ayaṃ mahāśrāddhopāsaka śrīdeva sāhi surendravikramādityanandena tathā
-
-**Line of ed.: 10** śamidevitrailokadevibhaṭṭārikayā tathā sārdhaṃ vihaly ena \ <Colophon of Ms. B.>;
-
-**Line of ed.: 11** ... tathā sārdhaṃ mātāpitrau paramaduṣkarakatrau tathā sādha sarvasattvaiḥ sarvaprāṇibhir
-
-**Line of ed.: 12** yad atra puṇyāṃ tad bhavatu +antarajñānaṃ cāpnuyāt tathā sārdhaṃ ṣuṣkiṭīkaṭīśiriena
-
-**Line of ed.: 13** sārdha cālāṣukhena sārdhaṃ bhugavariyenaina sārdhaṃ koily ena tathā sārdhaṃ māthary ena
-
-**Line of ed.: 14** tathā sārdham anviśvarena tathā sārdhaṃ diśy ena. <Colophon of Ms. C.>;
+tathā sārdham anviśvarena tathā sārdhaṃ diśy ena.
