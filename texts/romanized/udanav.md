@@ -800,7 +800,7 @@ santaḥ svargaparāyaṇāḥ || 27
 
 || priyavargaḥ 5 || ||
 
-## 6\. śīlavarga
+## 6\. Śīlavarga
 
 śīlaṃ rakṣeta medhāvī  
 prārthaya(ṃ) vai sukhatrayam |  
@@ -1161,9 +1161,9 @@ svāni karmāṇi naya[n]ti durgatim || 19
 
 || karmavargaḥ 9 || ||
 
-## 10\. śraddhavarga
+## 10\. Śraddhavarga
 
-sraddhātha hrīśīlam1athāpi dānaṃ  
+sraddhātha hrīśīlam athāpi dānaṃ  
 dharmā ime satpuruṣapraśastā[ḥ] |  
 etaṃ hi mārgaṃ d[ivyaṃ va]da[n]ti  
 etenāsau gacchati devalokam || 1
@@ -1256,7 +1256,7 @@ anityakāmaṭṛṣṇā ca
 śīlaṃ sucaritaṃ vāca=  
 =karmaśraddhā ca te daśaḥ || ||
 
-## 11\. śramaṇavarga
+## 11\. Śramaṇavarga
 
 chindhi srotaḥ parākramya  
 kāmāṃ praṇuda sarvaśaḥ |  
@@ -2519,7 +2519,7 @@ prāsādam āruhya samantacakṣuḥ |
 
 || tathāgatavarga 21 || ||
 
-## 22\. Srutavarga
+## 22\. Śrutavarga
 
 sādhu śrutaṃ sucaritaṃ  
 sādhu cāpy aniketatā |  
@@ -4622,7 +4622,7 @@ vai svavālaṃ camari yathā |
 bhūteṣu ca dayāpannaḥ  
 sukhān na parihīyate || 40
 
-etaṃ1 nāgasya nāgena  
+etaṃ nāgasya nāgena  
 tv īṣādantasya hastinaḥ |  
 sameti cittaṃ cittena  
 yad eko ramate vane || 41

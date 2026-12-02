@@ -20,7 +20,7 @@ oṃ namo ratnatrayāya
 
 evaṃ mayā śrutam | ekasmin samaye bhagavān śrāvastyāṃ viharati sma | jetavane anāthapiṇḍadasya-ārāme | atha-āyuṣmān ānandaḥ pūrvāhṇe nivāsya pātra-cīvaram ādāya śrāvastīṃ mahā-nagarīṃ piṇḍāya prāvikṣat | atha-āyuṣmān ānandaḥ śrāvastīṃ piṇḍāya caritvā kṛta-bhakta-kṛtyo yenānyatamam udapānaṃ tena-upasaṃkrāntaḥ | tena khalu samayena tasminn udapāne prakṛtir nāma mātaṅga-dārikā udakam uddharate sma | atha-āyuṣmān ānandaḥ prakṛtiṃ mātaṅga-dārikām etad avocat | dehi me bhagini pānīyaṃ pāsyāmi | evaṃ kite prakṛtir mātaṅga-dārikāyuṣmantam ānandam idam avocat | mātaṅga-dārikāham asmi bhadantānanda | na-ahaṃ te bhagini kulaṃ vā jātiṃ vā pṛcchāmi |
 
-api tu sacette parityaktaṃ pānīyaṃ dehi pāsyāmi | atha prakṛtir mātaṅga-dārikāyuṣmantam ānandāya pānīyam adāt | atha-āyuṣmān ānandaḥ pānīyaṃ pītvā prakrāntaḥ | atha prakṛtir mātaṅga-dārikāyuṣmanta ānandsya śarīre mukhe svare sādhu ca suṣṭhu ca nimittam udgṛhītvā yoniśo manasikāreṇāviṣṭā saṃrāgacittam utpādayati (1) sma | āryo me ānandaḥ svāmī ayād iti | mātā ca me mahā-vidyādharī sā śakṣyaty āryam ānandam ānayitum |
+api tu sacette parityaktaṃ pānīyaṃ dehi pāsyāmi | atha prakṛtir mātaṅga-dārikāyuṣmantam ānandāya pānīyam adāt | atha-āyuṣmān ānandaḥ pānīyaṃ pītvā prakrāntaḥ | atha prakṛtir mātaṅga-dārikāyuṣmanta ānandsya śarīre mukhe svare sādhu ca suṣṭhu ca nimittam udgṛhītvā yoniśo manasikāreṇāviṣṭā saṃrāgacittam utpādayati sma | āryo me ānandaḥ svāmī ayād iti | mātā ca me mahā-vidyādharī sā śakṣyaty āryam ānandam ānayitum |
 
 ### 2
 
@@ -56,7 +56,7 @@ atha prakṛtir mātaṅga-dārikā tasyā eva rātryā atyayāt śiraḥ-snāt�
 
 dadarśāyuṣmānānandaḥ prakṛtiṃ mātaṅga-dārikāṃ | pṛṣṭhataḥ pṛṣṭhataḥ samanubaddhāṃ dṛṣṭvā ca punar jehrīymāṇarūpo apragalbhāyamānarūpo duḥkhī durmanāḥ śīghraṃ śīghraṃ śrāvastyā vinirgamya yena jetavanaṃ tanopasaṃkrāntaḥ | upasaṃkramya bhagavataḥ pādau śirasā vanditvekānte asthād | ekānta-sthita āyuṣmān ānando bhagavantam idam avocat | iyaṃ me bhagavan prakṛtir mātaṅga-dārikā pṛṣṭhataḥ pṛṣṭhataḥ samanubaddhā gacchantam anugacchati, tiṣṭhantam anutiṣṭhati | yad yad eva kulaṃ piṇḍāya praviśāmi tasya tasyaiva dvāre tūṣṇībhūtā tiṣṭhati | trāhi me bhagavan trāhi me sugata | evam ukte bhagavān āyuṣmantam ānandam idam avocat |
 
-mā bher mā bher iti | atha bhagavān prakṛtiṃ mātaṅga-dārikām idam avocat | hiṃ te prakṛte mātaṅga-dārike ānandena bhikṣuṇā | prakṛtir āha | svāminaṃ bhadantam ānandam icchāmi | bhagavān āha | (7) anujñātāsi prakṛte mātāpitṛbhyām ānandāya | anujñātāsmi bhagavann anujñātāsmi sugata | bhagavān āha | tena hi sammukhaṃ mamānujñāpayya tvam |
+mā bher mā bher iti | atha bhagavān prakṛtiṃ mātaṅga-dārikām idam avocat | hiṃ te prakṛte mātaṅga-dārike ānandena bhikṣuṇā | prakṛtir āha | svāminaṃ bhadantam ānandam icchāmi | bhagavān āha | anujñātāsi prakṛte mātāpitṛbhyām ānandāya | anujñātāsmi bhagavann anujñātāsmi sugata | bhagavān āha | tena hi sammukhaṃ mamānujñāpayya tvam |
 
 ### 7
 
@@ -74,7 +74,7 @@ yadā ca bhagavān jñātaḥ prakṛtiṃ bhikṣuṇīṃ hṛṣṭa-cittā�
 
 atha prakṛtir bhikṣuṇī kṛṣṭa-dharmā prāpta-dharmā vidita-dharmā akopya-dharmā paryavasita-dharma-adhigata-artha-lābha-saṃvṛttā tīrṇa-kāṅkṣā-vicikitsā vigata-kathaṃkathā vaiśāradya-prāptā apara-pratyayā ananyaneyā śāstuḥ śāsane anudharma-cāriṇī ājāneyamānā dharmeṣu bhagavataḥ pādayoḥ śirasā nipatya bhagavantam idam avocat | atyayo me bhagavann atyayo me sugata | yathā bālā yathā mūḍhā yathā avyaktā yathā akuśalā duṣprajña-jātīyā yāham ānandaṃ bhikṣuṃ svāmi-vādena samudācarṣaṃ | sa-ahaṃ bhadantātyayamatyayataḥ paśyāmi | atyayam atyayato dṛṣṭvā deśayāmi | atyayam atyayata āviṣkaromi | āyatyāṃ saṃvaram āpadye |
 
-atas tasyā mama bhagavann atyayam atyayato jānātu pratigṛhṇātu anukampām upādāya | bhagavān āha | āyatyāṃ saṃvarāya sthitvā tvaṃ prakṛte atyayam atyayato adhyāgamaḥ | yathā bālā yathā mūḍhā yathā avyaktā yathā akuśalā duṣprajña-jātīya tvam ānandaṃ bhikṣuṃ svāmi-vādena (10) amudācarasi-iti | yataś ca tvaṃ prakṛte atyayaṃ jānāsi atyayaṃ paśyasi āyatyāṃ ca saṃvaram āpadyase, aham api te atyayam atyayato gṛhṇāmi | vṛddhir eva te prakṛte pratikāṅkṣatavyā kuśalānāṃ dharmāṇāṃ na hāniḥ |
+atas tasyā mama bhagavann atyayam atyayato jānātu pratigṛhṇātu anukampām upādāya | bhagavān āha | āyatyāṃ saṃvarāya sthitvā tvaṃ prakṛte atyayam atyayato adhyāgamaḥ | yathā bālā yathā mūḍhā yathā avyaktā yathā akuśalā duṣprajña-jātīya tvam ānandaṃ bhikṣuṃ svāmi-vādena amudācarasi-iti | yataś ca tvaṃ prakṛte atyayaṃ jānāsi atyayaṃ paśyasi āyatyāṃ ca saṃvaram āpadyase, aham api te atyayam atyayato gṛhṇāmi | vṛddhir eva te prakṛte pratikāṅkṣatavyā kuśalānāṃ dharmāṇāṃ na hāniḥ |
 
 ### 10
 
@@ -86,13 +86,13 @@ aśrauṣīd rājā prasenajit kauśalo bhagavatā caṇḍāla-dārikā pravrā
 
 praviśya yena bhagavāṃs tena-upasaṃkrāntaḥ | upasaṃkramya bhagavataḥ pādau śirasā vanditvā ekānte niṣaṇṇaḥ | te api saṃbahulāḥ śrāvasteyakā brāhmaṇa-kṣatirya-gṛhapatayo bhagavataḥ pādau śirasā vanditvā-ekānte niṣaṇṇāḥ | apy aikatyā bhagavatā sārdhaṃ saṃmukhaṃ saṃrañjanīṃ saṃmodinīṃ vividhāṃ kathāṃ vyatisārya-ekānte niṣaṇṇāḥ | apy aikasyā bhagavataḥ purataḥ svakasvakāni mātā-paitṛkāṇi nāma-gotrāṇi anuśrāvya-ekānte niṣaṇṇāḥ | apy aikatya yena bhagavāṃs tena-añjaliṃ praṇamya-ekānte niṣaṇṇāḥ | apy aikatyās tūṣṇīṃ bhūtā ekānte niṣaṇṇāḥ | atha bhagavān rājānaṃ prasenajitaṃ kauśalam ārabhya teṣāṃ ca saṃbahulānāṃ śrāvasteyakānāṃ brāhmaṇa-kṣatriya-gṛhapatīnāṃ cetasā cittam ājñāya prakṛter bhikṣuṇyāḥ pūrvanivāsam ārabhya bhikṣūnām antrayate sma |
 
-icchatha yūyaṃ bhikṣavas tathā-āgatasya sammukhaṃ prakṛter bhikṣuṇyāḥ pūrva-nivāsam ārabhya dharma-kathāṃ śrotum | bhikṣavo bhagavantam āhuḥ | etasya bhagavan kāla etasya sugata samayo yad bhagavān prakṛter bhikṣuṇyāḥ pūrva-nivāsam ārabhya dharma-kathāṃ kathāyet | yad bhagavataḥ (12) śrutvā bhikṣavo dhārayiṣyanti | bhagavān āha | tena hi bhikṣavaḥ śṛṇuta sādhu ca suṣṭhu ca manasi kuruta bhāṣiṣye | evaṃ sādhu bhagavann iti te bhikṣavo bhagavataḥ pratyaśrauṣuḥ | bhagavāṃs tān idam avocat |
+icchatha yūyaṃ bhikṣavas tathā-āgatasya sammukhaṃ prakṛter bhikṣuṇyāḥ pūrva-nivāsam ārabhya dharma-kathāṃ śrotum | bhikṣavo bhagavantam āhuḥ | etasya bhagavan kāla etasya sugata samayo yad bhagavān prakṛter bhikṣuṇyāḥ pūrva-nivāsam ārabhya dharma-kathāṃ kathāyet | yad bhagavataḥ śrutvā bhikṣavo dhārayiṣyanti | bhagavān āha | tena hi bhikṣavaḥ śṛṇuta sādhu ca suṣṭhu ca manasi kuruta bhāṣiṣye | evaṃ sādhu bhagavann iti te bhikṣavo bhagavataḥ pratyaśrauṣuḥ | bhagavāṃs tān idam avocat |
 
 ### 12
 
 bhūta-pūrvaṃ bhikṣavo atīte adhvani gaṅgā-taṭe atimukta-kadalī-pāṭalaka-āmalakī vana-gahana-pradeśe tatra triśaṅkur nāma mātaṅga-rājaḥ prativasati sma | saṃbahulaiś ca mātaṅga-sahasraiḥ sārdhaṃ | sa punar bhikṣavas triśaṅkur mātaṅga-rajaḥ pūrva-janma-adhītān vedān samanusmarati sma sa-aṅga-upāṅgān sarahasyān sanighaṇṭa-kaiṭabhān sa-akṣara-prabhedān itihāsa-pañca-mānanyāni ca śāstrāṇi | padako vaiyākaraṇo lokāyata-yajña-mantre mahā-puruṣa-lakṣaṇe niṣṇāto niṣkāṅkṣo bhāṣyaṃ ca yathārdharmaṃ veda-vrata-padāny anuśrutaṃ ca bhāṣate sma | tasya triśaṅkur mātaṅga-rājasya śārdūakarṇo nāma kumāro abhūd utpannaḥ |
 
-rūpataś ca kulataś ca śīlataś ca guṇataś ca sarva-guṇaiś ca-upeto abhirūpo darśanīyaḥ prāsādikaḥ paramayā śubha-varṇa-puṣkalatayā samanvāgataḥ | atha triśaṅkur mātaṅga-rājaḥ | śārdūlakarṇaṃ kumāraṃ pūrva-janmādhītān vedān adhyāpayati sma | yad uta sa-aṅga-upāṅgān sarahasyān sanighaṇṭa-kaiṭabhān sa-akṣara-prabhedān itihāsa-pañca-mānanyāni ca śāstrāṇi bhāṣyaṃ ca yathā-dharmaṃ veda-vrata-padāni | atha triśaṅkor mātaṅga-rājasya-etad abhavat | ayaṃ mama putraḥ śārdūlakarṇo nāma kumāraḥ | upeto rūpataś ca kulataś ca śīlataś ca guṇataś ca | sarva-guṇa-upeto abhirūpo (13) darśanīyaḥ prāsādikaḥ paramayā ca varṇa-puṣkalatayā samanvāgataḥ |
+rūpataś ca kulataś ca śīlataś ca guṇataś ca sarva-guṇaiś ca-upeto abhirūpo darśanīyaḥ prāsādikaḥ paramayā śubha-varṇa-puṣkalatayā samanvāgataḥ | atha triśaṅkur mātaṅga-rājaḥ | śārdūlakarṇaṃ kumāraṃ pūrva-janmādhītān vedān adhyāpayati sma | yad uta sa-aṅga-upāṅgān sarahasyān sanighaṇṭa-kaiṭabhān sa-akṣara-prabhedān itihāsa-pañca-mānanyāni ca śāstrāṇi bhāṣyaṃ ca yathā-dharmaṃ veda-vrata-padāni | atha triśaṅkor mātaṅga-rājasya-etad abhavat | ayaṃ mama putraḥ śārdūlakarṇo nāma kumāraḥ | upeto rūpataś ca kulataś ca śīlataś ca guṇataś ca | sarva-guṇa-upeto abhirūpo darśanīyaḥ prāsādikaḥ paramayā ca varṇa-puṣkalatayā samanvāgataḥ |
 
 cīrṇa-vrato adhīta-mantro veda-pāragaḥ | samayo ayaṃ yan ny aham asya niveśana-dharmaṃ kariṣye | tat kuto ny avaṃ śārdūlakarṇasya putrasya śīlavatīṃ guṇavatīṃ rūpavatīṃ pratirūpāṃ prajāvatīṃ labheyam iti | checked
 
@@ -100,7 +100,7 @@ cīrṇa-vrato adhīta-mantro veda-pāragaḥ | samayo ayaṃ yan ny aham asya n
 
 tasmin khalu samaye puṣkarasārī nāma brāhmaṇa utkūṭaṃ nāma droṇa-mukhaṃ paribhuṅkte sma | samapta-utsadaṃ sa-tṛṇa-kāṣṭha-udakaṃ dhānya-sahagataṃ rājñā agnidattena brahma-deyaṃ dattam | puṣkarasārī punar brāhmaṇa upetaḥ mātṛtaḥ pitṛtaḥ saṃśuddho gṛhiṇyāmanākṣipto jātivādena gotra-vādena yāvad āsaptamamātāmahapitāmahaṃ | yugapad upādhyāyo adhyāpako mantra-dharas trayāṇāṃ vedānāṃ pāragaḥ sa-aṅga-upāṅgānāṃ sarahasyānāṃ sanighaṇṭa-kaiṭabhānāṃ sa-akṣara-prabhedānām itihāsa-pañca-mānāṃ sadṛśa-vyākartā padako vaiyākaraṇaḥ | lokāyata-yajña-mantra-mahā-puruṣa-lakṣaṇeṣu pāragaḥ | sphītam utkūṭaṃ nāma droṇa-mukhaṃ paribhuṅkte |
 
-puṣkarasāriṇo brāhmaṇasya prakṛtir nāma māṇavikā duhitā bhūtā | upetā rūpataś ca kulataś ca śīlataś ca guṇataś ca | sarva-guṇa-upetā abhirūpā darśanīyā prāsādikā paramayā varṇa-puṣkalatayā samanvāgatā śīlavatī guṇavatī | atha triśaṅkor mātaṅga-rājasya-etad abhavat | asty uttara-pūrveṇa-utkūṭo nāma droṇa-mukhaḥ, tatra puṣkarasāro nāma brāhmaṇaḥ prativasati | upeto mātṛtaḥ pitṛto (14) yāvat tatraivedike pravacane vistareṇa | sa ca-utkūṭaṃ droṇa-mukhaṃ paribhṅkte | sasapta-utsadaṃ satṛṇa-kāṣṭha-udakaṃ dhānya-bhogaiḥ sahagataṃ rājñā agnidattena brahma-deyaṃ dattam |
+puṣkarasāriṇo brāhmaṇasya prakṛtir nāma māṇavikā duhitā bhūtā | upetā rūpataś ca kulataś ca śīlataś ca guṇataś ca | sarva-guṇa-upetā abhirūpā darśanīyā prāsādikā paramayā varṇa-puṣkalatayā samanvāgatā śīlavatī guṇavatī | atha triśaṅkor mātaṅga-rājasya-etad abhavat | asty uttara-pūrveṇa-utkūṭo nāma droṇa-mukhaḥ, tatra puṣkarasāro nāma brāhmaṇaḥ prativasati | upeto mātṛtaḥ pitṛto yāvat tatraivedike pravacane vistareṇa | sa ca-utkūṭaṃ droṇa-mukhaṃ paribhṅkte | sasapta-utsadaṃ satṛṇa-kāṣṭha-udakaṃ dhānya-bhogaiḥ sahagataṃ rājñā agnidattena brahma-deyaṃ dattam |
 
 ### 14
 
@@ -112,7 +112,7 @@ upasaṃkramya brāhmaṇaṃ puṣkarasāriṇam āgamayamāno asthāt | brāhm
 
 adrākṣīt triśaṅkur mātaṅga-rājo brāhmaṇaṃ puṣkarasāriṇaṃ sūryam iva-udayantaṃ tejasā jvalantam iva hutavahaṃ yajñam iva brāhmaṇa-parivṛtaṃ śakram iva deva-gaṇaparivṛtaṃ haimavantam ivauṣadhibhiḥ samudram iva ratnaiś candram iva nakṣatrair vaiśravaṇam iva yakṣa-gaṇair brahmāṇam iva deva-rṣigaṇaiḥ parivṛtaṃ śobhamānaṃ | dūrata evāgacchantaṃ dṛṣṭvā cainaṃ pratyudgamya yathā-dharmaṃ kṛtvedam avocat | ahaṃ bhoḥ puṣkarasārin svāgatam āyāhi | kāryaṃ ca te vakṣyāmi tac chrūyatāṃ | evam ukte brāhmaṇaḥ puṣkarasārī triśaṅkumātaṅga-rājam idam avocat | na hi bhos triśaṅko śakyaṃ brāhmaṇena saha bhoḥ kāraṃ kartuṃ |
 
-ahaṃ bhoḥ puṣkarasārin śaknomi bhoḥ kāraṃ kartuṃ | yacchakyaṃ me kartuṃ bhavati naiva tacchakyaṃ te kartuṃ | api tu catvāro bhoḥ puṣkarasārin puruṣasya kāryasamārambhāḥ pūrva-samārabdhā bhavanti | yad uta ātmārthaṃ vā parārthaṃ vātmīyārthaṃ (16) vā sarva-bhūta-saṃgrahārthaṃ vā | idaṃ ca-atra mahattaraṃ kāryaṃ yat te vyākhyāsyāmi tac chrūyatāṃ | putrāya me śārdūlakarṇāya prakṛtiṃ duhitaram utsṛja bhāryā-arthāya | yāvantaṃ kula-śulkaṃ manyase tāvantaṃ dāsyāmi |
+ahaṃ bhoḥ puṣkarasārin śaknomi bhoḥ kāraṃ kartuṃ | yacchakyaṃ me kartuṃ bhavati naiva tacchakyaṃ te kartuṃ | api tu catvāro bhoḥ puṣkarasārin puruṣasya kāryasamārambhāḥ pūrva-samārabdhā bhavanti | yad uta ātmārthaṃ vā parārthaṃ vātmīyārthaṃ vā sarva-bhūta-saṃgrahārthaṃ vā | idaṃ ca-atra mahattaraṃ kāryaṃ yat te vyākhyāsyāmi tac chrūyatāṃ | putrāya me śārdūlakarṇāya prakṛtiṃ duhitaram utsṛja bhāryā-arthāya | yāvantaṃ kula-śulkaṃ manyase tāvantaṃ dāsyāmi |
 
 ### 16
 
@@ -251,7 +251,7 @@ pūrṇe dvādaśame varṣe punar brāhmaṇatāṃ vrajet || 1 ||
 iti niḥsaraṇaṃ dṛṣṭaṃ brāhmaṇais tu tapasvibhiḥ |  
 kumārgagāmibhir mūḍhair aniḥsaraṇadarśibhiḥ || 2 ||
 
-tad idaṃ brāhmaṇa te bravīmi, saṃjñāmātrakam idaṃ lokasya yad idam ucyate brāhmaṇa iti vā kṣatriya iti vā vaiśya iti vā śūdra ity vā | sarvam idam ekam eveti vijñaya putrāya me śārdūlakarṇāya prakṛtiṃ māṇavikāmanuprayaccha bhāryā-arthāya | yāvantaṃ kula-śulkaṃ manyase tāvantam anupradāsyāmi | idaṃ ca khalu punarvacanaṃ śrutvā triśaṅkor mātaṅga-rājasya brāhmaṇaḥ puṣkarasārī abhiṣaktaḥ kupitaś caṇḍībhūto anāttamanāḥ kopaṃ ca dveṣaṃ ca catpratyayaṃ janayitvā lalāṭe triśikhāṃ bhṛkuṭiṃ kṛtvā kaṇṭhaṃ (22) dhamayitvā akṣiṇī parivartya nakula-piṅgalāṃ dūṣṭim utpādya triśaṅkuṃ mātaṅga-rājam idam avocat |
+tad idaṃ brāhmaṇa te bravīmi, saṃjñāmātrakam idaṃ lokasya yad idam ucyate brāhmaṇa iti vā kṣatriya iti vā vaiśya iti vā śūdra ity vā | sarvam idam ekam eveti vijñaya putrāya me śārdūlakarṇāya prakṛtiṃ māṇavikāmanuprayaccha bhāryā-arthāya | yāvantaṃ kula-śulkaṃ manyase tāvantam anupradāsyāmi | idaṃ ca khalu punarvacanaṃ śrutvā triśaṅkor mātaṅga-rājasya brāhmaṇaḥ puṣkarasārī abhiṣaktaḥ kupitaś caṇḍībhūto anāttamanāḥ kopaṃ ca dveṣaṃ ca catpratyayaṃ janayitvā lalāṭe triśikhāṃ bhṛkuṭiṃ kṛtvā kaṇṭhaṃ dhamayitvā akṣiṇī parivartya nakula-piṅgalāṃ dūṣṭim utpādya triśaṅkuṃ mātaṅga-rājam idam avocat |
 
 ### 22
 
@@ -318,7 +318,7 @@ doṣo hi yaś ca-api bhaved ayukto vakṣyāmi te hy uttarata-uttaraṃ ca || 2
 
 śrutvā tu mattaḥ pratipadya saumya karma-adhipatyaprabhavā manuṣyāḥ || 3 ||
 
-anumānam api te brāhmaṇa yadi pramāṇaṃ, tatra yad bravīṣi brahmā eka iti tasmāt prajā api eka-jātyā eva | vayam apy eka-jātyā bhavāmaḥ | yac ca vravīṣi brahmaṇā-ayaṃ lokaḥ sarva-bhūtāni ca nirmitāni-iti | sa cette brāhmaṇa idaṃ pramāṇaṃ, tad idaṃ te brāhmaṇa ayuktaṃ yad bravīṣi catvāro varṇā brāhmaṇāḥ kṣatriyā vaiśyā śūdrāś ceti | api tu brāhmaṇa mithyā mama vaco bhavet yadi brāhmaṇa saṃvādena munuṣyajāter nānā-karaṇaṃ prajñāyate | yad uta śīrṣato vā mukhato vā karṇato vā nāsikāto vā (26) bhrūto vā rūpato vā saṃsthānato vā varṇato vā "kārato vā yonito vā "hārato vā sambhāvato vā nānā-karaṇaṃ prajñāyate |
+anumānam api te brāhmaṇa yadi pramāṇaṃ, tatra yad bravīṣi brahmā eka iti tasmāt prajā api eka-jātyā eva | vayam apy eka-jātyā bhavāmaḥ | yac ca vravīṣi brahmaṇā-ayaṃ lokaḥ sarva-bhūtāni ca nirmitāni-iti | sa cette brāhmaṇa idaṃ pramāṇaṃ, tad idaṃ te brāhmaṇa ayuktaṃ yad bravīṣi catvāro varṇā brāhmaṇāḥ kṣatriyā vaiśyā śūdrāś ceti | api tu brāhmaṇa mithyā mama vaco bhavet yadi brāhmaṇa saṃvādena munuṣyajāter nānā-karaṇaṃ prajñāyate | yad uta śīrṣato vā mukhato vā karṇato vā nāsikāto vā bhrūto vā rūpato vā saṃsthānato vā varṇato vā "kārato vā yonito vā "hārato vā sambhāvato vā nānā-karaṇaṃ prajñāyate |
 
 ### 26
 
@@ -326,13 +326,13 @@ tad yathā-api bhoḥ puṣkarasārin gavāś ca gardabho ṣṭramṛgapakṣya
 
 na ca-evaṃ caturṇāṃ varṇānāṃ nānā-karaṇaṃ prajñāyate | tad yathā brāhmaṇāmīṣāṃ sthalajānāṃ vṛkṣāṇāṃ sāratamālanaktamālakarṇikārassaptaparṇaśirīṣakovidārasyandanacandanaśiṃśapairaṇḍakhadira-ādīnāṃ nānā-karaṇaṃ prajñāyate | yad uta mūlataś ca skandhataś ca tvagbhāgataś ca gulmataś ca sārataś ca patrataś ca puṣpataś ca phalataś ca viśeṣa upalabhyate | na ca-evaṃ caturṇāṃ varṇānāṃ nānā-karaṇaṃ prajñāyate | tad yathā bhoḥ puṣkarasārinn amīṣāṃ kṣīravṛkṣāṇām udumbaraplakṣāśvatthanyagrodhavalgukety evam ādīnāṃ nānā-karaṇaṃ prajñāyate | yad uta mūlataś ca skandhataś ca tvag bhāgataś ca sārataś ca patrataś ca puṣpataś ca phalataś ca nānā-karaṇaṃ prajñāyate |
 
-na tv eva caturṇāṃ varṇānāṃ nānā-karaṇaṃ prajñāyate | tad yathā puṣkarasārinn amīṣām api phalabaiṣajyavṛkṣāṇām āmalakīharītakīvibhītakī pharasaka-ādīnām anyāsām api vividhānām oṣadhīnāṃ grāma-jānāṃ pārvatīyānāṃ tṛṇa-vanaspatīnāṃ nānā-karaṇaṃ prajñāyate | yad uta mūlataś ca skandhataś ca (27) gulmataś ca sārataś ca patrataś ca puṣpataś ca phalataś ca nānā-karaṇaṃ prajñāyate | na tv eva caturṇāṃ varṇānāṃ nānā-karaṇaṃ prajñāyate |
+na tv eva caturṇāṃ varṇānāṃ nānā-karaṇaṃ prajñāyate | tad yathā puṣkarasārinn amīṣām api phalabaiṣajyavṛkṣāṇām āmalakīharītakīvibhītakī pharasaka-ādīnām anyāsām api vividhānām oṣadhīnāṃ grāma-jānāṃ pārvatīyānāṃ tṛṇa-vanaspatīnāṃ nānā-karaṇaṃ prajñāyate | yad uta mūlataś ca skandhataś ca gulmataś ca sārataś ca patrataś ca puṣpataś ca phalataś ca nānā-karaṇaṃ prajñāyate | na tv eva caturṇāṃ varṇānāṃ nānā-karaṇaṃ prajñāyate |
 
 ### 27
 
 tad yathā sthalajānāṃ puṣpa-vṛkṣāṇām atimuktaka-campaka-pāṭalānāṃ sumanā vārṣikādhanaṣkārika-ādīnāṃ nānā-karaṇaṃ prajñāyate | yad uto rūpato api varṇato api gandhato api saṃsthānato api nānā-karaṇaṃ prajñāyate | na tv eva caturṇāṃ varṇānāṃ nānā-karaṇaṃ prajñāyate | tad yathā brāhmaṇām īṣām api jalajānāṃ puṣpāṇāṃ padma-utpala-saugandhika-mṛdu-gandhika-ādīnāṃ nānā-karaṇaṃ prajñāyate | yad uta rūpataś ca gandhataś ca saṃsthānataś ca vaṇataś ca nānā-karaṇaṃ prajñāyate | natveva varṇānāṃ nānā-karaṇaṃ prajñāyate | tad yathā puṣkarasārin amī brāhmaṇā iti kṣatriyā iti vaiśyā iti śūdrā iti | tasmād ekam eva-idaṃ sarvam iti |
 
-apy anyat te pravakṣyāmi brāhmaṇaiḥ kalpitaṃ yath | � |  
+apy anyat te pravakṣyāmi brāhmaṇaiḥ kalpitaṃ yathā |  
 śiraḥ satāraṃ gaganam ākāśam udaraṃ tathā || 3 ||
 
 parvatāś ca-apy ubhāv ūrū pādau ca dharaṇī-talaṃ |  
@@ -372,7 +372,7 @@ ahiṃsakā ye dama saṃyame ratās te brāhmaṇā brahma-puraṃ vrajanti || 
 saha-asthi-māṃsaḥ sanakhaḥ sacarmā duḥkhaṃ sukhaṃ mūtra-purīṣam ekaṃ |  
 pañca-indriyair nāsti yato viśeṣas tasmān na vai varṇa-catuṣka eṣaḥ || 5 ||
 
-tad yathā nāma brāhmaṇa kasya-cit puruṣasya catvāraḥ putrā bhaveyuḥ | sa teṣāṃ nāmāni kuryān nandaka iti vā jīvaka iti vā aśoka iti vā śatāyur iti vā | iṣṭāś ca (30) punar bho etasya puruṣasya putrā bhaveyuḥ | tatra yo nandakaḥ sa nandet | yo jīvakaḥ sa īvet | yo aśokaḥ sa na śocet | yaḥ śatāyuḥ sa varṣaśataṃ jīvet |
+tad yathā nāma brāhmaṇa kasya-cit puruṣasya catvāraḥ putrā bhaveyuḥ | sa teṣāṃ nāmāni kuryān nandaka iti vā jīvaka iti vā aśoka iti vā śatāyur iti vā | iṣṭāś ca punar bho etasya puruṣasya putrā bhaveyuḥ | tatra yo nandakaḥ sa nandet | yo jīvakaḥ sa īvet | yo aśokaḥ sa na śocet | yaḥ śatāyuḥ sa varṣaśataṃ jīvet |
 
 ### 30
 
@@ -402,7 +402,7 @@ parigraho rogaḥ parigraho gaṇḍaḥ parigrahaḥ śalyaḥ | yannu vayaṃ 
 
 atha teṣām eva sattvānām anyatame sattvās tāni dhyānāny asaṃbhāvayanto grāmeṣv avatīrya mantra-padān svādhyāyanti sma | tāṃs te grāma-nivāsina āhuḥ --- na levalam ime sattvā ime adhyāpakāḥ, teṣām adhyāpakā iti loke saṃjñā udapādi | ayaṃ hetur ayaṃ pratyayo brāhmaṇānāṃ loke prādurbhāvāya | athānyatame sattvā viveka-kāla-pratisaṃyuktān karma-antān vividhān artha-pratisaṃyuktān kurvanti sma | teṣāṃ vaiśyā iti saṃjñā udapādi | athānyatame sattvāḥ kṣudreṇa karmaṇā jīvikāṃ kalpayanti sma | teṣāṃ śūdrā iti saṃjñā udapādi | bhūta-pūrvaṃ brāhamṇa anyatamaḥ sattvo vadhūm ādāya ratham āruhyānyatam asminn araṇyapradeśe gataḥ |
 
-tatra ca ratho bhagnaḥ | tasmān mātaṅgama [mā tvaṃ gamaḥ] iti saṃjñā udapādi | kṣetraṃ karṣanti ye teṣāṃ karṣakā iti saṃjñā prvṛttā | bhāṣyeṇa ca parṣadaṃ rañjayati dharmeṇa śīlabratasamācāreṇa samyak, tasya rājā iti saṃjñā abhūt | tato anye sattvā vāṇijyayā jīvikāṃ kalpayanti teṣāṃ vaṇija iti saṃjñā (34) udapādi | tataś ca-anye sattvāḥ pravrajanti sma | pravrajitvā parān jayanti kleśān jayanti-iti teṣāṃ pravrajitā iti loke saṃjñā udapādi |
+tatra ca ratho bhagnaḥ | tasmān mātaṅgama [mā tvaṃ gamaḥ] iti saṃjñā udapādi | kṣetraṃ karṣanti ye teṣāṃ karṣakā iti saṃjñā prvṛttā | bhāṣyeṇa ca parṣadaṃ rañjayati dharmeṇa śīlabratasamācāreṇa samyak, tasya rājā iti saṃjñā abhūt | tato anye sattvā vāṇijyayā jīvikāṃ kalpayanti teṣāṃ vaṇija iti saṃjñā udapādi | tataś ca-anye sattvāḥ pravrajanti sma | pravrajitvā parān jayanti kleśān jayanti-iti teṣāṃ pravrajitā iti loke saṃjñā udapādi |
 
 ### 34
 
@@ -416,13 +416,13 @@ brahmā loke asmin imān vedān vācayati | brahmā devānāṃ parama-tāpasa�
 
 tatra śīlavalkā viṃśatiḥ | araṇemikā viṃśatiḥ | laukākṣāś catvāriṃśat | kauthumānāṃ śataṃ | brahma-samānāṃ śataṃ | mahā-samānāṃ pañca-śatāni | mahā-yāgikānāṃ śataṃ | sa-atyam ugrāṇāṃ śataṃ | samanta-vedānāṃ śataṃ | itīyaṃ brāhmaṇa-chandogānāṃ śākhā | paṃktir ity ekā bhūtvā sa-aśīti sahasradhā bhinnā | anumānam api pramāṇam adhvaryūṇāṃ | ete brāhmaṇā eka-viṃśaty adhvaryavo bhūtvā eka-uttaraśatadhā bhinnāḥ | tad yathā kaṭhāḥ kaṃinā vājasaneyino jātukarṇāḥ proṣṭhapadā ṛṣayaḥ | tatra daśa kaṭhā daśa kaṇimā ekādaśa vājasaneyinaḥ | trayodaśa jātukarnāḥ | ṣoḍaśa proṣṭhapadāḥ | eka catvāriṃśad ṛṣayaḥ |
 
-itīyaṃ brāhmaṇādhvaryūṇāṃ śākhā | eka-viṃśatyadhvaryavo bhūtvā eka-uttaraśatadhā bhinnāḥ | anumānam api brāhmaṇa pramāṇam atharvaṇikānāṃ | ete mantrāḥ sarve te atharvaṇikāḥ | kratur eko bhūtvā dvidhā bhinnaḥ | dvidhā bhūtvā caturdhā bhinnaḥ | caturdhā bhūtvā aṣṭadhā bhinnaḥ | aṣṭadhā bhūtvā [nava]daśadhā bhinnaḥ | itīyaṃ brāhmaṇātharvaṇikānāṃ śākhā | kratur ekaḥ ṣoḍaśa-uttaradvādaśa-śatadhā bhinnaḥ | anumānam api brāhmaṇa pramāṇaṃ pratītya etāni dvādaśa-bhedaśatāni ṣoḍaśabhedāś ca ye brāhmaṇaiḥ paurāṇaiḥ samyag dṛṣṭāḥ | chandasi vā vyākaraṇe vā lokāyate vā (37) padamīmāṃsāyāṃ vā na caiṣāmūhāpohaḥ prajñāyate |
+itīyaṃ brāhmaṇādhvaryūṇāṃ śākhā | eka-viṃśatyadhvaryavo bhūtvā eka-uttaraśatadhā bhinnāḥ | anumānam api brāhmaṇa pramāṇam atharvaṇikānāṃ | ete mantrāḥ sarve te atharvaṇikāḥ | kratur eko bhūtvā dvidhā bhinnaḥ | dvidhā bhūtvā caturdhā bhinnaḥ | caturdhā bhūtvā aṣṭadhā bhinnaḥ | aṣṭadhā bhūtvā [nava]daśadhā bhinnaḥ | itīyaṃ brāhmaṇātharvaṇikānāṃ śākhā | kratur ekaḥ ṣoḍaśa-uttaradvādaśa-śatadhā bhinnaḥ | anumānam api brāhmaṇa pramāṇaṃ pratītya etāni dvādaśa-bhedaśatāni ṣoḍaśabhedāś ca ye brāhmaṇaiḥ paurāṇaiḥ samyag dṛṣṭāḥ | chandasi vā vyākaraṇe vā lokāyate vā padamīmāṃsāyāṃ vā na caiṣāmūhāpohaḥ prajñāyate |
 
 yad uta eka-jātyo nāmeti viditvā bandhur bhavitum arhati | tat te vrāhmaṇa bravīmi saṃjñāmātrakam etal lokasya yad uta brāhmaṇa iti vā kṣatriya iti vā vaiśya iti vā śūdra iti vā | ekam idaṃ sarvam idam ekaṃ | putrāya me śārdūlakarṇāya prakṛtiṃ duhitaram utsṛja bhāryā-arthāya yāvantaṃ kula-śulkaṃ manyase tāvantam anupradāsyāmi |
 
 ### 37
 
-idaṃ punarvacanaṃ śrutvā triśaṅkor mātaṅga-rājasya brāhmaṇaḥ puṣkarasārī tuṣṇīṃbhūto madgubhūtaḥ srastaskandho adhomukho niṣpratibhaḥ pradhyānaparo asthāt | dadarśa triśaṅkur mātaṅga-rājo brāhmaṇaṃ puṣkarasāriṇaṃ tṛṣṇīṃbhūtaṃ madgubhūtaṃ srasta-skandham adhomukhaṃ niṣpratibhaṃ pradhyānaparaṃ sthitaṃ | dṛṣṭvā ca punar idam abravīt | yad api te brāhmaṇa evaṃ syād asadṛśena saha sambandho bhaviṣyati-iti | na punastvayā brāhmaṇa-evaṃ draṣṭavyaṃ | (38) tat kasya hetoḥ | ye pramāṇaśrutiśīlapraññādayo guṇā agyrā lokasya te mama putrasya śārdūlakarṇasya saṃvidyante | yad api te brāhmaṇa evaṃ syāt --- ye vājapiyaṃ yajñaṃ yajanti |
+idaṃ punarvacanaṃ śrutvā triśaṅkor mātaṅga-rājasya brāhmaṇaḥ puṣkarasārī tuṣṇīṃbhūto madgubhūtaḥ srastaskandho adhomukho niṣpratibhaḥ pradhyānaparo asthāt | dadarśa triśaṅkur mātaṅga-rājo brāhmaṇaṃ puṣkarasāriṇaṃ tṛṣṇīṃbhūtaṃ madgubhūtaṃ srasta-skandham adhomukhaṃ niṣpratibhaṃ pradhyānaparaṃ sthitaṃ | dṛṣṭvā ca punar idam abravīt | yad api te brāhmaṇa evaṃ syād asadṛśena saha sambandho bhaviṣyati-iti | na punastvayā brāhmaṇa-evaṃ draṣṭavyaṃ | tat kasya hetoḥ | ye pramāṇaśrutiśīlapraññādayo guṇā agyrā lokasya te mama putrasya śārdūlakarṇasya saṃvidyante | yad api te brāhmaṇa evaṃ syāt --- ye vājapiyaṃ yajñaṃ yajanti |
 
 aśvamedhaṃ puruṣa-medhaṃ śāmyaprāśaṃ nirargaḍaṃ yajñaṃ yajanti, sarve te kāyasya bhedātsugatau svarga-loke deveṣūpapadyanta iti | na punarbrāhmaṇa tvaya-evaṃ draṣṭavyaṃ | tat kasya hetoḥ | vājapeyaṃ brāhmaṇa yajñaṃ yajamānā aśvamedhaṃ puruṣa-medhaṃ śāmyaprāśaṃ nirargaḍaṃ yajñaṃ ca yajamānā bahudhā mantrān pravartayantaḥ prāṇihiṃsāṃ ca pravartayanti | tasmāt te brāhmaṇa bravīmi na hy eṣa mārgaḥ svargāya | ahaṃ te brāhmaṇa mārgaṃ svargāya vyākhāmi | tac chṛṇu |
 
@@ -440,7 +440,7 @@ darśanaṃ sarva-vedānāṃ svargavrata-padāni vai || 1 ||
 
 pramāṇam aṣṭaprakāraṃ svargāya | tad ebhir aṣṭābhiḥ prakāraiḥ svargagamanam iṣyate | ye prāyeṇa jānanti viśeṣeṇa khalv apy anekair vividhari yajñaiḥ | aṣṭau cemā brāhmaṇa nirdiṣṭā mātṛtulyā bhaginyo loke pravartante | tad yathā aditir devānāṃ mātā | divit dānavānāṃ | manur mānavānāṃ | surabhiḥ saurabheyānāṃ | vinatā suparṇānāṃ | kadrur nāgānāṃ | pṛthivī bhūtānāṃ mātā sarva-bījānāṃ | marutāṃ mahāmahaḥ | mahā-kāśyapaṃ manasā vidanti ṛṣayaḥ | atha khalu bhoḥ puṣkarasārin brāhmaṇānāṃ saptagotrāṇi vyākhyāsyāmi tāni śrūyantāṃ | tad yathā gautamā vātsyāḥ kautsāḥ kauśikāḥ kāśyapā vāśiṣṭhā māṇḍavyā ity etāni brāhmaṇa saptagotrāṇi |
 
-eṣām ekaikaṃ gotraṃ saptadhā bhinnaṃ | atra ye gautamās te kauthumāste gargās te bharadvājāsta ārṣṭiṣeṇās te vaikhānasās te (40) vajrapādāḥ | tatra ye vātsyāsta ātreyās te maitreyās te bhārgavās te sāvarṇyā ste salolās te bahujātāḥ | tatra ye kautsās te maudgalyāyanās te gauṇāyanās te lāṅgalāste lagnāste daṇḍalagnāste soma-bhuvāḥ [vaḥ] | tatra ye kauśikās te kātyāyanās te darbhakātyāyanās te valkalinas te pakṣiṇas te laukākṣās te lohita-āyanāḥ (lohityāyanāḥ) | tatra ye kāśyapās te maṇḍanās te iṣṭās te śauṇḍāyanās te rocaneyās te anapekṣās te agniveśyāḥ | tatra ye vaḥśiṣṭhās te jātukarṇyās te dhānyāyanās te pārāśarās te vyāghranakhās ta āṇḍāyanasta aupamanyavāḥ | tatra ye māṇḍavyās te bhāṇḍāyanās te dhaumrāyaṇās te kātyāyanās te khalv avāhanās te sugandhārāyaṇās te kāpiṣṭhalāyanāḥ |
+eṣām ekaikaṃ gotraṃ saptadhā bhinnaṃ | atra ye gautamās te kauthumāste gargās te bharadvājāsta ārṣṭiṣeṇās te vaikhānasās te vajrapādāḥ | tatra ye vātsyāsta ātreyās te maitreyās te bhārgavās te sāvarṇyā ste salolās te bahujātāḥ | tatra ye kautsās te maudgalyāyanās te gauṇāyanās te lāṅgalāste lagnāste daṇḍalagnāste soma-bhuvāḥ [vaḥ] | tatra ye kauśikās te kātyāyanās te darbhakātyāyanās te valkalinas te pakṣiṇas te laukākṣās te lohita-āyanāḥ (lohityāyanāḥ) | tatra ye kāśyapās te maṇḍanās te iṣṭās te śauṇḍāyanās te rocaneyās te anapekṣās te agniveśyāḥ | tatra ye vaḥśiṣṭhās te jātukarṇyās te dhānyāyanās te pārāśarās te vyāghranakhās ta āṇḍāyanasta aupamanyavāḥ | tatra ye māṇḍavyās te bhāṇḍāyanās te dhaumrāyaṇās te kātyāyanās te khalv avāhanās te sugandhārāyaṇās te kāpiṣṭhalāyanāḥ |
 
 ### 40
 
@@ -512,13 +512,13 @@ na hi te brāhmaṇīputrāḥ kiṃ vā brāhmaṇa vakṣyasi || 4 ||
 saṃjñā kṛteyaṃ lokasya brāhmaṇāḥ kṣatriyās tathā |  
 vaiśyāx ca-eva tathā śūdrāḥ saṃjñeyaṃ saṃprakīrtitā || 5 ||
 
-tasmāt te brāhmaṇa bravīmi saṃjñāmātrakam idaṃlokasya yad uta brāhmaṇa iti vā kṣatriya iti vā vaiśya iti vā śūdara iti vā | ekam idaṃ sarvam idam ekaṃ | putrāya me (44) śārdūlakarṇāya prakṛtiṃ duhitaram anuprayaccha bharyarthāya | yāvantaṃ kula-śulkaṃ manyase tāvantam anupradāsyāmi |
+tasmāt te brāhmaṇa bravīmi saṃjñāmātrakam idaṃlokasya yad uta brāhmaṇa iti vā kṣatriya iti vā vaiśya iti vā śūdara iti vā | ekam idaṃ sarvam idam ekaṃ | putrāya me śārdūlakarṇāya prakṛtiṃ duhitaram anuprayaccha bharyarthāya | yāvantaṃ kula-śulkaṃ manyase tāvantam anupradāsyāmi |
 
 ### 44
 
 idaṃ ca punarvacanaṃ śrutvā triśaṅkor mātaṅga-rājasya bbrāhmaṇaḥ puskarasārī triśaṅkuṃ mātaṅga-rājam idam avocat | kiṃ gotro bhavān | āha ātreyagotro asmi | hiṃpūrvaḥ | āha | ātreyaḥ | kiṃcaraṇaḥāha kāleyamaitrāyaṇīyaḥ | kati pravarāḥ | āha trayaḥ pravarāḥ | tad yathā vātsyāḥ kautsyā bharadvājāś ca | ke bhavantaḥ sabrahma-cāriṇaḥ | chandogāḥ | kati chantogānāṃ bhedāḥ | ṣaṭ | te katame | āha | tad yathā | kauthumāḥ | ca-arāyaṇīyāḥ | lāṅgalāḥ | sauvarcasāḥ | kāpiñjaleyāḥ | ārṣṭiṣeṇā iti | kiṃ bhavato mātṛjaṃ gotraṃ | āha | pārāśarīyaṃ | paṭhatu bhavān sāvitrīṃ | kathaṃ bhavati | katyakṣarā sāvitrī |
 
-kathigaṇḍā | katipadā | caturviṃśatyakṣarā sāvitrī | trigaṇḍā | aṣṭākṣarapadā | uccārayatu bhavān sāvitrīṃátha khalu bhoḥ puṣkarasārin sotpattikāṃ sāvitrīṃ pravakṣyāmi | tac chrūyatāṃ | kathayatu bhavān | bhūta-pūrvaṃ brāhmaṇātīte adhvani vasur nāma ṛṣir bhūva | pañcābhijña ugratejā mahānubhāvo dhyānānāṃ lābhī | tena tatra takṣakaduhitā kapilā nāma āsāditā bhāryā-arthaṃ | sa tatra saṃrakta-cittas tayā kanyayā sārdhaṃ maithunam agacchat | sa ṛṣi (45) ṛddhyā bhraṣṭo dhyānebhyo vañcitaḥ | ṛddhiparihīnaḥ sa vipratisārī ātmano duścaritaṃ vigarhamāṇas tasyāṃ velāyāṃ sāvitrīṃ bhāṣate sma | tad yathā |
+kathigaṇḍā | katipadā | caturviṃśatyakṣarā sāvitrī | trigaṇḍā | aṣṭākṣarapadā | uccārayatu bhavān sāvitrīṃátha khalu bhoḥ puṣkarasārin sotpattikāṃ sāvitrīṃ pravakṣyāmi | tac chrūyatāṃ | kathayatu bhavān | bhūta-pūrvaṃ brāhmaṇātīte adhvani vasur nāma ṛṣir bhūva | pañcābhijña ugratejā mahānubhāvo dhyānānāṃ lābhī | tena tatra takṣakaduhitā kapilā nāma āsāditā bhāryā-arthaṃ | sa tatra saṃrakta-cittas tayā kanyayā sārdhaṃ maithunam agacchat | sa ṛṣi ṛddhyā bhraṣṭo dhyānebhyo vañcitaḥ | ṛddhiparihīnaḥ sa vipratisārī ātmano duścaritaṃ vigarhamāṇas tasyāṃ velāyāṃ sāvitrīṃ bhāṣate sma | tad yathā |
 
 ### 45
 
@@ -540,13 +540,13 @@ itīyaṃ brāhmaṇa brahmaṇā sahāpatinā sāvitrī bhāṣitā, pūrvakai�
 
 ### nakṣatravaṃśaḥ
 
-paṭha bhos triśaṅko nakṣatra-vaṃśaṃ | atha kiṃ | bhoḥ kathayatu bhavān | śrūyatāṃ bhoḥ puṣkarasārin nakṣatra-vaṃśaṃ kathayiṣyāmi | tad yathā | kṛttikā rohiṇī mṛgaśirā ārdrā punarvashḥ puṣyaḥ aśleṣā maghā pūrvaphalgunī uttaraphalgunī hastā citrā svātī viśākhā anurādhā jyeṣṭhā mūlā pūrvāṣāḍhā uttarāṣāḍhā abhijit śravaṇā dhaniṣṭhā śatabhiṣā pūrvabhādrapadā uttarabhādrapadā revatī aśvinī bharaṇī | ity etāni bhoḥ puṣkarasārinn aṣṭāviṃśati-nakṣatrāṇī | kati-tārakāṇi kati-saṃsthānāni kati-muhūrta-yogāni kim-āhārāṇi kiṃ-daivatāni kiṃ-gotrāṇi | kṛttikā bhoḥ puṣkarasārin nakṣatraṃ ṣaṭtāraṃ kṣura-saṃsthānaṃ triṃśan-muhūrta-yogaṃ (47) dadhyāhāram agnidaivataṃ vaiśyāyanīyaṃ gotreṇa |
+paṭha bhos triśaṅko nakṣatra-vaṃśaṃ | atha kiṃ | bhoḥ kathayatu bhavān | śrūyatāṃ bhoḥ puṣkarasārin nakṣatra-vaṃśaṃ kathayiṣyāmi | tad yathā | kṛttikā rohiṇī mṛgaśirā ārdrā punarvashḥ puṣyaḥ aśleṣā maghā pūrvaphalgunī uttaraphalgunī hastā citrā svātī viśākhā anurādhā jyeṣṭhā mūlā pūrvāṣāḍhā uttarāṣāḍhā abhijit śravaṇā dhaniṣṭhā śatabhiṣā pūrvabhādrapadā uttarabhādrapadā revatī aśvinī bharaṇī | ity etāni bhoḥ puṣkarasārinn aṣṭāviṃśati-nakṣatrāṇī | kati-tārakāṇi kati-saṃsthānāni kati-muhūrta-yogāni kim-āhārāṇi kiṃ-daivatāni kiṃ-gotrāṇi | kṛttikā bhoḥ puṣkarasārin nakṣatraṃ ṣaṭtāraṃ kṣura-saṃsthānaṃ triṃśan-muhūrta-yogaṃ dadhyāhāram agnidaivataṃ vaiśyāyanīyaṃ gotreṇa |
 
 rohiṇī-nakṣatraṃ pañca-tārakaṃ śakaṭākṛti-saṃsthānaṃ pañca-catvāriṃśan-muhūrta-yogaṃ mṛgamāṃsāhāraṃ prajāpati-daivataṃ bhāradvājaṃ gotreṇa | mṛgaśirā-nakṣatraṃ tritāraṃ mṛgaśīrṣa-saṃsthānaṃ triṃśan muhūrta-yogaṃ phalamūlāhāraṃ soma-daivataṃ mṛgāyaṇīyaṃ gotreṇa | ārdra-nakṣatram eka-tāraṃ tilaka-saṃsthānaṃ pañca-daśa-muhūrta-yogaṃ sarpirmaṇḍāhāraṃ sūrya-daivataṃ hārītītāyanīyaṃ gotreṇa | punarvasu-nakṣatraṃ dvitāraṃ pada-saṃsthānaṃ pañca-catvāriṃśan-muhūrta-yogaṃ madhy?āhāram aditidaivataṃ vāśiṣṭhaṃ gotreṇa | puṣya-nakṣatraṃ tritāraṃ vardhamāna-saṃsthānaṃ triśan-muhūrta-yogaṃ madhu-maṇḍāhāraṃ bṛhaspati-daivatam aupamanyavīyaṃ gotreṇa | aśleṣā-nakṣatram eka-tāraṃ tilaka-saṃsthānaṃ pañca-daśa-muhūrta-yogaṃ pāyasa-bhojanaṃ sarpa-daivataṃ maitrāyaṇīyaṃ gotreṇa |
 
 ### 47
 
-iti-imāni bhoḥ puṣkarasārin sapta-nakṣatrāṇi pūrva-dvārakāṇi | maghā-nakṣatraṃ (48) pañca-tāraṃ nadī-kubja-saṃsthānaṃ triśan-muhūrta-yogaṃ tila-kṛsarāhāraṃ pitṛdaivataṃ piṅgalāyanīyaṃ gotreṇa | pūrvaphalgunī-nakṣatraṃ dvitāraṃ padaka-saṃsthānaṃ triśan muhūrta-yogaṃ vilvabhojanaṃ bhavadevataṃ gautamīyaṃ gotreṇa | uttaraphalgunī-nakṣatraṃ dvitāraṃ padaka-saṃsthānaṃ pañca-catvāriṃśan-muhūrta-yogaṃ godhūmamatsyāhāram aryamādaivataṃ kauśikaṃ gotreṇa | hasta-nakṣatraṃ pañca-tāraṃ hasta-saṃsthānaṃ triṃśan-muhūrta-yogaṃ śyāmākabhojanaṃ sūrya-daivataṃ kāśyapaṃ gotreṇa | citrā-nakṣatram eka-tāraṃ tilaka-saṃsthānaṃ triṃśan-muhūrta-yogaṃ mudgakṛsaraghṛta-pūpāhāraṃ tvaṣṭṛdaivataṃ kātyāyanīyaṃ gotreṇa |
+iti-imāni bhoḥ puṣkarasārin sapta-nakṣatrāṇi pūrva-dvārakāṇi | maghā-nakṣatraṃ pañca-tāraṃ nadī-kubja-saṃsthānaṃ triśan-muhūrta-yogaṃ tila-kṛsarāhāraṃ pitṛdaivataṃ piṅgalāyanīyaṃ gotreṇa | pūrvaphalgunī-nakṣatraṃ dvitāraṃ padaka-saṃsthānaṃ triśan muhūrta-yogaṃ vilvabhojanaṃ bhavadevataṃ gautamīyaṃ gotreṇa | uttaraphalgunī-nakṣatraṃ dvitāraṃ padaka-saṃsthānaṃ pañca-catvāriṃśan-muhūrta-yogaṃ godhūmamatsyāhāram aryamādaivataṃ kauśikaṃ gotreṇa | hasta-nakṣatraṃ pañca-tāraṃ hasta-saṃsthānaṃ triṃśan-muhūrta-yogaṃ śyāmākabhojanaṃ sūrya-daivataṃ kāśyapaṃ gotreṇa | citrā-nakṣatram eka-tāraṃ tilaka-saṃsthānaṃ triṃśan-muhūrta-yogaṃ mudgakṛsaraghṛta-pūpāhāraṃ tvaṣṭṛdaivataṃ kātyāyanīyaṃ gotreṇa |
 
 ### 48
 
@@ -554,11 +554,11 @@ svātī-nakṣatram eka-tāraṃ tilaka-saṃsthānaṃ pañca-daśa-muhūrta-yo
 
 ### 49
 
-ity etāni bhoḥ puṣkarasārin sapta-nakṣatrāṇi dakṣiṇādvārakāṇi | anurādhā-nakṣatraṃ catustāraṃ ratnābalī-saṃsthānaṃ triśan-muhūrta-yogaṃ surāmāṃsāhāraṃ mitradaivatam ālaṃbāyanīyaṃ gotreṇa | jyeṣṭhā-nakṣatraṃ tritāraṃ yavamadhya-saṃsthānaṃ pañca-daśa-muhūrta-yogaṃ śāliyavāgubhojanam indradaivataṃ dīrghakātyāyanīyaṃ gotreṇa | mūla-nakṣatraṃ saptatāraṃ vṛścika-saṃsthānaṃ triśan-muhūrta-yogaṃ mūlaphalāhāraṃ nairṛtidaivataṃ kātyāyanīyaṃ gotreṇa | pūrvāṣāḍhā-nakṣatraṃ catustāraṃ govikrama-saṃsthānaṃ triśan-muhūrta-yogaṃ nyagrodhakaṣāyāhāraṃ toyadaivataṃ darbhakātyāyanīyaṃ gotreṇa | uttarāṣāḍhā-nakṣatraṃ catustāraṃ gajavikrama-saṃsthānaṃ pañca-catvāriṃśan-muhūrta-yogaṃ madhu-lājāhāraṃ viśva-daivataṃ maudgalāyanīyaṃ gotreṇa | abhijin-nakṣatraṃ tritāraṃ gośīrsa-saṃsthānaṃ ṣaṇ-muhūrta-yogaṃ (50) vāyuāhāraṃ brahma-daivataṃ brahmāvatīyaṃ gotreṇa | śravaṇā-nakṣatraṃ tritāraṃ yavamadhya-saṃsthānaṃ triṃśan-muhūrta-yogaṃ pakṣimāṃsāhāraṃ viṣṇudaivataṃ kātyāyanīyaṃ gotreṇa |
+ity etāni bhoḥ puṣkarasārin sapta-nakṣatrāṇi dakṣiṇādvārakāṇi | anurādhā-nakṣatraṃ catustāraṃ ratnābalī-saṃsthānaṃ triśan-muhūrta-yogaṃ surāmāṃsāhāraṃ mitradaivatam ālaṃbāyanīyaṃ gotreṇa | jyeṣṭhā-nakṣatraṃ tritāraṃ yavamadhya-saṃsthānaṃ pañca-daśa-muhūrta-yogaṃ śāliyavāgubhojanam indradaivataṃ dīrghakātyāyanīyaṃ gotreṇa | mūla-nakṣatraṃ saptatāraṃ vṛścika-saṃsthānaṃ triśan-muhūrta-yogaṃ mūlaphalāhāraṃ nairṛtidaivataṃ kātyāyanīyaṃ gotreṇa | pūrvāṣāḍhā-nakṣatraṃ catustāraṃ govikrama-saṃsthānaṃ triśan-muhūrta-yogaṃ nyagrodhakaṣāyāhāraṃ toyadaivataṃ darbhakātyāyanīyaṃ gotreṇa | uttarāṣāḍhā-nakṣatraṃ catustāraṃ gajavikrama-saṃsthānaṃ pañca-catvāriṃśan-muhūrta-yogaṃ madhu-lājāhāraṃ viśva-daivataṃ maudgalāyanīyaṃ gotreṇa | abhijin-nakṣatraṃ tritāraṃ gośīrsa-saṃsthānaṃ ṣaṇ-muhūrta-yogaṃ vāyuāhāraṃ brahma-daivataṃ brahmāvatīyaṃ gotreṇa | śravaṇā-nakṣatraṃ tritāraṃ yavamadhya-saṃsthānaṃ triṃśan-muhūrta-yogaṃ pakṣimāṃsāhāraṃ viṣṇudaivataṃ kātyāyanīyaṃ gotreṇa |
 
 ### 50
 
-ity etāni bhoḥ puṣkarasārin sapta-nakṣatrāṇi paścimadvārakāṇi | dhaniṣṭhā-nakṣatraṃ catustāraṃ śakuna-saṃsthānaṃ triṃśan-muhūrta-yogaṃ kulatthapūpāhāraṃ vasudaivataṃ kauṇḍinyāyanīyaṃ gotreṇa | śatabhiṣā-nakṣatram eka-tāraṃ tilaka-saṃsthānaṃ pañca-daśa-muhūrta-yogaṃ yavāgubhojanaṃ varuṇadaivataṃ tāṇḍyāyanīyaṃ gotreṇa | pūrvabhādrapadā-nakṣatraṃ dvitāraṃ padaka-saṃsthānaṃ triṃśan-muhūrta-yogaṃ māṃsa-rudhirāhāram ahirbudhnyadaivataṃ jātūkarṇyaṃ gotreṇa | uttarabhādrapadā-nakṣatraṃ dvitāraṃ padaka-saṃsthānaṃ pañca-catvāriṃśan-muhūrta-yogaṃ (51) māṃsāhāram aryamādaivataṃ dhyānadrāhyāyaṇīyaṃ gotreṇa | revatī-nakṣatram eka-tāraṃ tilaka-saṃsthānaṃ triśan-muhūrta-yogaṃ dadhyāhāraṃ pūṣadaivatam aṣṭabhaginīyaṃ gotreṇa | aśvinī-nakṣatraṃ dvitāraṃ turagaśīrṣa-saṃsthānaṃ triṃśan-muhūrta-yogaṃ madhu-pāyasabhojanaṃ gandharva-daivataṃ maitrāyāṇīyaṃ gotreṇa | bharaṇī-nakṣatraṃ tritāraṃ bhaga-saṃsthānaṃ triṃśan-muhūrta-yogaṃ tila-taṇḍūlāhāraṃ yamadaivataṃ bhārgavīyaṃ gotreṇa |
+ity etāni bhoḥ puṣkarasārin sapta-nakṣatrāṇi paścimadvārakāṇi | dhaniṣṭhā-nakṣatraṃ catustāraṃ śakuna-saṃsthānaṃ triṃśan-muhūrta-yogaṃ kulatthapūpāhāraṃ vasudaivataṃ kauṇḍinyāyanīyaṃ gotreṇa | śatabhiṣā-nakṣatram eka-tāraṃ tilaka-saṃsthānaṃ pañca-daśa-muhūrta-yogaṃ yavāgubhojanaṃ varuṇadaivataṃ tāṇḍyāyanīyaṃ gotreṇa | pūrvabhādrapadā-nakṣatraṃ dvitāraṃ padaka-saṃsthānaṃ triṃśan-muhūrta-yogaṃ māṃsa-rudhirāhāram ahirbudhnyadaivataṃ jātūkarṇyaṃ gotreṇa | uttarabhādrapadā-nakṣatraṃ dvitāraṃ padaka-saṃsthānaṃ pañca-catvāriṃśan-muhūrta-yogaṃ māṃsāhāram aryamādaivataṃ dhyānadrāhyāyaṇīyaṃ gotreṇa | revatī-nakṣatram eka-tāraṃ tilaka-saṃsthānaṃ triśan-muhūrta-yogaṃ dadhyāhāraṃ pūṣadaivatam aṣṭabhaginīyaṃ gotreṇa | aśvinī-nakṣatraṃ dvitāraṃ turagaśīrṣa-saṃsthānaṃ triṃśan-muhūrta-yogaṃ madhu-pāyasabhojanaṃ gandharva-daivataṃ maitrāyāṇīyaṃ gotreṇa | bharaṇī-nakṣatraṃ tritāraṃ bhaga-saṃsthānaṃ triṃśan-muhūrta-yogaṃ tila-taṇḍūlāhāraṃ yamadaivataṃ bhārgavīyaṃ gotreṇa |
 
 ### 51
 
@@ -586,7 +586,7 @@ atha khalu bhoḥ puṣkarasārin grahān pravakṣyāmi tac chrūyatāṃ | tad
 
 ### rātridivasayor hrāsavṛddhī
 
-evaṃ viparivartamāne loke nakṣatreṣu pravibhakteṣu kathaṃ rātridivasānāṃ hrāso vṛddhiś ca bhavati | tad ucyate | hemantānāṃ dvitīye māsi rohiṇyām aṣṭamyāṃ dvādaśa-muhūrto divaso bhavati | aṣṭādaśa-muhūrtā rātriḥ | grīṣmāṇāṃ paścime māse rohiṇyām aṣṭamyām aṣṭādaśa-muhūrto divaso bhavati | dvādaśa-muhūrtā rātriḥ | varṣāṇāṃ paścime māse rohiṇyām aṣṭamyāṃ catur-daśa-muhūrto divaso bhavati | ṣoḍaśa-muhūrtā rātriḥ | kiṃ bhos triśaṅko rātridivasānāṃ prasthānaṃ | divasānudivasaṃ | kiṃ pakṣasya prasthānaṃ | (54) pratipad | kiṃ saṃvatsarasya prasthānaṃ | pauṣaḥ | kim ṛtūnāṃ prasthānaṃ | prāvṛṭ |
+evaṃ viparivartamāne loke nakṣatreṣu pravibhakteṣu kathaṃ rātridivasānāṃ hrāso vṛddhiś ca bhavati | tad ucyate | hemantānāṃ dvitīye māsi rohiṇyām aṣṭamyāṃ dvādaśa-muhūrto divaso bhavati | aṣṭādaśa-muhūrtā rātriḥ | grīṣmāṇāṃ paścime māse rohiṇyām aṣṭamyām aṣṭādaśa-muhūrto divaso bhavati | dvādaśa-muhūrtā rātriḥ | varṣāṇāṃ paścime māse rohiṇyām aṣṭamyāṃ catur-daśa-muhūrto divaso bhavati | ṣoḍaśa-muhūrtā rātriḥ | kiṃ bhos triśaṅko rātridivasānāṃ prasthānaṃ | divasānudivasaṃ | kiṃ pakṣasya prasthānaṃ | pratipad | kiṃ saṃvatsarasya prasthānaṃ | pauṣaḥ | kim ṛtūnāṃ prasthānaṃ | prāvṛṭ |
 
 ### -muhūrtanāmāni
 
@@ -598,11 +598,11 @@ kiṃ bhos triśaṅko kṣaṇasya parimāṇaṃ | kiṃ lavasya | kiṃ muhū
 
 pañca-pauruṣāyāṃ chāyāyām atisamṛddho nāma muhūrto bhavat | catuḥ-pauruṣāyāṃ chāyāyām udgato nāma muhūrto bhavati | tripauruṣāyāṃ chāyāyāṃ sumukho nāma muhūrto bhavati | sthite madhyāhne vajrako nāma muhūrto bhavati | parivṛtte madhyāhne tripuruṣāyāṃ chāyāyāṃ rohito nāma muhūrto bhavati | catuḥ-pauruṣāyāṃ chāyāyāṃ balo nāma muhūrto bhavati | pañca-pauruṣāyāṃ chayayaṃ vijayo nāma muhūrtaḥ | ṣaṭpauruṣāyāṃ chāyāyāṃ sarva-raso nāma muhūrtaḥ | dvādaśa-paruṣāyāṃ chāyāyāṃ vasur nāma muhūrtaḥ | ṣaṣṭipauruṣāyāṃ chāyāyāṃ sundaro nāma muhūrtaḥ | avataramāṇa āditye ṣaṇṇavati-pauruṣāyāṃ chāyāyāṃ parabhayo nāma muhūrto bhavati |
 
-ity etāni divasasya muhūrtāni | atha khalu bhoḥ puṣkarasārin rātryā muhūrtāni vyākhyāsyāmiástaṃgata āditye raudro nāma muhūrtaḥ | tatas tārāvacaro nāma muhūrtaḥ | saṃyamo nāma muhūrtaḥ (56) sāṃpraiyako nāma muhūrtaḥ | ananto nāma muhūrtaḥ | gardabhā nāma muhūrtaḥ | rākṣaso nāma muhūrtaḥ | sthite ardharātre avayavo nāma muhūrtaḥ | atikrānte ardharātre brahmā nāma muhūrtaḥ | ditir nāma muhūrtaḥ | ātapāgnir nāma muhūrta | abhijin nāma muhūrtaḥ | ity etāni rātrer muhūrtanāmāni | iti bhoḥ puṣkarasārin imāni triśan muhūrtāni yair aho-rātraṃ prajñāyate |
+ity etāni divasasya muhūrtāni | atha khalu bhoḥ puṣkarasārin rātryā muhūrtāni vyākhyāsyāmiástaṃgata āditye raudro nāma muhūrtaḥ | tatas tārāvacaro nāma muhūrtaḥ | saṃyamo nāma muhūrtaḥ sāṃpraiyako nāma muhūrtaḥ | ananto nāma muhūrtaḥ | gardabhā nāma muhūrtaḥ | rākṣaso nāma muhūrtaḥ | sthite ardharātre avayavo nāma muhūrtaḥ | atikrānte ardharātre brahmā nāma muhūrtaḥ | ditir nāma muhūrtaḥ | ātapāgnir nāma muhūrta | abhijin nāma muhūrtaḥ | ity etāni rātrer muhūrtanāmāni | iti bhoḥ puṣkarasārin imāni triśan muhūrtāni yair aho-rātraṃ prajñāyate |
 
 ### 56
 
-tatkṣaṇaḥ kṣaṇo lavo muhūrtaḥ | tatra triṃśatitamo bhāgo muhūrtasya lavaḥ | ṣaṣṭitamo bhāgo lavasya kṣaṇaḥ | viṃśatyuttarabhāgaśataṃ kṣaṇasya tatkṣaṇaḥ | tad yathā striyā nātidīrghahrasvaḥ kartinyāḥ sūtrodyāmaḥ | evaṃ dīrghas tatkṣaṇaḥḥ | viṃśatyuttarakṣaṇaśataṃ tatkṣaṇasyaikaḥ kṣaṇaḥ | ṣaṣṭikṣaṇā eko lavaḥ | triṃśallavā eko muhūrtaḥ | etena kramayogena triṃśan-muhūrtam ekam aho-rātraṃ | triṃśad ahorātrāṇy eko māsaḥ | dvādaśa-māsāḥ saṃvatsaraḥ | caturojāḥ śvetaḥ samṛddhaḥ śarapatho atisamṛddha udgataḥ (57) sumukho vajrako rohito balo vijayaḥ sarva-raso vasuḥ sundaraḥ para-bhayaḥ | raudras tārāvacaraḥ saṃyamaḥ sāṃpraiyako annanto gardabho rākṣaso avayavo brahmā ditir arko vidhamano āgneya ātapāgnir abhijit |
+tatkṣaṇaḥ kṣaṇo lavo muhūrtaḥ | tatra triṃśatitamo bhāgo muhūrtasya lavaḥ | ṣaṣṭitamo bhāgo lavasya kṣaṇaḥ | viṃśatyuttarabhāgaśataṃ kṣaṇasya tatkṣaṇaḥ | tad yathā striyā nātidīrghahrasvaḥ kartinyāḥ sūtrodyāmaḥ | evaṃ dīrghas tatkṣaṇaḥḥ | viṃśatyuttarakṣaṇaśataṃ tatkṣaṇasyaikaḥ kṣaṇaḥ | ṣaṣṭikṣaṇā eko lavaḥ | triṃśallavā eko muhūrtaḥ | etena kramayogena triṃśan-muhūrtam ekam aho-rātraṃ | triṃśad ahorātrāṇy eko māsaḥ | dvādaśa-māsāḥ saṃvatsaraḥ | caturojāḥ śvetaḥ samṛddhaḥ śarapatho atisamṛddha udgataḥ sumukho vajrako rohito balo vijayaḥ sarva-raso vasuḥ sundaraḥ para-bhayaḥ | raudras tārāvacaraḥ saṃyamaḥ sāṃpraiyako annanto gardabho rākṣaso avayavo brahmā ditir arko vidhamano āgneya ātapāgnir abhijit |
 
 ### 57
 
@@ -613,7 +613,7 @@ iti-imāni muhūrtānāṃ nāmāni |
 kālotpattim api te brāhmaṇa vakṣyāmi śṛṇu |  
 kālasya kiṃ pramāṇam iti tad ucyate || 2 ||
 
-dvāvakṣinimeṣāv eko lavaḥ | asṭau lavā ekā kāṣṭhā | ṣoḍaśakāṣṭhā ekā kalā | kalānāṃ triṃśadeko nāḍikā | tatra dve nāḍika eko muhūrtaḥ | nāḍikāyāḥ punaḥ kiṃ pramāṇaṃ | tad ucyate | droṇaṃ salilasyaikaṃ | taddharaṇato dve palaśate bhavataḥ | nālikāchidrasya kiṃ pramāṇaṃ | suvarṇa-mātraṃ | upari catur-aṅgulā suvarṇa-śalākā kartavyā | (58) vṛttaparimaṇḍalā samāntāc caturasrā āyatā | yadā ca-evaṃ śīryeta tat toyaṃ ghaṭasya tadaikā nāḍikā | etena nālikāpramāṇena vibhakte dve nāḍika eko muhūrtaḥ | etena bho brāhmaṇa triṃśan muhūrtāḥ | yai rātridivasā anumīyanta iti |
+dvāvakṣinimeṣāv eko lavaḥ | asṭau lavā ekā kāṣṭhā | ṣoḍaśakāṣṭhā ekā kalā | kalānāṃ triṃśadeko nāḍikā | tatra dve nāḍika eko muhūrtaḥ | nāḍikāyāḥ punaḥ kiṃ pramāṇaṃ | tad ucyate | droṇaṃ salilasyaikaṃ | taddharaṇato dve palaśate bhavataḥ | nālikāchidrasya kiṃ pramāṇaṃ | suvarṇa-mātraṃ | upari catur-aṅgulā suvarṇa-śalākā kartavyā | vṛttaparimaṇḍalā samāntāc caturasrā āyatā | yadā ca-evaṃ śīryeta tat toyaṃ ghaṭasya tadaikā nāḍikā | etena nālikāpramāṇena vibhakte dve nāḍika eko muhūrtaḥ | etena bho brāhmaṇa triṃśan muhūrtāḥ | yai rātridivasā anumīyanta iti |
 
 ### 58
 
@@ -627,7 +627,7 @@ sṛṇu brāhmaṇa krośayojanānām utpattiṃ | sapta paramāṇava eko aṇ
 
 paramāṇūnāṃ koṭiśata-sahasrāṇi catur-viṃśatiś caikonatriṃśatkoṭi-sahasrāṇi dvādaśa ca śata-sahasrāṇi | evaṃ māpitaṃ yojanam iti | śṛṇu brāhmaṇa suvarṇasya parimāṇotpattiṃ | tatkathayatu bhavān | dvādaśa yavā māṣakaḥ | ṣoḍaśa māsakā ekaḥ karṣaḥ | suvarṇasya parimāṇaṃ piṇḍitam iti | dve koṭī pañca-viṃśatiś ca sahasrāṇi pañca-śatāny aṣṭau ca paramāṇavaḥ | evaṃ māpitā brāhmaṇa suvarṇasya parimāṇa-utpattiḥ | śṛṇu brāhmaṇa palapramāṇaṃ | catuḥṣaṣṭi-māṣakāḥ palaṃ māgadhakaṃ | māgadhakayā tulayā palasya parimāṇaṃ piṇḍitaṃ | paramāṇūnām aṣṭakoṭayaḥ saptacatvāriṃśac ca śata-sahasrāṇi sapta ca sahasrāṇi dve śate aśītiś ca paramāṇavaḥ |
 
-evaṃ māpitaṃ brāhmaṇa palasya parimāṇam iti | śṛṇu brāhmaṇa rasa-parimāṇasya-utpattiṃ | catur-viṃśati-palāni māgadhakaḥ | prasthaḥ | tat rasa-parimāṇaṃ | māgadhakayā tulayā prasthāsya parimāṇaṃ piṇḍitaṃ | dve koṭiśate tisraś ca koṭaya ekonatiṃśac ca śata-sahasrāṇi catuḥsaptati (60) sahasrāṇi sapta ca śatāni viṃśatiś ca paramāṇavaḥ | evaṃ māpitā brāhmaṇa rasa-mānasya-utpattir iti |
+evaṃ māpitaṃ brāhmaṇa palasya parimāṇam iti | śṛṇu brāhmaṇa rasa-parimāṇasya-utpattiṃ | catur-viṃśati-palāni māgadhakaḥ | prasthaḥ | tat rasa-parimāṇaṃ | māgadhakayā tulayā prasthāsya parimāṇaṃ piṇḍitaṃ | dve koṭiśate tisraś ca koṭaya ekonatiṃśac ca śata-sahasrāṇi catuḥsaptati sahasrāṇi sapta ca śatāni viṃśatiś ca paramāṇavaḥ | evaṃ māpitā brāhmaṇa rasa-mānasya-utpattir iti |
 
 ### 60
 
@@ -641,7 +641,7 @@ paṭha bhos triśaṅko nakṣatra-vyākaranaṃ nāma-adhyāyaṃ | atha khalu
 
 kṛttikāsu jāto mānavo yaśasvī bhavati | rohiṇyāṃ jātaḥ subhago bhavati bhogavāṃś ca | mṛgaśirasi jāto yuddhārthī bhavati | ārdrāyāṃ jāta utso anna-pānānāṃ bhavati | punarvasau jātaḥ kṛṣimān bhavati gorakṣaś ca | puṣye jātaḥ śīlavān bhavati | aśleṣāyāṃ jātaḥ kāmuko bhavati | maghāyāṃ jāto matimān bhavati, mahā-ātmā ca | pūrvaphalgunyāṃ jāto alpa-ayuṣko bhavati | uttaraphalgunyāṃ jāta upavāsaśīlo bhavati, svargaparāyaṇaś ca | haste jātaś cauro bhavati | citrāyāṃ jāto nṛtyagītakuśalo bhavati, ābharaṇa-vidhijñaś ca | svātyāṃ jāto gaṇako bhavati, gaṇaka-mahāmātro vā | viśākhāyāṃ jāto rāja-bhaṭo bhavati |
 
-anurādhāyāṃ jāto vāṇijako bhavati sārthikaḥ | jyeṣṭhāyāṃ jāto alpa-ayuṣko bhavati, alpa-bhogaś ca | mūle jātaḥ putravān bhavati, yaśasvī ca | pūrvāṣāḍhāyāṃ jāto yogācāro bhavati | uttarāṣāḍhāyāṃ jāto bhakteśvaraḥ kulīnaś ca bhavati | abhijiti jātaḥ kīrtimān puruṣo bhavati | śravaṇe jāto (62) rāja-pūjito bhavati | dhaniṣṭhāyāṃ jāto dhanāḍhyo bhavati | śatabhiṣāyāṃ jāto mūliko bhavati | pūrvabhādrapadāyāṃ jātaś caura-senāpatir bhavati | uttarabhādrapadāyāṃ jāto gandhiko bhavati, gandharvaś ca | revatyāṃ jāto nāviko bhavati | aśvinyāṃ jāto aśvavāṇijako bhavati | bharaṇyāṃ jāto vadhyaghātako bhavati | ayaṃ bhoḥ puṣkarasārin nakṣatra-vyākaraṇo nāma |
+anurādhāyāṃ jāto vāṇijako bhavati sārthikaḥ | jyeṣṭhāyāṃ jāto alpa-ayuṣko bhavati, alpa-bhogaś ca | mūle jātaḥ putravān bhavati, yaśasvī ca | pūrvāṣāḍhāyāṃ jāto yogācāro bhavati | uttarāṣāḍhāyāṃ jāto bhakteśvaraḥ kulīnaś ca bhavati | abhijiti jātaḥ kīrtimān puruṣo bhavati | śravaṇe jāto rāja-pūjito bhavati | dhaniṣṭhāyāṃ jāto dhanāḍhyo bhavati | śatabhiṣāyāṃ jāto mūliko bhavati | pūrvabhādrapadāyāṃ jātaś caura-senāpatir bhavati | uttarabhādrapadāyāṃ jāto gandhiko bhavati, gandharvaś ca | revatyāṃ jāto nāviko bhavati | aśvinyāṃ jāto aśvavāṇijako bhavati | bharaṇyāṃ jāto vadhyaghātako bhavati | ayaṃ bhoḥ puṣkarasārin nakṣatra-vyākaraṇo nāma |
 
 ### nakṣatranirdeśaḥ
 
@@ -756,7 +756,7 @@ ayaṃ bhoḥ puṣkarasārin nakṣatra-nirdeśo nāma-adhyāyaḥ |
 
 atha khalu bhoḥ puṣkarasārinn aṣṭāviṃśatīnāṃ(28ẽh) nakṣatrāṇāṃ sthāna-nirdeśaṃ nāma-adhyāyaṃ pravakṣyāmi | etac chrūyatāṃ | kathayatu bhagavān | kṛttikā bhoḥ puṣkarasārin nakṣatraṃ kaliṅga-magadhānāṃ | rohiṇī sarva-prajāyāḥ | mṛgaśirā videhānāṃ rājopasevakānāṃ ca | evam ārdrā kṣatriyāṇāṃ brāhmaṇānaṃ ca | punarvasuḥ sauparṇānāṃ | puṣya-nakṣatraṃ sarveṣām avadāta-vadāta-vasanānāṃ | rāja-padasevakānāṃ ca | aśleṣā nāgānāṃ haimavatānāṃ ca | maghā-nakṣatraṃ gauḍikānāṃ | pūrvaphalgunī caurāṇāṃ | uttaraphalgunī avantīnāṃ | hastā saurāṣṭrikāṇāṃ | citrā pakṣiṇāṃ dvipadānāṃ | svātī sarveṣāṃ pravrajyāsamāpannānāṃ |
 
-viśākhā audakānāṃ | anurādhā vāṇijakānāṃ śākaṭikānāṃ ca | jyeṣṭhā dauvālikānāṃ | (68) mūlā pathikānāṃ | pūrvāṣāḍhā vāhlīkānāṃ ca | uttarāṣāḍhā kāmbojānāṃ | abhijit sarveṣāṃ dakṣiṇāpathikānāṃ tāmraparṇikānāṃ ca | śravaṇā ghādakānāṃ caurāṇāṃ ca | dhaniṣṭhā kuru-pāñcālānāṃ | śatabhiṣā maulikānām ārthavaṇikānāṃ ca | pūrvabhādrapadā gandhikānāṃ yavana-kāmbojānāṃ ca | uttarabhādrapadā gandharvāṇāṃ | revatī nāvikānāṃ ca | aśvinī aśvavāṇijānāṃ ca | bharaṇī bhadrapadakarmaṇāṃ bhadrakāyākānāṃ ca |
+viśākhā audakānāṃ | anurādhā vāṇijakānāṃ śākaṭikānāṃ ca | jyeṣṭhā dauvālikānāṃ | mūlā pathikānāṃ | pūrvāṣāḍhā vāhlīkānāṃ ca | uttarāṣāḍhā kāmbojānāṃ | abhijit sarveṣāṃ dakṣiṇāpathikānāṃ tāmraparṇikānāṃ ca | śravaṇā ghādakānāṃ caurāṇāṃ ca | dhaniṣṭhā kuru-pāñcālānāṃ | śatabhiṣā maulikānām ārthavaṇikānāṃ ca | pūrvabhādrapadā gandhikānāṃ yavana-kāmbojānāṃ ca | uttarabhādrapadā gandharvāṇāṃ | revatī nāvikānāṃ ca | aśvinī aśvavāṇijānāṃ ca | bharaṇī bhadrapadakarmaṇāṃ bhadrakāyākānāṃ ca |
 
 ### 68
 
@@ -764,11 +764,11 @@ ayaṃ bhoḥ puṣkarasārin nakṣatrāṇāṃ sthāna-nirdeśa-vyākaraṇo 
 
 ### ṛtuvarṣaḥ
 
-paṭha bhos triśaṅko ṛtuvarṣaṃ nāma-adhyāyaṃ | tad ahaṃ vakṣye śrūyatāṃ | kathayatu bhagavān | kṛttikāsu grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuḥṣaṣṭy-āḍhakāni pravarṣati | varṣo daśa-rātrikaḥ | śravaṇāyuktaproṣṭhapadāyām agnodako varṣārātro bhavati | paścād varṣaṃ saṃjanayati | hemante grīṣme grīṇi ca-atra (69) bhaya-pragrahāṇi bhavanti | agni-bhayaṃ śastra-bhayaṃ ca-udaka-bhayaṃ ca bhavati | uktaṃ kṛttikāsu |
+paṭha bhos triśaṅko ṛtuvarṣaṃ nāma-adhyāyaṃ | tad ahaṃ vakṣye śrūyatāṃ | kathayatu bhagavān | kṛttikāsu grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuḥṣaṣṭy-āḍhakāni pravarṣati | varṣo daśa-rātrikaḥ | śravaṇāyuktaproṣṭhapadāyām agnodako varṣārātro bhavati | paścād varṣaṃ saṃjanayati | hemante grīṣme grīṇi ca-atra bhaya-pragrahāṇi bhavanti | agni-bhayaṃ śastra-bhayaṃ ca-udaka-bhayaṃ ca bhavati | uktaṃ kṛttikāsu |
 
 ### 69
 
-rohiṇyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati eka-viṃśatyāḍhakāni pravarṣati | tatra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | eṣa ca varṣārātraḥ sāroparodhaḥ sasyaṃ ca saṃpādayati | dvau ca-atra rogau prabalau bhavataḥ | kukṣirogaś cakṣūrogaś ca | caura-bahulāś ca-atra diśo bhavanti | uktaṃ ca rohiṇyāṃ | mṛgaśirasi grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuḥṣaṣṭy-āḍhakāni pravarṣati | sāroparodho varṣārātraḥ | paścād varṣaṃ saṃjanayati | nikṣiptaśastrāś ca-atra (70) rājāno bhavanti | kṣemiṇaḥ sunītikāś ca diśo bhavanti | muditāś ca-atra janapadā bhavanti | uktaṃ mṛgaśirasi |
+rohiṇyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati eka-viṃśatyāḍhakāni pravarṣati | tatra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | eṣa ca varṣārātraḥ sāroparodhaḥ sasyaṃ ca saṃpādayati | dvau ca-atra rogau prabalau bhavataḥ | kukṣirogaś cakṣūrogaś ca | caura-bahulāś ca-atra diśo bhavanti | uktaṃ ca rohiṇyāṃ | mṛgaśirasi grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuḥṣaṣṭy-āḍhakāni pravarṣati | sāroparodho varṣārātraḥ | paścād varṣaṃ saṃjanayati | nikṣiptaśastrāś ca-atra rājāno bhavanti | kṣemiṇaḥ sunītikāś ca diśo bhavanti | muditāś ca-atra janapadā bhavanti | uktaṃ mṛgaśirasi |
 
 ### 70
 
@@ -776,35 +776,35 @@ rohiṇyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati e
 
 ### 71
 
-puṣye grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati dvātriṃśadāḍhakāni pravarṣati | atra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | vyaktaṃ pradhāna-varṣāṇi bhavanti | sasyaṃ ca niṣpādayati | brāhmaṇa-kṣatriyāṇāṃ ca virodho bhavati | daṃṣṭriṇaś ca-atra prabalā bhavanti | tatra trayo rogāś ca bhavanti | gaṇḍāḥ piṭakāḥ pāmāni ca | ity uktaṃ puṣye | aśleṣāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati eka-viṃśatyāḍhakāni pravarṣati | tatra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | viṣamāś ca vāyavo vānti | saṃvignāś ca-atra jñānino rājānaś ca bhavanti | eṣo varṣaḥ sarva-sasyāni sampādayati | jāyāpatikānāṃ rājāmātyānāṃ ca virodho bhavati | uktam aśleṣāyāṃ | maghāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuḥṣaṣṭy-āḍhakāni (72) pravarṣati | eṣo varṣaḥ sarva-sasyāni sampādayati | mṛgapakṣipaśumanuṣyāṇāṃ ca-atra garbhā vinaśyanti | jana-maraṇaṃ ca-atra bhaviṣyati-iti | uktaṃ maghāyāṃ |
+puṣye grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati dvātriṃśadāḍhakāni pravarṣati | atra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | vyaktaṃ pradhāna-varṣāṇi bhavanti | sasyaṃ ca niṣpādayati | brāhmaṇa-kṣatriyāṇāṃ ca virodho bhavati | daṃṣṭriṇaś ca-atra prabalā bhavanti | tatra trayo rogāś ca bhavanti | gaṇḍāḥ piṭakāḥ pāmāni ca | ity uktaṃ puṣye | aśleṣāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati eka-viṃśatyāḍhakāni pravarṣati | tatra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | viṣamāś ca vāyavo vānti | saṃvignāś ca-atra jñānino rājānaś ca bhavanti | eṣo varṣaḥ sarva-sasyāni sampādayati | jāyāpatikānāṃ rājāmātyānāṃ ca virodho bhavati | uktam aśleṣāyāṃ | maghāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuḥṣaṣṭy-āḍhakāni pravarṣati | eṣo varṣaḥ sarva-sasyāni sampādayati | mṛgapakṣipaśumanuṣyāṇāṃ ca-atra garbhā vinaśyanti | jana-maraṇaṃ ca-atra bhaviṣyati-iti | uktaṃ maghāyāṃ |
 
 ### 72
 
-pūrvaphalgunyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuḥṣaṣṭy-āḍhakāni pravarṣati | eṣo varṣaḥ sarva-sasyāni sampādayati | tac ca sasyaṃ janayitvā para-cakra-pīḍitā manuṣyā na sukhenopabhuñjate | paśūnāṃ maṇuṣyāṇāṃ ca-atra garbhāḥ sukhino bhavanti | uktaṃ pūrvaphalgunyāṃ | uttaraphalgunyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati aśītyāḍhakāni pravarṣati | eṣo varṣaḥ sarva-sasyāni ca sampādayati | nikṣiptaśastrāś ca-atra rājāno bhavanti | brahma-kṣatriyayoś ca virodho bhavati | kṣipraṃ ca anītikāḥ prajā vinaśyanti | ca-uktam uttaraphalgunyāṃ | haste grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati ekonapañcāśadāḍhakāni (73) pravarṣati | devaś ca tad yathā parikṣipati | patitāni ca sasyāni janasyārasāgrāṇi anudagrāṇi alpa-sārāṇy alpodakāni | durbhikṣaś ca-atra bhaviṣyati | uktaṃ haste |
+pūrvaphalgunyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuḥṣaṣṭy-āḍhakāni pravarṣati | eṣo varṣaḥ sarva-sasyāni sampādayati | tac ca sasyaṃ janayitvā para-cakra-pīḍitā manuṣyā na sukhenopabhuñjate | paśūnāṃ maṇuṣyāṇāṃ ca-atra garbhāḥ sukhino bhavanti | uktaṃ pūrvaphalgunyāṃ | uttaraphalgunyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati aśītyāḍhakāni pravarṣati | eṣo varṣaḥ sarva-sasyāni ca sampādayati | nikṣiptaśastrāś ca-atra rājāno bhavanti | brahma-kṣatriyayoś ca virodho bhavati | kṣipraṃ ca anītikāḥ prajā vinaśyanti | ca-uktam uttaraphalgunyāṃ | haste grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati ekonapañcāśadāḍhakāni pravarṣati | devaś ca tad yathā parikṣipati | patitāni ca sasyāni janasyārasāgrāṇi anudagrāṇi alpa-sārāṇy alpodakāni | durbhikṣaś ca-atra bhaviṣyati | uktaṃ haste |
 
 ### 73
 
-citrāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuḥṣaṣṭy-āḍhakāni pravarṣati | sāroparodhas tataḥ paścād varṣaṃ saṃjanayati | nikṣiptaśastrāś ca rājāno bhavanti | muditāś ca-atra janapadā bhavanti | uktaṃ citrāyāṃ | svātyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati eka-viṃśatyāḍhakāni pravarṣati | nikṣiptaśastrāś ca rājāno bhavanti | caurāś ca-atra balavattarā bhavanti | uktaṃ svātyāṃ | viśākhāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati aśītyāḍhakāni (74) pravarṣati | eṣā varṣaḥ sarva-sasyāni sampādayati | rājānaś ca-atra chidra-yuktā bhavanti | agnidāhāś ca-atra prabalā bhavanti | daṃṣṭriṇaś ca-atra balavanto api kṣayaṃ gacchanti | uktaṃ viśākhāyāṃ |
+citrāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuḥṣaṣṭy-āḍhakāni pravarṣati | sāroparodhas tataḥ paścād varṣaṃ saṃjanayati | nikṣiptaśastrāś ca rājāno bhavanti | muditāś ca-atra janapadā bhavanti | uktaṃ citrāyāṃ | svātyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati eka-viṃśatyāḍhakāni pravarṣati | nikṣiptaśastrāś ca rājāno bhavanti | caurāś ca-atra balavattarā bhavanti | uktaṃ svātyāṃ | viśākhāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati aśītyāḍhakāni pravarṣati | eṣā varṣaḥ sarva-sasyāni sampādayati | rājānaś ca-atra chidra-yuktā bhavanti | agnidāhāś ca-atra prabalā bhavanti | daṃṣṭriṇaś ca-atra balavanto api kṣayaṃ gacchanti | uktaṃ viśākhāyāṃ |
 
 ### 74
 
-anurādhāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati ṣaṣṭyāḍhakāni pravarṣati | eṣo varṣaḥ sasyaṃ sampādayati | mitrāṇi ca-atra dṛḍhāni bhavanti | uktam anurādhāyāṃ | jyeṣṭhāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati ṣoḍaśāḍhakāni pravarṣati | tatra kṛṣi-karmān tāni pratisaṃhartavyāni | yugavaratrāṇi varjayitavyāni | svadhānyāni upasaṃhartavyāni | agnayaḥ pratisaṃhartavyāḥ | lāṅgalāni pratisaṃhartavyāni | avaśyam anena janapadena vinaṣṭavyaṃ bhavati | para-cakra-pīḍito bhavati | uktaṃ jyeṣṭhāyāṃ | mūle grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuṣaṣṭyāḍhakāni (75) pravarṣati | eṣo varṣaḥ sasyaṃ sampādayati | caura-bahulāś ca-atra diśo bhavanti | trayaś ca-atra vyādhayo balavanto bhavanti | vāta-gaṇḍaḥ pārśvaśūlam akṣirogaś ca | puṣpa-phalāni ca-atra samṛddhāni bhavanti | nikṣiptaśastrāś ca-atra rājāno bhavanti | uktaṃ mūle |
+anurādhāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati ṣaṣṭyāḍhakāni pravarṣati | eṣo varṣaḥ sasyaṃ sampādayati | mitrāṇi ca-atra dṛḍhāni bhavanti | uktam anurādhāyāṃ | jyeṣṭhāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati ṣoḍaśāḍhakāni pravarṣati | tatra kṛṣi-karmān tāni pratisaṃhartavyāni | yugavaratrāṇi varjayitavyāni | svadhānyāni upasaṃhartavyāni | agnayaḥ pratisaṃhartavyāḥ | lāṅgalāni pratisaṃhartavyāni | avaśyam anena janapadena vinaṣṭavyaṃ bhavati | para-cakra-pīḍito bhavati | uktaṃ jyeṣṭhāyāṃ | mūle grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuṣaṣṭyāḍhakāni pravarṣati | eṣo varṣaḥ sasyaṃ sampādayati | caura-bahulāś ca-atra diśo bhavanti | trayaś ca-atra vyādhayo balavanto bhavanti | vāta-gaṇḍaḥ pārśvaśūlam akṣirogaś ca | puṣpa-phalāni ca-atra samṛddhāni bhavanti | nikṣiptaśastrāś ca-atra rājāno bhavanti | uktaṃ mūle |
 
 ### 75
 
-pūrvasyām āṣāḍhāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati ṣaṣṭyāḍhakāni pravarṣati | dvau ca-atra grāhau bhavataḥ | proṣṭhapade vā aśvayujau vā pakṣe | eṣo varṣaḥ sarva-sasyāni sampādayati | dvau ca-atra rogau prabalau bhavataḥ | kukṣirogo akṣirogaś ca | uktaṃ pūrvāṣāḍhāyāṃ | uttarasyām āṣāḍhāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati pūrṇam āḍhakaśataṃ pravarṣati | tatra sthalāni kṛṣi-kartavyāni | nimnāni parivarjayitavyāni | mahā-srotāṃsi ca-atra pravahanti | agrodakā ca-atra varṣā bhavati | sarva-sasyāni niṣpādayati | trayaś ca-atra rogāḥ prabalā bhavanti | gaṇḍaḥ kacchaḥ kaṇṭha-roga iti | uktam uttarāṣāḍhāyām || abhijiti grīṣmāṇāṃ paścime māse yady atra pravarṣati catuḥṣaṣṭy-āḍhākāni (76) pravarṣati | maṇḍalavarṣaṃ ca devaḥ pravarṣati | paścād varṣaḥ sasyaṃ janayati | audakānāṃ bhūtānām utsargo bhavati | uktam abhijiti |
+pūrvasyām āṣāḍhāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati ṣaṣṭyāḍhakāni pravarṣati | dvau ca-atra grāhau bhavataḥ | proṣṭhapade vā aśvayujau vā pakṣe | eṣo varṣaḥ sarva-sasyāni sampādayati | dvau ca-atra rogau prabalau bhavataḥ | kukṣirogo akṣirogaś ca | uktaṃ pūrvāṣāḍhāyāṃ | uttarasyām āṣāḍhāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati pūrṇam āḍhakaśataṃ pravarṣati | tatra sthalāni kṛṣi-kartavyāni | nimnāni parivarjayitavyāni | mahā-srotāṃsi ca-atra pravahanti | agrodakā ca-atra varṣā bhavati | sarva-sasyāni niṣpādayati | trayaś ca-atra rogāḥ prabalā bhavanti | gaṇḍaḥ kacchaḥ kaṇṭha-roga iti | uktam uttarāṣāḍhāyām || abhijiti grīṣmāṇāṃ paścime māse yady atra pravarṣati catuḥṣaṣṭy-āḍhākāni pravarṣati | maṇḍalavarṣaṃ ca devaḥ pravarṣati | paścād varṣaḥ sasyaṃ janayati | audakānāṃ bhūtānām utsargo bhavati | uktam abhijiti |
 
 ### 76
 
-śravaṇe tu grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuṣṣaṣṭyāḍhakāni pravarṣati | maṇḍalavarṣaṃ ca devo varṣati | paścād varṣā sasyaṃ sampādayati | audakānāṃ bhūtānām utsargo bhavati | vyādhi-bahulāś ca narā bhavanti | rājānaś ca tīvra-daṇḍā bhavanti | uktaṃ śravaṇe | dhaniṣṭhāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati eka-pañcāśadāḍhakāni pravarṣati | vibhaktāś ca-atra varṣā bhavanti | tatra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | durmukho rātrau varṣo bhavati | sasyāni sampādayati | ekaś ca-atra rogo bhavati | gaṇḍa-vikāraḥ | śastra-samādānāś ca rājāno bhavanti | uktaṃ dhaniṣṭhāyāṃ | śatabhiṣāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati ṣoḍaśāḍhakāni (77) pravarṣati | tatra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | eṣo varṣaḥ sarva-sasyāni sampādayati | cakra-samārūḍhā janapadā bhavanti | manuṣyā dārakadārikāś ca skandhe kṛtvā deśa-antaraṃ gacchanti | uktaṃ śatabhiṣāyaṃ |
+śravaṇe tu grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuṣṣaṣṭyāḍhakāni pravarṣati | maṇḍalavarṣaṃ ca devo varṣati | paścād varṣā sasyaṃ sampādayati | audakānāṃ bhūtānām utsargo bhavati | vyādhi-bahulāś ca narā bhavanti | rājānaś ca tīvra-daṇḍā bhavanti | uktaṃ śravaṇe | dhaniṣṭhāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati eka-pañcāśadāḍhakāni pravarṣati | vibhaktāś ca-atra varṣā bhavanti | tatra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | durmukho rātrau varṣo bhavati | sasyāni sampādayati | ekaś ca-atra rogo bhavati | gaṇḍa-vikāraḥ | śastra-samādānāś ca rājāno bhavanti | uktaṃ dhaniṣṭhāyāṃ | śatabhiṣāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati ṣoḍaśāḍhakāni pravarṣati | tatra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | eṣo varṣaḥ sarva-sasyāni sampādayati | cakra-samārūḍhā janapadā bhavanti | manuṣyā dārakadārikāś ca skandhe kṛtvā deśa-antaraṃ gacchanti | uktaṃ śatabhiṣāyaṃ |
 
 ### 77
 
-pūrvasyāṃ bhādrapadāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuḥṣaṣṭy-āḍhakāni pravarṣati | varṣāmukhe ca-atra ekonaviṃśati rātriko avagraho bhavati | puṣpa-sasyaṃ ca nāśayati | etāś ca varṣā bahu-caurā bhavanti | dvau ca-atra mahā-vyādhī bhavataḥ | prathamaṃ pittatāpajvaro bhavati | paścād balavān mahā-graho bhavati | martyānāṃ nārīṇāṃ ca maraṇaṃ bhavati | uktaṃ pūrvabhādrapadāyāṃ | uttarasyāṃ bhādrapadāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati pūrṇam āḍhakaśataṃ pravarṣati | mahā-srotāṃsi pravahanti | grāma-nagara-nigamāḥ srotasā uhyante | catvāraś ca-atra vyādhayaḥ prabalā bhavanti | tad yathā kukṣirogo akṣirogaḥ (78) kāśo jvaraś ceti | bālānāṃ dārakadārikāṇāṃ maraṇāṃ bhavati | atra sthalāni kṛṣi-kartavyāni | nimnāni parivarjayitavyāni | etāś ca varṣāḥ puṣpāṇi phalāni ca sampādayanti | uktam uttarabhādrapadāyāṃ |
+pūrvasyāṃ bhādrapadāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati catuḥṣaṣṭy-āḍhakāni pravarṣati | varṣāmukhe ca-atra ekonaviṃśati rātriko avagraho bhavati | puṣpa-sasyaṃ ca nāśayati | etāś ca varṣā bahu-caurā bhavanti | dvau ca-atra mahā-vyādhī bhavataḥ | prathamaṃ pittatāpajvaro bhavati | paścād balavān mahā-graho bhavati | martyānāṃ nārīṇāṃ ca maraṇaṃ bhavati | uktaṃ pūrvabhādrapadāyāṃ | uttarasyāṃ bhādrapadāyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati pūrṇam āḍhakaśataṃ pravarṣati | mahā-srotāṃsi pravahanti | grāma-nagara-nigamāḥ srotasā uhyante | catvāraś ca-atra vyādhayaḥ prabalā bhavanti | tad yathā kukṣirogo akṣirogaḥ kāśo jvaraś ceti | bālānāṃ dārakadārikāṇāṃ maraṇāṃ bhavati | atra sthalāni kṛṣi-kartavyāni | nimnāni parivarjayitavyāni | etāś ca varṣāḥ puṣpāṇi phalāni ca sampādayanti | uktam uttarabhādrapadāyāṃ |
 
 ### 78
 
-revatyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati eka-ṣaṣṭyāḍhakāni pravarṣati | tatra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | eṣā paribhuñjate | nikṣiptaśastra-daṇḍāś ca rājāno bhavanti | anudvignāś ca janapadā bhavanti | udvignāś ca dānapatayo bhavanti | deva-nakṣatra-samāyuktāś ca janapadā bhavanti | mitrāṇi samāyuktāni bhavanti | uktaṃ revatyāṃ | aśvinyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati aṣṭacatvāriṃśadāḍhakāni pravarṣati | yac ca madhye varṣā bhavati | tatra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | eṣā varṣā sarva-sasyāni sampādayati | (79) bhaya-samāyuktāś ca-atra janapadā bhavanti | caurāś ca prabalā bhavanti | uktam aśvinyāṃ |
+revatyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati eka-ṣaṣṭyāḍhakāni pravarṣati | tatra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | eṣā paribhuñjate | nikṣiptaśastra-daṇḍāś ca rājāno bhavanti | anudvignāś ca janapadā bhavanti | udvignāś ca dānapatayo bhavanti | deva-nakṣatra-samāyuktāś ca janapadā bhavanti | mitrāṇi samāyuktāni bhavanti | uktaṃ revatyāṃ | aśvinyāṃ grīṣmāṇāṃ paścime māse yady atra devaḥ pravarṣati aṣṭacatvāriṃśadāḍhakāni pravarṣati | yac ca madhye varṣā bhavati | tatra nimnāni kṛṣi-kartavyāni | sthalāni parivarjayitavyāni | eṣā varṣā sarva-sasyāni sampādayati | bhaya-samāyuktāś ca-atra janapadā bhavanti | caurāś ca prabalā bhavanti | uktam aśvinyāṃ |
 
 ### 79
 
@@ -816,7 +816,7 @@ amīṣāṃ bhoḥ puṣkarasārinn aśṭāviṃśatīnāṃ nakṣatrāṇā�
 
 yadi hasteṣu somo gṛhyate saurāṣṭrikāṇām upapīḍā bhavati | yadi citrāyāṃ somo gṛhyate pakṣiṇāṃ dvipadānāṃ ca pīḍā bhavati | yadi svātyāṃ somo gṛhyate sarveṣāṃ pravrajyāsamāpannānām upapīḍā bhavati | yady anurādhāsu somo gṛhyate vaṇijānām upapīḍā bhavati śākaṭikānāṃ ca | yadi jyeṣṭhāyāṃ somo gṛhyate dauvālikānāṃ pīḍā bhavati | yadi mūle somo gṛhyate adhvagānāṃ pīḍā bhavati | yadi pūrvāṣāḍhāyāṃ somo gṛhyate avantīnāṃ pīḍā bhavati | yady uttarāṣāḍhāyāṃ somo gṛhyate kāmbojakānāṃ pīḍā bhavati | bāhlīkānāṃ ca | yady abhijiti somo gṛhyate dakṣiṇāpathikānāṃ pīḍā bhavati | tāmraparṇikānāṃ ca | yadi śravaṇeṣu somo gṛhyate caurāṇāṃ ghātakānāṃ ca-upapīḍā bhavati |
 
-yadi dhaniṣṭhāyāṃ somo gṛhyate kurupāñcālanāṃ pīḍā bhavati | yadi śatabhiṣāyāṃ somo gṛhyate maulikānām ātharvaṇikānāṃ ca pīḍā bhavati | yadi pūrvabhādrapadāyāṃ somo gṛhyate gāndhikānāṃ yavana-kāmbojakānāṃ ca pīḍā bhavati | yady uttarabhādrapadāyāṃ somo gṛhyate (81) gandharvāṇāṃ pīḍā bhavati | yadi revatyāṃ somo gṛhyate nāvikānāṃ pīḍā bhavati | yady aścviṇijānāṃ pīḍā bhavati | yadi bharaṇyāṃ somo gṛhyate bharukacchānāṃ pīḍā bhavati |
+yadi dhaniṣṭhāyāṃ somo gṛhyate kurupāñcālanāṃ pīḍā bhavati | yadi śatabhiṣāyāṃ somo gṛhyate maulikānām ātharvaṇikānāṃ ca pīḍā bhavati | yadi pūrvabhādrapadāyāṃ somo gṛhyate gāndhikānāṃ yavana-kāmbojakānāṃ ca pīḍā bhavati | yady uttarabhādrapadāyāṃ somo gṛhyate gandharvāṇāṃ pīḍā bhavati | yadi revatyāṃ somo gṛhyate nāvikānāṃ pīḍā bhavati | yady aścviṇijānāṃ pīḍā bhavati | yadi bharaṇyāṃ somo gṛhyate bharukacchānāṃ pīḍā bhavati |
 
 ### 81
 
@@ -1130,7 +1130,7 @@ adadhiṃ khānāyet tatra tila-māṣāṃś ca vāpayet || 13 ||
 
 ### 95
 
-(95) sāmudrikāṇi paṇyāṇi nāvinaś ca prayojayet |  
+sāmudrikāṇi paṇyāṇi nāvinaś ca prayojayet |  
 ādeyaṃ ca tadā adadyād vyayaṃ ca-atra na kārayet || 1 ||
 
 sandhipālān dvāra-pālāṃl lekhakāṃś ca prayojayet |  
@@ -1207,7 +1207,7 @@ ukto nakṣatra-karma-nirdeśo nāma-adhyāyaḥ ||
 
 ### dhruva-kṣipra-ardha-rātrikāṇi nakṣatrāṇi
 
-catvāri bhoḥ puṣkarasārin nakṣatrāṇi dhruvāṇi bhavanti tāni vyākhyāsyāmi | tac chṛṇu | tad yathā | trīṇi uttarāṇi rohiṇī ca | kṣeme adhyāvaset | (99) bījāni ca-atra ropayed | niveśataṃ ca-atra kalpayet | rājānaṃ ca-abhiṣiñcayet | yāni ca-anyāni uktāni karmāṇi tāni kārayet |
+catvāri bhoḥ puṣkarasārin nakṣatrāṇi dhruvāṇi bhavanti tāni vyākhyāsyāmi | tac chṛṇu | tad yathā | trīṇi uttarāṇi rohiṇī ca | kṣeme adhyāvaset | bījāni ca-atra ropayed | niveśataṃ ca-atra kalpayet | rājānaṃ ca-abhiṣiñcayet | yāni ca-anyāni uktāni karmāṇi tāni kārayet |
 
 ### 99
 
@@ -1230,7 +1230,7 @@ pañca khalu bhoḥ puṣkarasārin nakṣatrāni dāruṇāni bhavanti | tad ya
 maghā trīṇi ca pūrvāṇi bharaṇī ceti pañcamī |  
 athātra dagdhaṃ naṣṭaṃ vā viddhaṃ vā na bhaviṣyati || 8 ||
 
-iti vaktavyaṃ | ardha-rātrikāṇi ṣaṭ | tad yathā | ārdrā aśleṣā svātī jyeṣṭhā (100) śatabhiṣā bharaṇī ceti | navaṃśāḥ ṣaḍgrāsā dvikṣetrāṇi | rohiṇī punarvasur viśākhā ca | trīṇī uttarāṇi ceti | ubhayato vibhāgāni | pañca-daśakṣetrāṇi | kṛttikā ca maghā mūlā grīṇi pūrvāṇi | imāni ṣaṭ pūrvabhāgināni | mṛgaśirā puṣyā hastā citrā anurādhā śravaṇā dhaniṣṭhā revatī aśvino ceti | imāni nava nakṣatrāṇi paścād bhāgīyāni triṃśan-muhūrta-yogāni kṣetrāṇi ca |
+iti vaktavyaṃ | ardha-rātrikāṇi ṣaṭ | tad yathā | ārdrā aśleṣā svātī jyeṣṭhā śatabhiṣā bharaṇī ceti | navaṃśāḥ ṣaḍgrāsā dvikṣetrāṇi | rohiṇī punarvasur viśākhā ca | trīṇī uttarāṇi ceti | ubhayato vibhāgāni | pañca-daśakṣetrāṇi | kṛttikā ca maghā mūlā grīṇi pūrvāṇi | imāni ṣaṭ pūrvabhāgināni | mṛgaśirā puṣyā hastā citrā anurādhā śravaṇā dhaniṣṭhā revatī aśvino ceti | imāni nava nakṣatrāṇi paścād bhāgīyāni triṃśan-muhūrta-yogāni kṣetrāṇi ca |
 
 ### 100
 
@@ -1238,21 +1238,21 @@ api ca brāhmaṇa śubhāś ca muhūrtā bhavanti | aśubhāś ca muhūrtā bha
 
 ### rātridivasayor hrāsavṛddhī
 
-athātra kathaṃ rātridivasānāṃ hrāso vṛddhir vā bhavati-iti tad ucyate | varṣāṇāṃ prathame māse puṣya-nakṣatram amāvāsyāṃ bhavati | śravaṇā pūrṇamāsyāṃ | aṣṭādaśa-muhūrto divaso bhavati | dvādaśa-muhūrtā rātriḥ | ṣoḍaśāṅgula-kāṣṭhasya madhyāhne ardhāṅgulāyāṃ chāyāyām ādityaḥ parivartate | āṣāḍhā rātriṃ nayati | mṛgaśirasi ādityo gato bhavati | varṣāṇāṃ dvitīye māse maghā amāvāsyāṃ bhavati bhādrapadā pūrṇamāsyāṃ | saptadaśa muhūrto divaso bhavati | trayodaśa-muhūrtā rātriḥ | (101) dvi-aṅgulāyāṃ chāyāyām ādityaḥ parivartate | śravaṇā rātriṃ nayati | puṣya ādityo gato bhavati | varṣāṇāṃ tṛtīye māse phalgunyam amāvāsyāyāṃ bhavati |
+athātra kathaṃ rātridivasānāṃ hrāso vṛddhir vā bhavati-iti tad ucyate | varṣāṇāṃ prathame māse puṣya-nakṣatram amāvāsyāṃ bhavati | śravaṇā pūrṇamāsyāṃ | aṣṭādaśa-muhūrto divaso bhavati | dvādaśa-muhūrtā rātriḥ | ṣoḍaśāṅgula-kāṣṭhasya madhyāhne ardhāṅgulāyāṃ chāyāyām ādityaḥ parivartate | āṣāḍhā rātriṃ nayati | mṛgaśirasi ādityo gato bhavati | varṣāṇāṃ dvitīye māse maghā amāvāsyāṃ bhavati bhādrapadā pūrṇamāsyāṃ | saptadaśa muhūrto divaso bhavati | trayodaśa-muhūrtā rātriḥ | dvi-aṅgulāyāṃ chāyāyām ādityaḥ parivartate | śravaṇā rātriṃ nayati | puṣya ādityo gato bhavati | varṣāṇāṃ tṛtīye māse phalgunyam amāvāsyāyāṃ bhavati |
 
 aśvinī pūrṇamāsyāṃ | ṣoḍaśa-muhūrto divaso bhavati | catur-daśa-muhūrtā rātriḥ | catur-aṅgulāyāṃ chāyāyām ādityaḥ parivartate | pūrvabhādrapadā rātriṃ nayati | maghā-ādityo gato bhavati | varṣāṇāṃ caturthe māse citrām amāvāsyāyāṃ bhavati kṛttikā pūrṇamāsyāṃ | pañca-daśa-muhūrto bhavati divasaḥ | pañca-daśa-muhūrtā rātriḥ | ṣaḍaṅgulāyāṃ chāyāyām ādityaḥ parivartate | aśvino rātriṃ nayati | phalugunyām ādityo gato bhavati |
 
 ### 101
 
-hemantānāṃ prathame māse anurādhā amāvāsyaṃ bhavati | mṛgaśirā pūrṇamāsyāṃ | catur-daśa-muhūrto divaso bhavati | ṣoḍaśa-muhūrtā rātriḥ | aṣṭāṅgulāyāṃ chāyāyām ādityaḥ parivartate | kṛttikā rātriṃ nayati | citrāyām ādityo gato bhavati | hemantānāṃ dvitīye māse amāvāsyāṃ jyeṣṭhā bhavati | puṣyaḥ pūrṇamāsyāṃ | trayodaśa-muhūrto divaso bhavati | saptadaśa-muhūrtā rātriḥ | daśāṅgulāyāṃ chāyāyām ādityaḥ parivartate | mṛgaśirā rātriṃ nayati | viśākhāyām ādityo gato bhavati | (102) hemantānāṃ tṛtīye māse pūrvāṣāḍhām avāsyāṃ bhavati | maghā pūrṇamāsyaṃ | dvādaśa-muhūrto divaso bhavati | aṣṭādaśa-muhūrtā rātriḥ | dvādaśāṅgulāyāṃ chāyāyām ādityaḥ parivartate | puṣyo rātriṃ nayati | jyeṣṭhāyām ādityo gato bhavati | hemantānāṃ caturthe māse śravaṇām āvāsyaṃ bhavati | phalgunī pūrṇamāsyāṃ | trayodaśa muhūrto divaso bhavati | saptadaśa-muhūrtā rātriḥ | daśāṅgulāyāṃ chāyāyām ādityaḥ parivartate | maghā rātriṃ nayati | āṣāḍhāyām ādityo gato bhavati |
+hemantānāṃ prathame māse anurādhā amāvāsyaṃ bhavati | mṛgaśirā pūrṇamāsyāṃ | catur-daśa-muhūrto divaso bhavati | ṣoḍaśa-muhūrtā rātriḥ | aṣṭāṅgulāyāṃ chāyāyām ādityaḥ parivartate | kṛttikā rātriṃ nayati | citrāyām ādityo gato bhavati | hemantānāṃ dvitīye māse amāvāsyāṃ jyeṣṭhā bhavati | puṣyaḥ pūrṇamāsyāṃ | trayodaśa-muhūrto divaso bhavati | saptadaśa-muhūrtā rātriḥ | daśāṅgulāyāṃ chāyāyām ādityaḥ parivartate | mṛgaśirā rātriṃ nayati | viśākhāyām ādityo gato bhavati | hemantānāṃ tṛtīye māse pūrvāṣāḍhām avāsyāṃ bhavati | maghā pūrṇamāsyaṃ | dvādaśa-muhūrto divaso bhavati | aṣṭādaśa-muhūrtā rātriḥ | dvādaśāṅgulāyāṃ chāyāyām ādityaḥ parivartate | puṣyo rātriṃ nayati | jyeṣṭhāyām ādityo gato bhavati | hemantānāṃ caturthe māse śravaṇām āvāsyaṃ bhavati | phalgunī pūrṇamāsyāṃ | trayodaśa muhūrto divaso bhavati | saptadaśa-muhūrtā rātriḥ | daśāṅgulāyāṃ chāyāyām ādityaḥ parivartate | maghā rātriṃ nayati | āṣāḍhāyām ādityo gato bhavati |
 
 ### 102
 
-grīṣmāṇāṃ prathame māse uttarabhādrapadām āvāsyayaṃ bhavati | citrā pūrṇamāsyāṃ catur-daśa-muhūrto divaso bhavati | ṣoḍaśa-muhūrtā rātriḥ | (103) aṣṭāṅgulāyāṃ chāyāyām ādityaḥ parivartate | phalgunī rātriṃ nayati | śravaṇāyām ādityo gato bhavati | grīṣmāṇāṃ dvitīye māse aśvinī amāvāsyāyāṃ bhavati | viśākhā pūrṇamāsyāṃ | pañca-daśa-muhūrto divaso bhavati | pañca-daśa-muhūrtā rātriḥ | ṣaḍaṅgulāyāṃ chāyāyām ādityaḥ parivartate | citrā rātriṃ nayati | uttarāyāṃ bhādrapadāyām ādityo gato bhavati | grīṣmānāṃ tṛtīye māse kṛttikām amāvāsyāyāṃ bhavati | jyeṣṭhā pūrṇamāsyāṃ | ṣoḍaśa-muhūrto divaso bhavati | caturdaśa-muhūrtā rātriḥ | catur-aṅgulāyāṃ chāyāyām ādityāḥ parivartate | viśākhā rātriṃ nayati | kṛttikāyām ādityo gato bhavati | grīṣmāṇāṃ caturthe māse mṛgaśirā amāvāsyāyāṃ bhavati | uttarāṣāḍhā pūrṇamāsyāṃ | saptadaśa-muhūrto divaso bhavati | trayodaśa-muhūrtā rātriḥ | madhyāhne dvi-aṅgulāyāṃ chāyāyām ādityaḥ parivartate | jyeṣṭhā rātriṃ nayati | puṣya ādityo gato bhavati |
+grīṣmāṇāṃ prathame māse uttarabhādrapadām āvāsyayaṃ bhavati | citrā pūrṇamāsyāṃ catur-daśa-muhūrto divaso bhavati | ṣoḍaśa-muhūrtā rātriḥ | aṣṭāṅgulāyāṃ chāyāyām ādityaḥ parivartate | phalgunī rātriṃ nayati | śravaṇāyām ādityo gato bhavati | grīṣmāṇāṃ dvitīye māse aśvinī amāvāsyāyāṃ bhavati | viśākhā pūrṇamāsyāṃ | pañca-daśa-muhūrto divaso bhavati | pañca-daśa-muhūrtā rātriḥ | ṣaḍaṅgulāyāṃ chāyāyām ādityaḥ parivartate | citrā rātriṃ nayati | uttarāyāṃ bhādrapadāyām ādityo gato bhavati | grīṣmānāṃ tṛtīye māse kṛttikām amāvāsyāyāṃ bhavati | jyeṣṭhā pūrṇamāsyāṃ | ṣoḍaśa-muhūrto divaso bhavati | caturdaśa-muhūrtā rātriḥ | catur-aṅgulāyāṃ chāyāyām ādityāḥ parivartate | viśākhā rātriṃ nayati | kṛttikāyām ādityo gato bhavati | grīṣmāṇāṃ caturthe māse mṛgaśirā amāvāsyāyāṃ bhavati | uttarāṣāḍhā pūrṇamāsyāṃ | saptadaśa-muhūrto divaso bhavati | trayodaśa-muhūrtā rātriḥ | madhyāhne dvi-aṅgulāyāṃ chāyāyām ādityaḥ parivartate | jyeṣṭhā rātriṃ nayati | puṣya ādityo gato bhavati |
 
 ### 103
 
-saṃvatsaram anveṣaṇato muhūrtaviśeṣaṇaiḥ sarvāṇi ca-etāni (nakṣatāṇi) bhāgānubhagena-amāvāsyayaṃ pūrṇamāsyaṃ ca yujyante | ūnarātrasya pūrṇarātrasya ca grahītavyaṃ | tatra tṛtīye varṣe adhiko māso yujyate | ṣaṇṇāṃ māsānām ahorātrāṇi samāni bhavanti | ataḥ ṣaṇ-māsād divaso vadhate | ṣaṇ-māsād rātrir (104) vardhate | ṣaṇ-māsād divaso māse māse samam eva hīyate | ṣaṇ-māsād rātrir māse māse parihīyate |
+saṃvatsaram anveṣaṇato muhūrtaviśeṣaṇaiḥ sarvāṇi ca-etāni (nakṣatāṇi) bhāgānubhagena-amāvāsyayaṃ pūrṇamāsyaṃ ca yujyante | ūnarātrasya pūrṇarātrasya ca grahītavyaṃ | tatra tṛtīye varṣe adhiko māso yujyate | ṣaṇṇāṃ māsānām ahorātrāṇi samāni bhavanti | ataḥ ṣaṇ-māsād divaso vadhate | ṣaṇ-māsād rātrir vardhate | ṣaṇ-māsād divaso māse māse samam eva hīyate | ṣaṇ-māsād rātrir māse māse parihīyate |
 
 ### 104
 
@@ -1264,15 +1264,15 @@ candra ādityaḥ śukro bṛhaspatiḥ śanaiścaro aṅgārako budhaś ca | im
 
 ### nakṣatramaṇḍalaṃ
 
-bharaṇī kṛttikā rohiṇī mṛgaśirā etat sādhāraṇaṃ prathamaṃ maṇḍalaṃ | ārdrā punarvasuḥ puṣyo aśleṣā etat sādhāranaṃ dvitīyaṃ maṇḍalaṃ | maghā atha phalgunadvayaṃ hasto citrā etat sādhāraṇaṃ tṛtīyaṃ maṇḍalaṃ | svātī viśākhā anurādhā etat sādhāraṇaṃ caturthaṃ maṇḍalaṃ | jyeṣṭhā mūlāṣāḍhādvayam (105) atra sarvāṇi mahā-bhāyāni bhavanti | idaṃ pañcamaṃ maṇḍalaṃ | abhijic chravaṇā dhaniṣṭhā śatabiṣā ubhe bhādrapade caitat sādhāraṇaṃ ṣaṣṭhaṃ maṇḍalaṃ | revatī avinī caitat sādhāraṇaṃ saptamaṃ maṇḍalaṃ | saṃvatsaram eteṣu yad yan nakṣatra-maṇḍalaṃ pīḍayati tasya tasya janapadasya sattvasya vā pīḍā nirdeṣṭavyā |
+bharaṇī kṛttikā rohiṇī mṛgaśirā etat sādhāraṇaṃ prathamaṃ maṇḍalaṃ | ārdrā punarvasuḥ puṣyo aśleṣā etat sādhāranaṃ dvitīyaṃ maṇḍalaṃ | maghā atha phalgunadvayaṃ hasto citrā etat sādhāraṇaṃ tṛtīyaṃ maṇḍalaṃ | svātī viśākhā anurādhā etat sādhāraṇaṃ caturthaṃ maṇḍalaṃ | jyeṣṭhā mūlāṣāḍhādvayam atra sarvāṇi mahā-bhāyāni bhavanti | idaṃ pañcamaṃ maṇḍalaṃ | abhijic chravaṇā dhaniṣṭhā śatabiṣā ubhe bhādrapade caitat sādhāraṇaṃ ṣaṣṭhaṃ maṇḍalaṃ | revatī avinī caitat sādhāraṇaṃ saptamaṃ maṇḍalaṃ | saṃvatsaram eteṣu yad yan nakṣatra-maṇḍalaṃ pīḍayati tasya tasya janapadasya sattvasya vā pīḍā nirdeṣṭavyā |
 
 ### 105
 
-dvādaśa-muhūrtāni divase dhruvāṇi dvādaśa rātrau | ṣaṇ-muhūrtāḥ sañcāriṇaḥ | katame ṣaṭ | nairṛto varuṇo vāyavo bhargo devo raudro vicārī ca | itīme sañcāriṇaḥ ṣaṭ | athātra śrāvaṇe māse pūrṇe aṣṭādaśa-muhūrte divase sūrya-udaye ca caturojā nāma muhūrto bhavati | rohitasya ca muhūrtasya balasya ca-antare madhyāhno bhavati | sūryāvatāre tu vicārī nāma muhūrto bhavati | dvādaśa-muhūrtāyāṃ rātrāv avatīrṇe sūrye ṣaṣṭhe muhūrte nayamano nāma muhūrto bhavati | ātāpāgnir evaṃ nāma muhūrto rātryavasāne bhavati | bhādrapade māse pūrṇe saptadaśa-muhūrte divase sūrya-udaye ca caturojā evaṃ nāma muhūrtā bhavati | madhyāhne abhijito nāma muhūrto bhavati | (106) sūryāvatāre raudro nāma muhūrto bhavati | trayodaśa-muhūrtāyāṃ rātrāv avatīrṇe sūrye vicārī nāma muhūrto bhavati | ardha-rātre mahā-bhayo vāyāvo nāma muhūrto bhavati |
+dvādaśa-muhūrtāni divase dhruvāṇi dvādaśa rātrau | ṣaṇ-muhūrtāḥ sañcāriṇaḥ | katame ṣaṭ | nairṛto varuṇo vāyavo bhargo devo raudro vicārī ca | itīme sañcāriṇaḥ ṣaṭ | athātra śrāvaṇe māse pūrṇe aṣṭādaśa-muhūrte divase sūrya-udaye ca caturojā nāma muhūrto bhavati | rohitasya ca muhūrtasya balasya ca-antare madhyāhno bhavati | sūryāvatāre tu vicārī nāma muhūrto bhavati | dvādaśa-muhūrtāyāṃ rātrāv avatīrṇe sūrye ṣaṣṭhe muhūrte nayamano nāma muhūrto bhavati | ātāpāgnir evaṃ nāma muhūrto rātryavasāne bhavati | bhādrapade māse pūrṇe saptadaśa-muhūrte divase sūrya-udaye ca caturojā evaṃ nāma muhūrtā bhavati | madhyāhne abhijito nāma muhūrto bhavati | sūryāvatāre raudro nāma muhūrto bhavati | trayodaśa-muhūrtāyāṃ rātrāv avatīrṇe sūrye vicārī nāma muhūrto bhavati | ardha-rātre mahā-bhayo vāyāvo nāma muhūrto bhavati |
 
 ### 106
 
-rātryavasāne ātapāgnir evaṃ nāma muhūrto bhavati | aśvayuje māse pūrṇe ṣoḍaśa-muhūrto divaso bhavati | sūrya-udaye caturojā nāma muhūrto bhavati | samudgatasya ca muhūrtasya abhijitasya ca-antare madhyāhno bhavati | sūryāvatāre bhargo devo nāma muhūrto bhavati | catur-daśa-muhūrtāyāṃ rātrāv avatīrṇe sūrye raudro nāma muhūrto bhavati | abhijitasya ca muhūrtasya bhīṣamāṇasya ca muhūrtasya antareṇa-ardha-rātraṃ bhavati | rātryavasāne ātapāgnir evaṃ nāma muhūrto bhavati | kārttike māse pūrṇe divasaḥ samarātrir bhavati | pañca-daśa-muhūrto divaso bhavati pañca-daśa-muhūrto rātriḥ | samāne ahorātre sūrya-udaye caturojā evaṃ nāma muhūrto bhavati | saṃmukho nāma muhūrto bhavati madhyāhne | santato nāma muhūrtaḥ (107) sūryāvatāre | rātrāv avatīrṇamātra sūrye bhrgo devo nāma muhūrto bhavati | ardha-rātre abhijin muhūrto bhavati | rātryavasāne ātapāgnir evaṃ nāma muhūrto bhavati |
+rātryavasāne ātapāgnir evaṃ nāma muhūrto bhavati | aśvayuje māse pūrṇe ṣoḍaśa-muhūrto divaso bhavati | sūrya-udaye caturojā nāma muhūrto bhavati | samudgatasya ca muhūrtasya abhijitasya ca-antare madhyāhno bhavati | sūryāvatāre bhargo devo nāma muhūrto bhavati | catur-daśa-muhūrtāyāṃ rātrāv avatīrṇe sūrye raudro nāma muhūrto bhavati | abhijitasya ca muhūrtasya bhīṣamāṇasya ca muhūrtasya antareṇa-ardha-rātraṃ bhavati | rātryavasāne ātapāgnir evaṃ nāma muhūrto bhavati | kārttike māse pūrṇe divasaḥ samarātrir bhavati | pañca-daśa-muhūrto divaso bhavati pañca-daśa-muhūrto rātriḥ | samāne ahorātre sūrya-udaye caturojā evaṃ nāma muhūrto bhavati | saṃmukho nāma muhūrto bhavati madhyāhne | santato nāma muhūrtaḥ sūryāvatāre | rātrāv avatīrṇamātra sūrye bhrgo devo nāma muhūrto bhavati | ardha-rātre abhijin muhūrto bhavati | rātryavasāne ātapāgnir evaṃ nāma muhūrto bhavati |
 
 ### 107
 
@@ -1633,7 +1633,7 @@ anena bali-dānena tasmād rogād vimucyate || 9 ||
 
 ### 124
 
-(124) ādrāyām utthito vyādhiḥ striyā vā puruṣasya vā |  
+ādrāyām utthito vyādhiḥ striyā vā puruṣasya vā |  
 daśa-rātraṃ bhaved vyādhis tataś ca-ūrdhvaṃ vimucyate || 1 ||
 
 rudro hi devatā tatra pāyasena baliṃ haret |  
@@ -1665,7 +1665,7 @@ sapta-rātraṃ bhaved vyādhis tataś ca-ūrdhvaṃ vimucyate || 10 ||
 
 ### 125
 
-(125) aryamā devatā tatra gandha-mālyair baliṃ haret |  
+aryamā devatā tatra gandha-mālyair baliṃ haret |  
 anena bali-karmeṇa tasmād rogād vimucyate || 1 ||
 
 uttarāyāṃ bhaved vyādhiḥ striyā vā puruṣasya vā |  
@@ -1694,7 +1694,7 @@ guruko asau bhaved vyādhir ahāny ekonaviṃśatiḥ || 9 ||
 
 ### 126
 
-(126) indrāgnī-devate tatra gandha-mālyair baliṃ haret |  
+indrāgnī-devate tatra gandha-mālyair baliṃ haret |  
 anena bali-karmeṇa tasmād rogād vimucyate || 1 ||
 
 anurādhā-utthito vyādiḥ striyā vā puruṣasya vā |  
@@ -1729,7 +1729,7 @@ anena bali-karmeṇa tasmād rogād vimucyate || 11 ||
 
 ### 127
 
-(127) abhijid utthito vyādhiḥ striyā vā puruṣasya vā |  
+abhijid utthito vyādhiḥ striyā vā puruṣasya vā |  
 ṣaṇ-māsān saṃbhaved vyādhis tataś ca-ūrdhvaṃ vimucyate || 1 ||
 
 viṣṇuś ca devatā tatra dadhi-maṇḍaṃ baliṃ haret |  
@@ -1761,7 +1761,7 @@ sapta-rātraṃ bhaved vyādhis tataś ca-ūrdhvaṃ vimucyate || 10 ||
 
 ### 128
 
-(128) aryamā devatā tatra gandha-mālyair baliṃ haret |  
+aryamā devatā tatra gandha-mālyair baliṃ haret |  
 anena bali-karmeṇa tasmād rogād vimucyate || 1 ||
 
 revatyām utthito vyādhiḥ striyā vā puruṣasya vā |  

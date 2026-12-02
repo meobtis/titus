@@ -712,7 +712,7 @@ sa kathayati - bhagavan, mama buddhirutpanā - asthānamanavakāśo yadbuddhā b
 
 iti śrīdivyāvadāne nagarāvalambikāvadānaṃ saptamam ||
 
-## 8\. Supiryāvadāna
+## 8\. Supriyāvadāna
 
 buddho bhavāñ śrāvastyāṃ viharati jetavane anāthapiṇḍadasyārāme satkṛto gurukṛto mānitaḥ pūjito rājabhī rājamātrairdhanibhiḥ paurairbrāhmaṇairgṛhapatibhiḥ śreṣṭhibhiḥ sārthavāhairdevair nāgairyakṣairasurairgaruḍaiḥ kinnarairmahoragairiti devanāgayakṣāsuragaruḍakinnaramahoragābhyarcito buddho bhagavāṃl lābhī cīvarapiṇḍapātaśayanāsanaglānapratyayabhaiṣajyapariṣkārāṇāṃ saśrāvakasaṃghaḥ | tatra khalu varṣāvāsaṃ bhagavānupagto jetavane anāthapiṇḍadasyārāme | atha tadaiva pravāraṇāyāṃ pratyupasthitāyāṃ saṃbahulāḥ śrtāvastīnivāsino vaṇijo yena bhagavāṃstenopasaṃkrāntāḥ | upasaṃkramya bhagavataḥ pādau śirasā vanditvā ekānto niṣaṇṇāḥ ekāntaniṣaṇṇān saṃbahulāñ śrāvastīnivāsino vaṇijo bhagavān dharmyayā kathayā saṃdarśayati samādāpayati samuttejayati saṃpraharṣayati |
 
@@ -890,7 +890,7 @@ aparituṣṭaṃ ca caurasahasraṃ viditvā yāvadāptaṃ dhanena saṃtarpay
 
 iti śrīdivyāvadāne supriyāvadānamaṣṭamam ||
 
-## 9\. Meṇḍhakagṛhaptivibhūtiparicchedaḥ
+## 9\. Meṇḍhakagṛhapativibhūtiparicchedaḥ
 
 śrāvastyāṃ nidānam | tena khalu samayena bhadraṃkare nagare ṣaḍ janā mahāpuṇyāḥ prativasanti - meṇḍhako gṛhapatir meṇḍhakapatnī meṇḍhakaputro meṇḍhakasnuṣā meṇḍhakadāso meṇḍhakadāsī | kathaṃ meṇḍhako gṛhapatirjñāto mahāpuṇyah? sa yadi riktakāni kośakoṣṭhāgārāṇi paśyati, sahadarśanādeva pūryante | evaṃ meṇḍhako gṛhapatirjñāto mahāpuṇyaḥ | kathaṃ meṇḍhakapatnī? sā ekasyārthāya sthālikāṃ sādhayati, śatāni sahasrāṇi ca bhuñjate | evaṃ meṇḍhakapatnī | kathaṃ meṇḍhakaputrah? tasya pañcaśatiko nakulako kaṭyāṃ baddhastiṣṭhati | sa yadi śataṃ sahasraṃ vā parityajati, tadā pūrṇa eva tiṣṭhati, na parikṣīyate |
 
@@ -2433,7 +2433,7 @@ sa taṃ nāgaṃ tasmādbhavanāccyāvayitvā tatraivopapannaḥ | tatra bhik�
 
 iti śrīdivyāvadāne nāgakumārāvadānam ||
 
-## 25\. Sa gharakṣitāvadānam (2)
+## 25\. Saṅgharakṣitāvadānam (2)
 
 bhikṣavaḥ saṃśayajātāḥ sarvasaṃśayacchettāraṃ buddhaṃ bhagavantaṃ pṛcchanti - kiṃ bhadanta āyuṣmatā saṃgharakṣitena karma kṛtam, yasya karmaṇo vipākenāḍhye mahābhoge kule jāto bhagavato 'ntike pravrajya sarvakleśaprahāṇādarhattvaṃ sākṣātkṛtam? evaṃ taṃ ca vaineyakāryaṃ kṛtam? bhagavānāha - saṃgharakṣitenaiva bhikṣavaḥ karmāni kṛtāni upacitāni pūrvavat | bhūtapūrvaṃ bhikṣavo 'sminn eva bhadrake kalpe viṃśativarṣasahasrāyuṣi prajāyāṃ nāma śāstā pūrvavat | tasyāyaṃ śāsane pravrajita āsīdvaiyāvṛtyakaraḥ | asya tatra pañca sārdhaṃvihāriśatāni | yadbhūyasā ekakarvaṭanivāsī janakāyaḥ, asyaivābhiprasannaḥ |
 

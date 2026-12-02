@@ -6563,7 +6563,7 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^2-700]: bhāvā I. K. T.
 
-[^2-701]: The following three lines are iñcomplete. Tib. renders as a verse and a half, as follows: All things have no nature. And on examination of mans speech, even it does not exist. Like a flower, a dream, and a vision, on full examination neither one transmigrates nor enters eternal peace.
+[^2-701]: The following three lines are iñcomplete. Tib. renders as a verse and a half, as follows: 'All things have no nature. And on examination of man's speech, even it does not exist. Like a flower, a dream, and a vision, on full examination neither one transmigrates nor enters eternal peace.'
 
 [^2-702]: nirmāṇa T.
 
@@ -7047,7 +7047,7 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^2-942]: na is added in T.
 
-[^2-943]: srot ṇāṃ A. K.
+[^2-943]: srotṝṇāṃ A. K.
 
 [^2-944]: na for na a in T.
 
@@ -7959,7 +7959,7 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^3-182]: ābhiniveśāt mahāmate āha A. K. ābhiniveśān mahāmate | āha C. ābhiniveśāt mahāmatir āha T.
 
-[^3-183]: ābhiniveśān n ṇāṃ C. ābhiniveśā n ṇāṃ T.
+[^3-183]: ābhiniveśān nṝṇāṃ C. ābhiniveśā nṝṇāṃ T.
 
 [^3-184]: ādiniveśāc T.
 
@@ -8055,7 +8055,7 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^3-230]: citra A. C. K. T.
 
-[^3-231]: n ṇāṃ C. T.
+[^3-231]: nṝṇāṃ C. T.
 
 [^3-232]: lokikam A. K. vadāmy aham?
 
@@ -10471,7 +10471,7 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^9-3]: Left out in T.
 
-[^9-4]: bhāÂ ca left out in A. ca id. in C. T. ca in K. only.
+[^9-4]: bhā° ca left out in A. ca id. in C. T. ca in K. only.
 
 [^9-5]: bhāṣe A. C. K.
 
@@ -10507,13 +10507,13 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^9-21]: hu (4 times) A. ḍhu (4 times) Tib.
 
-[^9-22]: Âra A. C. re K. T.
+[^9-22]: °ra A. C. re K. T.
 
-[^9-23]: Ânti T.
+[^9-23]: °nti T.
 
 [^9-24]: tasya na T.
 
-[^9-25]: Ânte T.
+[^9-25]: °nte T.
 
 [^9-26]: tā T.
 
@@ -10527,11 +10527,11 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^9-31]: pūtarī A.
 
-[^9-32]: Âbhi A. C. K. Âni T.
+[^9-32]: °bhi A. C. K. °ni T.
 
-[^9-33]: ruÂ T.
+[^9-33]: ru° T.
 
-[^9-34]: Ânto u in all MSS
+[^9-34]: °nto u in all MSS
 
 [^9-35]: kaṃ T.
 
@@ -10567,23 +10567,23 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^9-51]: cchindhe bhindhe bhañche marte Tib.
 
-[^9-52]: Âdgṛ- A. C. K. Âdgra T.
+[^9-52]: °dgṛ- A. C. K. °dgra T.
 
-[^9-53]: Ânti T.
+[^9-53]: °nti T.
 
-[^9-54]: Ânte T.
+[^9-54]: °nte T.
 
 [^9-55]: ḍākī T.
 
 [^9-56]: pūṭano C. K.
 
-[^9-57]: Âṣyī T.
+[^9-57]: °ṣyī T.
 
 [^9-58]: amanuṣyaḥ vā amanuṣyī vā is added in T.
 
 [^9-59]: Left out in T.
 
-[^9-60]: Ânti T.
+[^9-60]: °nti T.
 
 [^9-61]: This word is put in after mantra-padāni in A. C.
 
@@ -10593,7 +10593,7 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^9-64]: ārya for iti in T. Both left out in K.
 
-[^9-65]: Âra T.
+[^9-65]: °ra T.
 
 [^9-66]: Left out in A. C.
 
@@ -11543,7 +11543,7 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^10-473]: saṃyogā T.
 
-[^10-474]: n ṇāṃ A. C. K. nṛṇāṃ T.
+[^10-474]: nṝṇāṃ A. C. K. nṛṇāṃ T.
 
 [^10-475]: tīrtha K.
 

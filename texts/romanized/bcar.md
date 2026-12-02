@@ -5,7 +5,7 @@ script: "iast"
 language: "sa"
 buddhist: true
 source_url: "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/bcar/bcar.htm"
-source_edition: "The Buddhacarita: Or, acts of the Buddha; part I: Sanskrit text, edited by E. H. Johnston. Calcutta: Baptist Mission Press, 1935. Panjab University Oriental Publications No. 31 Edward B. Cowell, The Buddha-karita or live of Buddha by Asvaghosha, Indian poet of the early second century after Christ. Sanskrit text, edited from a Devanagari and two Nepalese manuscripts, with variant readings, a preface, notes and an index of names. Amsterdam: Oriental Press, 1970 [repr. of: Oxford 1893]"
+source_edition: "The Buddhacarita: Or, acts of the Buddha; part I: Sanskrit text, edited by E. H. Johnston. Calcutta: Baptist Mission Press, 1935. Panjab University Oriental Publications No. 31; secondary text passages: Edward B. Cowell, The Buddha-karita or live of Buddha by Asvaghosha, Indian poet of the early second century after Christ. Sanskrit text, edited from a Devanagari and two Nepalese manuscripts, with variant readings, a preface, notes and an index of names. Amsterdam: Oriental Press, 1970 [repr. of: Oxford 1893]"
 contributors: "electronically prepared by Peter Schreiner, February 1990; secondary text passages according to the latter edition entered by Jost Gippert, Tatsushi Tamai and Katharina Kupfer, Frankfurt a/M, 1995-2000; TITUS version by Jost Gippert, Frankfurt a/M, 25.3.1995 / 23.1.1998 / 23.4.2000 / 1.6.2000 / 20.11.2005 / 3.12.2008"
 copyright: "TITUS Project, Johann Wolfgang Goethe-Universität Frankfurt am Main. Digitized text provided for scholarly research."
 ---

@@ -15,6 +15,7 @@ from __future__ import annotations
 from difflib import SequenceMatcher
 from html.parser import HTMLParser
 from pathlib import Path
+import json
 import os
 import re
 import sys
@@ -66,12 +67,67 @@ LABEL_ID = re.compile(r"h[2-6]$")
 ANCHOR = re.compile("\x01(\\d+)\x01")
 
 
+# Characters that TITUS's pages give wrongly (all in the apparatus of the Laṅkāvatārasūtra): a null
+# for ṝ ("srotṝṇāṃ", "nṝṇāṃ"), a control character for the apostrophe, and "Â" for the degree sign
+# that marks an abbreviated word.
+BAD_CHARACTERS = str.maketrans({"\x00": "ṝ", "\x06": "'", "Â": "°"})
+
+# Slips in TITUS's pages that are corrected here: file -> (as TITUS has it, corrected, times).
+SOURCE_FIXES = {
+    "cps": [("ḥrtya", "hṛtya", 4)],
+    "divyavad": [
+        ("## 8\\. Supiryāvadāna", "## 8\\. Supriyāvadāna", 1),
+        ("Meṇḍhakagṛhaptivibhūti", "Meṇḍhakagṛhapativibhūti", 1),
+        ("## 25\\. Sa gharakṣitāvadānam", "## 25\\. Saṅgharakṣitāvadānam", 1),
+    ],
+    "sardulak": [("kalpitaṃ yath | \ufffd |", "kalpitaṃ yathā |", 1)],
+    "udanav": [
+        ("śīlam1athāpi", "śīlam athāpi", 1),
+        ("etaṃ1 ", "etaṃ ", 1),
+        ("## 6\\. śīlavarga", "## 6\\. Śīlavarga", 1),
+        ("## 10\\. śraddhavarga", "## 10\\. Śraddhavarga", 1),
+        ("## 11\\. śramaṇavarga", "## 11\\. Śramaṇavarga", 1),
+        ("## 22\\. Srutavarga", "## 22\\. Śrutavarga", 1),
+    ],
+}
+
+
+def without_paragraph_marks(content: str) -> str:
+    """TITUS marks the place where a numbered paragraph of the Śārdūlakarṇāvadāna begins with "(27)".
+    The mark is left out where the paragraph has its heading, which carries the number."""
+    numbers = set(re.findall(r"(?m)^### (\d+)$", content))
+
+    def clean(line: str) -> str:
+        if line.startswith("[^"):
+            return line
+        line = re.sub(r"^\((\d+)\) ", lambda m: "" if m[1] in numbers else m[0], line)
+        return re.sub(r" \((\d+)\)(?= |$)", lambda m: "" if m[1] in numbers else m[0], line)
+
+    return "\n".join(clean(line) for line in content.split("\n"))
+
+
+def corrected(name: str, content: str) -> str:
+    for old, new, times in SOURCE_FIXES.get(name, ()):
+        if content.count(old) != times:
+            print(f"WARNING: {name}: {old!r} found {content.count(old)} times, not {times}", file=sys.stderr)
+        content = content.replace(old, new)
+    if name == "sardulak":
+        content = without_paragraph_marks(content)
+    left = sorted(set(re.findall("[\x00-\x08\x0b-\x1f\ufffd]", content)))
+    if left:
+        print(f"WARNING: {name}: unreadable characters remain: {left!r}", file=sys.stderr)
+    return content
+
+
 def fetch(url: str) -> str | None:
     req = urllib.request.Request(url, headers={"User-Agent": "text-converter/1.0"})
     for attempt in range(4):
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:
-                return resp.read().decode("utf-8", errors="replace")
+                page = resp.read().decode("utf-8", errors="replace")
+                if "\ufffd" in page:
+                    print(f"WARNING: {url}: {page.count(chr(0xfffd))} bytes that are not UTF-8", file=sys.stderr)
+                return page
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None
@@ -152,6 +208,7 @@ def read_pages(titus_id: str, prefix: str):
 
 def letters(text: str) -> str:
     """TITUS's character conventions, rewritten in ordinary IAST."""
+    text = text.translate(BAD_CHARACTERS)
     text = text.replace(" ", " ").replace("ʰ", "h")
     text = unicodedata.normalize("NFD", text)
     for ring, plain in (
@@ -667,6 +724,11 @@ def metadata(first_page) -> tuple[str, str]:
 def front_matter(titus_id: str, name: str, title: str, meta: tuple[str, str]) -> dict:
     """`name` is the file's own id, which differs where one TITUS text gives two files."""
     edition, people = meta
+    if titus_id == "bcar":  # the title page names Johnston's edition, then Cowell's
+        johnston, found, cowell = edition.partition(" Edward B. Cowell, ")
+        if found:
+            cowell = f"Edward B. Cowell, {cowell}"
+            edition = cowell if name == "bcar-cowell" else f"{johnston}; secondary text passages: {cowell}"
     prefix = {text[0]: text[1] for text in TEXTS}[titus_id]
     fields = {
         "title": title,
@@ -682,9 +744,17 @@ def front_matter(titus_id: str, name: str, title: str, meta: tuple[str, str]) ->
     return {key: value for key, value in fields.items() if value != ""}
 
 
+def document(fields: dict, blocks: list[str]) -> str:
+    """As `readable.document`, but the front matter is always JSON-quoted (which is YAML too), so that the headers do
+    not change with whether PyYAML happens to be installed."""
+    header = "".join(f"{key}: {json.dumps(value, ensure_ascii=False)}\n" for key, value in fields.items())
+    text = "\n\n".join(block.rstrip("\n") for block in blocks if block.strip())
+    return f"---\n{header}---\n\n# {readable.escape(fields['title'])}\n\n{text}\n"
+
+
 def write(name: str, fields: dict, blocks: list[str]) -> None:
     path = OUT_DIR / f"{name}.md"
-    content = readable.document(fields, fields["title"], blocks)
+    content = corrected(name, document(fields, blocks))
     path.write_text(content, encoding="utf-8")
     print(f"Wrote {path.relative_to(ROOT)} ({len(content.encode())} bytes)")
 

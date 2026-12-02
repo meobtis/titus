@@ -227,7 +227,7 @@ upetya bhaga(vatpādau śirasā vandi)tvaikānte 'sthātām | ekāntasthitau tri
 
 ### 2.12
 
-(deva)tā bhagavata ārocay(anti |) (pātre bhadanta pūrvakaiḥ samyaksaṃ)buddhaiḥ piṇḍapātaḥ pratigṛhīto hitāya prāṇinām | bhagavato 'pi (samanvāḥrtya jñānadarśa)naṃ pravartate pā(tre pūrvakai)ḥ samyaksaṃbuddhaiḥ piṇḍapā(taḥ pratigṛhīto hitāya prāṇi)nām iti |
+(deva)tā bhagavata ārocay(anti |) (pātre bhadanta pūrvakaiḥ samyaksaṃ)buddhaiḥ piṇḍapātaḥ pratigṛhīto hitāya prāṇinām | bhagavato 'pi (samanvāhṛtya jñānadarśa)naṃ pravartate pā(tre pūrvakai)ḥ samyaksaṃbuddhaiḥ piṇḍapā(taḥ pratigṛhīto hitāya prāṇi)nām iti |
 
 ### 2.13
 
@@ -392,7 +392,7 @@ etad (v)ai par(a)maṃ sukham || 2 ||)
 
 ### 7.1
 
-(atha bhagavān yathābhiramyaṃ mucalindasya nāgarājasya bhavane viḥrtya yena bodhimūlaṃ tenopajagāma |)
+(atha bhagavān yathābhiramyaṃ mucalindasya nāgarājasya bhavane vihṛtya yena bodhimūlaṃ tenopajagāma |)
 
 ### 7.2
 
@@ -563,7 +563,7 @@ kasya nv ahaṃ pratha(mato dharmaṃ deśayeyam |)
 
 ### 9.4
 
-(bhagavato) 'pi sam(anvāḥrtya jñānadarśanaṃ pravartate | saptāhakālagata ārāḍakālāmaḥ |)
+(bhagavato) 'pi sam(anvāhṛtya jñānadarśanaṃ pravartate | saptāhakālagata ārāḍakālāmaḥ |)
 
 ### 9.5
 
@@ -579,7 +579,7 @@ kasya nv ahaṃ pratha(mato dharmaṃ deśayeyam |)
 
 ### 9.8
 
-(bhagavato 'pi samanvāḥrtya jñānadarśanaṃ pravartate | abhidoṣakālagato udrako rāmaputrah | atha bhagavata etad abhavat | mahatī bateyaṃ jyānir udrakasya rāmaputrasya kālakriyāyai ya imaṃ dharmavinayaṃ) nāśrauṣīt sacet sa (imaṃ dharmavinayam aśroṣyad) (a)jñ(ā)sy(at sa) im(aṃ) dha(r)mavi(nayam ity=)
+(bhagavato 'pi samanvāhṛtya jñānadarśanaṃ pravartate | abhidoṣakālagato udrako rāmaputrah | atha bhagavata etad abhavat | mahatī bateyaṃ jyānir udrakasya rāmaputrasya kālakriyāyai ya imaṃ dharmavinayaṃ) nāśrauṣīt sacet sa (imaṃ dharmavinayam aśroṣyad) (a)jñ(ā)sy(at sa) im(aṃ) dha(r)mavi(nayam ity=)
 
 ### 9.9
 
