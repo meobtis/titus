@@ -46,8 +46,9 @@ Each file in `texts/romanized/` is made from the UTF-8 HTML pages on TITUS by `s
   paragraph has its heading.
 - Slips in TITUS's pages are corrected and listed in the script (`BAD_CHARACTERS`, `SOURCE_FIXES`): unreadable
   characters in the Laṅkāvatāra apparatus, misspelt headings, two stray note numbers in the Udānavarga, a dot set
-  under the wrong letter in the Catuṣpariṣatsūtra and one unreadable word in a Śārdūlakarṇāvadāna verse (read
-  `yathā`, as in the GRETIL text). "ba ṛ??? cānāmete" in Divyāvadāna 33 stands as TITUS has it.
+  under the wrong letter in the Catuṣpariṣatsūtra, one unreadable word in a Śārdūlakarṇāvadāna verse (read
+  `yathā`, as in the GRETIL text) and "ba ṛ??? cānāmete" in Divyāvadāna 33 (read `bahvṛcānāmete`, as in the same
+  passage of TITUS's Śārdūlakarṇāvadāna).
 - The edition's footnotes, and notes and parallels entered by TITUS, are Markdown footnotes.
 - Long prose without paragraphing in TITUS is broken after a sentence; those breaks are not the edition's.
 - Superscript `ʰ` is written `h` (`bh`, `dh`, `th`), `r̥` and `l̥` are written `ṛ` and `ḷ`, avagraha is `'`, and dandas

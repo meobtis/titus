@@ -79,6 +79,8 @@ SOURCE_FIXES = {
         ("## 8\\. Supiryāvadāna", "## 8\\. Supriyāvadāna", 1),
         ("Meṇḍhakagṛhaptivibhūti", "Meṇḍhakagṛhapativibhūti", 1),
         ("## 25\\. Sa gharakṣitāvadānam", "## 25\\. Saṅgharakṣitāvadānam", 1),
+        # the same passage in TITUS's own Śārdūlakarṇāvadāna reads "bahv-ṛcānām ete"
+        ("ba ṛ??? cānāmete", "bahvṛcānāmete", 1),
     ],
     "sardulak": [("kalpitaṃ yath | \ufffd |", "kalpitaṃ yathā |", 1)],
     "udanav": [
