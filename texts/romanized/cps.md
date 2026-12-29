@@ -1,16 +1,77 @@
 ---
-title: "Catuṣpariṣatsūtra"
-titus_id: "cps"
-script: "iast"
-language: "sa"
+title: Catuṣpariṣatsūtra
+titus_id: cps
+script: iast
+language: sa
 buddhist: true
-source_url: "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/cps/cps.htm"
-source_edition: "Ernst Waldschmidt, Das Catuṣpariṣatsūtra. Eine kanonische Lehrschrift über die Begründung der buddhistischen Gemeinde. Text in Sanskrit und Tibetisch, verglichen mit dem Pāli nebst einer Übersetzung der chinesischen Entsprechung im Vinaya der Mūlasarvāstivādins auf Grund von Turfan-Handschriften herausgegeben. Teil I-III, Berlin 1962 (Abhandlungen der Deutschen Akademie der Wissenschaften zu Berlin, Klasse für Sprachen, Literatur und Kunst, 1960/1), pp. 432-457 (revidierter Text)"
-contributors: "electronically prepared by J. Gippert and K. Kupfer, Frankfurt a/M, 1996-1998; TITUS version by Jost Gippert, Frankfurt a/M, 11.1.1999 / 17.3.2000 / 1.6.2000 / 3.12.2008"
-copyright: "TITUS Project, Johann Wolfgang Goethe-Universität Frankfurt am Main. Digitized text provided for scholarly research."
+source_url: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/cps/cps.htm
+source_edition: Ernst Waldschmidt, Das Catuṣpariṣatsūtra. Eine kanonische Lehrschrift über die Begründung der buddhistischen Gemeinde. Text in Sanskrit und Tibetisch, verglichen mit dem Pāli nebst einer Übersetzung der chinesischen Entsprechung im Vinaya der Mūlasarvāstivādins auf Grund von Turfan-Handschriften herausgegeben. Teil I-III, Berlin 1962 (Abhandlungen der Deutschen Akademie der Wissenschaften zu Berlin, Klasse für Sprachen, Literatur und Kunst, 1960/1), pp. 432-457 (revidierter Text)
+contributors: electronically prepared by J. Gippert and K. Kupfer, Frankfurt a/M, 1996-1998; TITUS version by Jost Gippert, Frankfurt a/M, 11.1.1999 / 17.3.2000 / 1.6.2000 / 3.12.2008
+copyright: TITUS Project, Johann Wolfgang Goethe-Universität Frankfurt am Main. Digitized text provided for scholarly research.
+summary_override: true
+summary: Ernst Waldschmidt’s revised Sanskrit text of the Catuṣpariṣatsūtra covering Varga E (the awakening) and Vargas 1–21 (through the sending out of the first sixty arhats), with restoration parentheses retained.
+english_title: The Four Assemblies Sūtra
+parallels:
+  - tradition: pali
+    ref: Vin Mv 1
+    title: Mahākhandhaka
+    url: https://tipitaka2500.github.io/tipitaka/3V/1.html
+  - tradition: pali
+    ref: Vin Mv 1, sections 1–14
+    title: Mahākhandhaka, translated by Chris Tham
+    url: https://tidipa.github.io/khandhaka/
+  - tradition: chinese
+    ref: T 1450
+    title: 根本說一切有部毘奈耶破僧事
+    url: https://cbetaonline.dila.edu.tw/en/T1450_005
+  - tradition: chinese
+    ref: T 1444
+    title: 根本說一切有部毘奈耶出家事
+    url: https://cbetaonline.dila.edu.tw/en/T1444_001
+  - tradition: chinese
+    ref: T 1421
+    title: 彌沙塞部和醯五分律
+    url: https://cbetaonline.dila.edu.tw/en/T1421_015
+  - tradition: chinese
+    ref: T 1428
+    title: 四分律
+    url: https://cbetaonline.dila.edu.tw/en/T1428_031
+  - tradition: tibetan
+    ref: Toh 1-1 (closing episode)
+    title: Rab tu ’byung ba’i gzhi (Pravrajyāvastu)
+    url: https://84000.co/translation/toh1-1
+intro_updated: 2026-12-30
 ---
 
 # Catuṣpariṣatsūtra
+
+## Introduction
+
+### Background
+
+The *Catuṣpariṣatsūtra* ("The Four Assemblies Sūtra", named after the four assemblies of bhikṣus, bhikṣuṇīs, male lay followers, and female lay followers) is the fourth discourse of the (Mūla-)Sarvāstivāda *Dīrgha-āgama*.[^analayo2017][^hartmann2004] It sits inside the collection's opening division, the *Ṣaṭsūtrakanipāta* ("Section of Six Sūtras"), right before the *Mahāvadānasūtra* and the *Mahāparinirvāṇasūtra*.[^hartmann1994][^hartmann2004]
+
+Jens-Uwe Hartmann observes that this opening group of six sūtras has no counterpart in either the Pāli *Dīgha-nikāya* or the Chinese *Dīrgha-āgama* (T 1), and that it splits neatly into two halves: three doctrinal lists spoken by Śāriputra (*Daśottara-*, *Arthavistara-*, and *Saṅgītisūtra*), followed by three biographical texts (*Catuṣpariṣat-*, *Mahāvadāna-*, and *Mahāparinirvāṇasūtra*).[^hartmann1994] Because of that tidy two-part arrangement, Hartmann reads the *Ṣaṭsūtrakanipāta* not as a section that grew together over a long period, but as a deliberate and probably relatively late compilation designed as a compact breviary pairing an overview of Buddhist teaching with the main stages of the Buddha's life.[^hartmann1994] The six-sūtra set proved especially popular in Central Asia, where it was often transmitted independently as a book on its own.[^hartmann1994][^hartmann2004][^analayo2017]
+
+One unusual feature of the *Catuṣpariṣatsūtra* is that it lacks both the standard sūtra opening ("Thus heard by me…") and the standard closing formula.[^hartmann1994] Earlier, Erich Frauwallner had proposed that the *Catuṣpariṣatsūtra* originally stood at the beginning of an old Vinaya narrative framework (the *Skandhaka*)—with the *Mahāparinirvāṇasūtra* at its end—before gradually breaking away into the *Dīrgha-āgama*, with only the Sarvāstivādins moving the *Catuṣpariṣatsūtra* into their discourse collection.[^frauwallner1956][^hartmann1994] Although Hartmann notes that Étienne Lamotte cast doubt on Frauwallner's reconstructed early *Skandhaka*, Hartmann still regards the missing opening and closing lines as a strong clue that the text was lifted from another literary setting and paired intentionally with the *Mahāvadāna-* and *Mahāparinirvāṇasūtra*—late enough that editors did not simply tack on a standard sūtra frame, which may also explain why it never entered the other *Dīrgha* collections or received a standalone Chinese sūtra translation.[^lamotte1958][^hartmann1994]
+
+Anālayo highlights the same crossover from the angle of comparative canonical structure: out of the forty-seven discourses in the (Mūla-)Sarvāstivāda *Dīrgha-āgama*, twelve have no known parallel anywhere in the four Pāli Nikāyas, and the *Catuṣpariṣatsūtra* is one of them.[^analayo2017] Because its counterparts in other Buddhist schools belong to their Vinayas rather than their discourse collections, Anālayo takes the text as evidence of textual movement between Vinaya collections and discourse collections.[^analayo2017] Outside the (Mūla-)Sarvāstivāda *Dīrgha-āgama*, parallel versions survive in the *Mahākhandhaka* (*Mahāvagga* I) of the Pāli Vinaya, in the Chinese Mahīśāsaka Vinaya (T 1421) and Dharmaguptaka Vinaya (T 1428), and—in Sanskrit, Chinese, and Tibetan—in the Mūlasarvāstivāda Vinaya itself, chiefly in the *Saṅghabhedavastu* (T 1450).[^analayo2017]
+
+### Summary
+
+This edition covers Varga E (the night of awakening at Uruvilvā) and Vargas 1–21 (the weeks after awakening, Brahmā’s request, the first teaching at Benares to the five bhikṣus, the liberation of Yaśas and fifty-four companions, and the Buddha sending out the first sixty arhats). Vargas 22–28, edited in Part III of Waldschmidt’s printed work, are not included here.
+
+### About this edition
+
+Digitised from Ernst Waldschmidt's *Das Catuṣpariṣatsūtra*, Teil I–III (Berlin, 1962, pp. 432–457, *revidierter Text*), electronically prepared by J. Gippert and K. Kupfer (Frankfurt, 1996–1998; TITUS version by Jost Gippert). Where the DSBC text stops at the end of Varga E, this edition includes Varga E and Varga 1–21, and keeps the parentheses of the revised text. Vargas 22–28, treated in Part III of the printed work, are not included.[^titus-cps][^waldschmidt1962]
+
+[^analayo2017]: Anālayo. (2017). *Dīrgha-āgama studies* (DILA Research Series 6). Dharma Drum Publishing Corporation. https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/dastudies.pdf
+[^hartmann2004]: Hartmann, J.-U. (2004). Contents and structure of the Dīrghāgama of the (Mūla-)Sarvāstivādins. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University*, 7, 119–137. https://epub.ub.uni-muenchen.de/21373/
+[^hartmann1994]: Hartmann, J.-U. (1994). Der Ṣaṭsūtraka-Abschnitt des in Ostturkistan überlieferten Dīrghāgama. In C. Wunsch (Ed.), *XXV. Deutscher Orientalistentag, Vorträge, München 8.–13.4.1991* (Zeitschrift der Deutschen Morgenländischen Gesellschaft, Supplement 10, pp. 324–334). Franz Steiner Verlag. https://epub.ub.uni-muenchen.de/21125/1/Hartmann_dirghagama_satsutraka.pdf
+[^frauwallner1956]: Frauwallner, E. (1956). *The earliest Vinaya and the beginnings of Buddhist literature* (Serie Orientale Roma 8). Istituto Italiano per il Medio ed Estremo Oriente.
+[^lamotte1958]: Lamotte, É. (1958). *Histoire du bouddhisme indien: Des origines à l'ère Śaka* (Bibliothèque du Muséon 43). Publications Universitaires / Institut Orientaliste.
+[^titus-cps]: Gippert, J., & Kupfer, K. (Eds.). (2008). *Catuṣpariṣatsūtra* [TITUS text]. Goethe-Universität Frankfurt am Main. Retrieved November 28, 2026, from https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/cps/cps.htm
+[^waldschmidt1962]: Waldschmidt, E. (Ed.). (1962). *Das Catuṣpariṣatsūtra: Eine kanonische Lehrschrift über die Begründung der buddhistischen Gemeinde. Teil III: Textbearbeitung: Vorgang 22–28* (Abhandlungen der Deutschen Akademie der Wissenschaften zu Berlin, Klasse für Sprachen, Literatur und Kunst, 1960, Nr. 1). Akademie-Verlag. https://doi.org/10.1515/9783112537121
 
 ## Section E
 
