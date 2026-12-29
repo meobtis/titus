@@ -803,7 +803,7 @@ sā ca sarvāvatī parṣad bhagavato bhāṣitam abhyanandata[^206] | ajitasena
 
 [^155]: Ms. niṣkramī pravrajī.
 
-[^156]: Ms. < ajitasenena.
+[^156]: Ms. ⟨ ajitasenena.
 
 [^157]: Ms. kārāpapayate.
 

@@ -5218,7 +5218,7 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^2-3]: buddha left out in C.
 
-[^2-4]: Left out in all MSS., but Chin. Tib.>
+[^2-4]: Left out in all MSS., but Chin. Tib.⟩
 
 [^2-5]: varjitā in all MSS.
 
@@ -7384,7 +7384,7 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^2-1086]: katamaḥ I. T.
 
-[^2-1087]: yat >Tib.>
+[^2-1087]: yat ⟩Tib.⟩
 
 [^2-1088]: gati is added in T.
 
@@ -7612,7 +7612,7 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^2-1200]: yāninaḥ A. yāyinaḥ C. I. K. T.
 
-[^2-1201]: vyavasthā (without naṃ>)?>
+[^2-1201]: vyavasthā (without naṃ⟩)?⟩
 
 [^2-1202]: yānam ekaṃ Chin. Tib.
 
@@ -12278,7 +12278,7 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^10-816]: yac ca T.
 
-[^10-817]: malā T. Tib. ՙ> tāthāgaty amalā ?
+[^10-817]: malā T. Tib. ՙ⟩ tāthāgaty amalā ?
 
 [^10-818]: vividhāṃ gāthābhi T.
 
@@ -12718,7 +12718,7 @@ teṣāṃ ca yo nirodha evaṃ vādī[^10-1922] mahāśramaṇaḥ ||
 
 [^10-1036]: kalpam K.
 
-[^10-1037]: guṇānu A. C. K., but ՙ>
+[^10-1037]: guṇānu A. C. K., but ՙ⟩
 
 [^10-1038]: rūpair bālaṃ A. C.
 
